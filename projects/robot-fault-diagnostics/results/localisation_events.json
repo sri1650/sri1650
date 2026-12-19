@@ -1,0 +1,14 @@
+[
+  {
+    "t": 29,
+    "event": "raise",
+    "hypothesis": "localisation",
+    "evidence": "pose residual, map ID or scan freshness"
+  },
+  {
+    "t": 89,
+    "event": "clear",
+    "hypothesis": "localisation",
+    "evidence": "five consecutive clean samples; virtual recovery only"
+  }
+]

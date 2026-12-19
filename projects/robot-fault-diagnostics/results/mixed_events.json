@@ -1,0 +1,20 @@
+[
+  {
+    "t": 29,
+    "event": "raise",
+    "hypothesis": "network",
+    "evidence": "stale link + RTT/RSSI degradation"
+  },
+  {
+    "t": 29,
+    "event": "raise",
+    "hypothesis": "can_bus",
+    "evidence": "stale CAN heartbeat + rising error counter"
+  },
+  {
+    "t": 89,
+    "event": "clear",
+    "hypothesis": "can_bus+network",
+    "evidence": "five consecutive clean samples; virtual recovery only"
+  }
+]

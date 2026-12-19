@@ -1,0 +1,131 @@
+{
+  "model": "two-inertia current-controlled rotary servo; illustrative nominal parameters",
+  "nominal_parameters": {
+    "Jm": 0.035,
+    "Jl": 0.07,
+    "Bm": 0.04,
+    "Bl": 0.07,
+    "Fc": 0.06,
+    "k": 60.0,
+    "c": 0.65,
+    "Kt": 0.48,
+    "tau_i": 0.012,
+    "imax": 12.0,
+    "R": 0.7,
+    "Kp": 18.0,
+    "Ki": 10.0,
+    "Kd": 1.35
+  },
+  "dt_s": 0.002,
+  "duration_s": 10,
+  "calibration_seeds": [
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109,
+    1110,
+    1111
+  ],
+  "initial_development_seeds": [
+    2200,
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207,
+    2208,
+    2209,
+    2210,
+    2211,
+    2212,
+    2213,
+    2214,
+    2215,
+    2216,
+    2217,
+    2218,
+    2219
+  ],
+  "test_seeds": [
+    3200,
+    3201,
+    3202,
+    3203,
+    3204,
+    3205,
+    3206,
+    3207,
+    3208,
+    3209,
+    3210,
+    3211,
+    3212,
+    3213,
+    3214,
+    3215,
+    3216,
+    3217,
+    3218,
+    3219
+  ],
+  "bootstrap_seed": 991,
+  "thresholds": {
+    "encoder": 0.015,
+    "motor": 0.13,
+    "load": 0.23,
+    "vibration": 2.5389205706417566
+  },
+  "calibration_quantile_99_9": {
+    "encoder": 0.007562740815097457,
+    "motor": 0.06541757625136585,
+    "load": 0.06779461676372463,
+    "vibration": 2.0311364565134054
+  },
+  "alarm_persistence_s": {
+    "encoder": 0.024,
+    "motor": 0.06,
+    "load": 0.06,
+    "vibration": 0.07
+  },
+  "fault_scenarios": {
+    "healthy": [],
+    "load_step": [
+      "load"
+    ],
+    "friction": [
+      "load"
+    ],
+    "vibration": [
+      "vibration"
+    ],
+    "encoder_drift": [
+      "encoder"
+    ],
+    "encoder_dropout": [
+      "encoder"
+    ],
+    "torque_loss": [
+      "motor"
+    ],
+    "combined": [
+      "encoder",
+      "motor",
+      "load"
+    ]
+  },
+  "test_runs": 480,
+  "representative_trace_seed": 3200,
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  }
+}

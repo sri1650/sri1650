@@ -1,0 +1,86 @@
+{
+  "passed": 300,
+  "total": 300,
+  "by_case": [
+    {
+      "case": "normal",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": "",
+      "max_detection_s": "",
+      "median_recovery_s": ""
+    },
+    {
+      "case": "network",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": 2.0,
+      "max_detection_s": 2,
+      "median_recovery_s": 4.0
+    },
+    {
+      "case": "can_bus",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": 2.0,
+      "max_detection_s": 2,
+      "median_recovery_s": 4.0
+    },
+    {
+      "case": "localisation",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": 2.0,
+      "max_detection_s": 2,
+      "median_recovery_s": 4.0
+    },
+    {
+      "case": "tower",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": 4.5,
+      "max_detection_s": 7,
+      "median_recovery_s": 4.0
+    },
+    {
+      "case": "configuration",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": 2.0,
+      "max_detection_s": 2,
+      "median_recovery_s": 4.0
+    },
+    {
+      "case": "mission",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": 2.0,
+      "max_detection_s": 2,
+      "median_recovery_s": 4.0
+    },
+    {
+      "case": "drive",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": 2.0,
+      "max_detection_s": 2,
+      "median_recovery_s": 4.0
+    },
+    {
+      "case": "mixed",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": 2.0,
+      "max_detection_s": 2,
+      "median_recovery_s": 4.0
+    },
+    {
+      "case": "unknown",
+      "passed": 30,
+      "trials": 30,
+      "median_detection_s": 2.0,
+      "max_detection_s": 2,
+      "median_recovery_s": 4.0
+    }
+  ]
+}

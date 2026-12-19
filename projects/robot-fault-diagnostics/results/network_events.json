@@ -1,0 +1,14 @@
+[
+  {
+    "t": 29,
+    "event": "raise",
+    "hypothesis": "network",
+    "evidence": "stale link + RTT/RSSI degradation"
+  },
+  {
+    "t": 89,
+    "event": "clear",
+    "hypothesis": "network",
+    "evidence": "five consecutive clean samples; virtual recovery only"
+  }
+]

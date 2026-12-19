@@ -1,0 +1,14 @@
+[
+  {
+    "t": 29,
+    "event": "raise",
+    "hypothesis": "drive",
+    "evidence": "velocity tracking error + elevated motor current"
+  },
+  {
+    "t": 89,
+    "event": "clear",
+    "hypothesis": "drive",
+    "evidence": "five consecutive clean samples; virtual recovery only"
+  }
+]

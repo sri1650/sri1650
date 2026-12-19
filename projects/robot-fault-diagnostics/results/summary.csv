@@ -1,0 +1,11 @@
+case,passed,trials,median_detection_s,max_detection_s,median_recovery_s
+normal,30,30,,,
+network,30,30,2.0,2,4.0
+can_bus,30,30,2.0,2,4.0
+localisation,30,30,2.0,2,4.0
+tower,30,30,4.5,7,4.0
+configuration,30,30,2.0,2,4.0
+mission,30,30,2.0,2,4.0
+drive,30,30,2.0,2,4.0
+mixed,30,30,2.0,2,4.0
+unknown,30,30,2.0,2,4.0

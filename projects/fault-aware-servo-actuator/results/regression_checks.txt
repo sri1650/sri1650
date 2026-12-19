@@ -1,0 +1,10 @@
+test_dropout_is_observed_and_baseline_stops (test_simulate.TestServoStudy.test_dropout_is_observed_and_baseline_stops) ... ok
+test_finite_and_bounded_actuation (test_simulate.TestServoStudy.test_finite_and_bounded_actuation) ... ok
+test_healthy_policies_are_equivalent (test_simulate.TestServoStudy.test_healthy_policies_are_equivalent) ... ok
+test_matched_trial_inputs (test_simulate.TestServoStudy.test_matched_trial_inputs) ... ok
+test_reproducibility (test_simulate.TestServoStudy.test_reproducibility) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.559s
+
+OK

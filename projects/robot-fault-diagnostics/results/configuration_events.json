@@ -1,0 +1,14 @@
+[
+  {
+    "t": 29,
+    "event": "raise",
+    "hypothesis": "configuration",
+    "evidence": "release and parameter differ from approved baseline"
+  },
+  {
+    "t": 89,
+    "event": "clear",
+    "hypothesis": "configuration",
+    "evidence": "five consecutive clean samples; virtual recovery only"
+  }
+]

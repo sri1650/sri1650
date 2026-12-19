@@ -1,0 +1,14 @@
+[
+  {
+    "t": 29,
+    "event": "raise",
+    "hypothesis": "mission",
+    "evidence": "missing mission acknowledgement with healthy upstream checks"
+  },
+  {
+    "t": 89,
+    "event": "clear",
+    "hypothesis": "mission",
+    "evidence": "five consecutive clean samples; virtual recovery only"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "t": 29,
+    "event": "raise",
+    "hypothesis": "unknown",
+    "evidence": "aborted mission without sufficient root-cause evidence"
+  },
+  {
+    "t": 89,
+    "event": "clear",
+    "hypothesis": "unknown",
+    "evidence": "five consecutive clean samples; virtual recovery only"
+  }
+]

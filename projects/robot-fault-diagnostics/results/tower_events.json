@@ -1,0 +1,14 @@
+[
+  {
+    "t": 32,
+    "event": "raise",
+    "hypothesis": "tower",
+    "evidence": "tower tracking error + elevated current"
+  },
+  {
+    "t": 89,
+    "event": "clear",
+    "hypothesis": "tower",
+    "evidence": "five consecutive clean samples; virtual recovery only"
+  }
+]

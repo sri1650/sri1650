@@ -12,6 +12,7 @@ I develop and validate software for autonomous robots and industrial automation.
 | [R7 Seven-Axis Manipulator and 7 mm Compliant Gripper](projects/r7-soft-gripper-manipulator) | Fusion geometry generator, seven independent transform checks, 7 mm finger optimisation, FEA evidence, CAD, BOM and torque sizing. |
 | [Modular Calcination Module – Revision C](projects/modular-calcination-module) | Thermal and structural screening, 40 valid CAD solids, 44.4% support-steel mass reduction, DFMA and 180-case virtual diagnostic campaign. |
 | [Warehouse Robot Localisation and Reliability](projects/warehouse-localisation) | Robust scan matching and timestamp gating; 70 held-out warehouse runs, 960 recorded-scan registration trials and 29 automated tests. |
+| [Warehouse Robot Fault Diagnostics](projects/robot-fault-diagnostics) | Telemetry replay and incident triage across 300 held-out fault/recovery scenarios; 15 automated tests. |
 
 ## Research and controls portfolio
 
@@ -23,6 +24,7 @@ I develop and validate software for autonomous robots and industrial automation.
 | [Compliant Contact Force Control](projects/compliant-contact-force-control) | Sixty paired trials identified the low-stiffness operating region where scheduled force control performs best. |
 | [Distributed Trust and Verification](projects/distributed-trust-verification) | Context-aware verification reduced classification error from 21.91% to 6.10% across 86,400 held-out decisions. |
 | [Wireless Capsule Power and Feedback Control](projects/wireless-capsule-power-control) | 1,701 model-based experiments on startup losses, sensing schedules, energy and tracking. |
+| [Fault-Aware Servo Actuator Control](projects/fault-aware-servo-actuator) | 480 paired runs; combined-fault RMSE improved 94.6% against nominal PID and 56.0% against redundancy-only PID. |
 
 Each research project contains implementation, reproducible experiments, result tables and carefully stated model assumptions. The studies use numerical test environments; laboratory and physical-device claims are not implied.
 
@@ -58,6 +60,12 @@ Waypoint mission management, navigation interfaces, a LiDAR/IMU-ready robot mode
 A manufacturer-informed **virtual STM32/24 V encoder-gearmotor bench**, with a portable control core, rotary motion sequence, simulated PLC register contracts, synthetic parameter identification and deterministic fault handling. Includes an offline simulation dashboard and a freestanding Cortex-M4 **compile-only** firmware artifact.
 
 **Verified software scope:** 100 Python tests, four native C++ test suites, 16/16 local reproducibility stages, and successful GitHub Actions CI. The virtual study exercised 12 defined fault scenarios and 200 synthetic variation cases. **No physical motor, MCU, fieldbus or safety-rated stopping function has been validated.** [Source, simulated results and engineering limits](projects/industrial-servo-motion-control).
+
+## Additional engineering work
+
+Three supporting automation projects maintain their own access-controlled repositories: an intelligent CAD/CAE motor-bracket workflow, a PLC/HMI indexing-cell integration, and an automated conveyor sorting cell. These cover parametric CAD and solver studies, OpenPLC sequence validation, Modbus integration, HMI and virtual commissioning. Their source remains separately managed.
+
+[Full project directory and verification record](projects/README.md).
 
 ## Technical focus
 
