@@ -1,0 +1,8 @@
+joint,function,axis,distal_mass_including_payload_kg,home_gravity_Nm,bent_gravity_Nm,sampled_gravity_envelope_Nm,max_downstream_inertia_kg_m2,target_speed_deg_s,target_accel_deg_s2,inertial_torque_Nm,friction_allowance_Nm,service_factor,rated_output_target_Nm,peak_output_target_Nm,selected_ratio,gear_efficiency,motor_rated_torque_min_Nm,motor_peak_torque_min_Nm,motor_speed_at_target_rpm,actuator_class,transmission,brake
+J1,Base yaw,Z,10.803741,0.0,0.0,0.0,2.094896,30,60,2.19377,0.15,1.5,3.515656,5.273483,50,0.75,0.093751,0.140626,250.0,50–100 W BLDC servo,Strain-wave / cycloidal,Optional
+J2,Shoulder pitch,Y,8.351832,27.229997,23.653063,27.230034,2.122417,25,50,1.852158,2.723003,1.5,47.707794,71.561691,100,0.75,0.636104,0.954156,416.667,150–300 W BLDC servo,Strain-wave / cycloidal,Required / recommended
+J3,Upper-arm roll,X,7.244772,0.0,1.065434,10.774759,1.138106,45,90,1.787733,1.077476,1.5,20.459951,30.689927,80,0.75,0.340999,0.511499,600.0,100–200 W BLDC servo,Strain-wave / planetary,Optional
+J4,Elbow pitch,Y,5.265722,10.798751,10.168061,10.800759,1.094022,30,60,1.145657,1.080076,1.5,19.539738,29.309606,80,0.75,0.325662,0.488493,400.0,100–200 W BLDC servo,Strain-wave / cycloidal,Required / recommended
+J5,Forearm roll,X,4.295371,0.0,0.237018,3.066099,0.610993,60,120,1.27966,0.30661,1.5,6.978554,10.467831,50,0.75,0.186095,0.279142,500.0,50–100 W BLDC servo,Planetary / strain-wave,Optional
+J6,Wrist pitch,Y,2.943525,3.062813,2.953876,3.066606,0.614012,60,120,1.285983,0.306661,1.5,6.988874,10.483311,50,0.75,0.18637,0.279555,500.0,50–100 W BLDC servo,Planetary / strain-wave,Recommended
+J7,Tool roll,X,2.019821,0.0,0.022152,0.15573,0.040741,90,180,0.127993,0.15,1.5,0.650584,0.975876,20,0.75,0.043372,0.065058,300.0,30–50 W BLDC servo,Planetary,Optional

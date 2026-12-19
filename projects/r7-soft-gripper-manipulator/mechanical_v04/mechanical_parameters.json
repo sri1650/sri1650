@@ -1,0 +1,166 @@
+{
+  "revision": "0.4",
+  "units": "mm",
+  "nominal_tcp_mm": [
+    670,
+    0,
+    140
+  ],
+  "original_seven_joint_axes_unchanged": true,
+  "wrist": {
+    "rotor_x_range": [
+      536,
+      557
+    ],
+    "integral_rotor_flange_x_range": [
+      557,
+      561
+    ],
+    "palm_flange_x_range": [
+      561,
+      565
+    ],
+    "flange_diameter": 48,
+    "pilot_OD_length": [
+      20,
+      2
+    ],
+    "recess_ID_depth": [
+      20.2,
+      2.2
+    ],
+    "bolt_circle_diameter": 36,
+    "bolt_angles_deg": [
+      45,
+      135,
+      225,
+      315
+    ],
+    "screws": "4 x ISO10642 M4x16, smooth nominal thread reference, maximum head envelope8.96x2.48",
+    "screw_top_x": 557.02,
+    "screw_tip_x": 573.02,
+    "counterseat_diameter_angle": [
+      9,
+      90
+    ],
+    "washer_ID_OD_thickness": [
+      4.3,
+      9,
+      0.8
+    ],
+    "nut_AF_thickness": [
+      7,
+      3.2
+    ],
+    "nut_front_x": 569,
+    "screw_tip_clearance_bore_end_x": 574,
+    "assembly": "Insert lower washers/nuts first into bare palm; engage lower screws, then upper hardware. Tighten from the rotor rear before installing the rotor in the wrist socket. Install bearings, shaft, actuator and cover afterward.",
+    "cover_local_roof_thickness": 1.5,
+    "minimum_deck_floor_under_washer_slot": 2.672077938642147
+  },
+  "actuator_reference": {
+    "model": "ROBOTIS XM540-W270",
+    "catalog_mass_kg": 0.165,
+    "native_to_world_rotation_Z_deg": 90,
+    "translation_mm": [
+      575.0,
+      0.0,
+      59.5
+    ],
+    "horn_mating_plane_z": 84,
+    "body_nominal_bounds": [
+      [
+        561.25,
+        -16.75,
+        37.5
+      ],
+      [
+        619.75,
+        16.75,
+        81.5
+      ]
+    ],
+    "complete_reference_lowest_z": 35,
+    "reference_kind": "Manufacturer simplified single solid; horn/case are not separately animated",
+    "step_source": "https://www.robotis.com/service/download.php?no=2084",
+    "drawing_source": "https://www.robotis.com/service/download.php?no=2083",
+    "reference_sha256": "6e0df65638b3a23b12c7ee1114d4d06f5ec2de9e84e3ffddd7e115e8f8faf39f",
+    "body_forward_end_x": 619.75,
+    "connector_access_note": "Vendor lower rear/side recesses near X585..599,Z37.5..42 remain below bracket bottom Z47; plugs and cable bend envelopes are not modeled"
+  },
+  "coupler": {
+    "flange_OD_thickness": [
+      30,
+      3
+    ],
+    "flange_z_range": [
+      84,
+      87
+    ],
+    "hub_OD": 14,
+    "hub_top_z": 114,
+    "horn_bolt_pattern": "4 of 8 M2.5 holes on22 PCD; positions0/90/180/270degrees",
+    "horn_screws": "4 x M2.5x5 socket screws;3mm flange;2mm nominal horn engagement",
+    "horn_allowed_max_penetration": 2.5,
+    "central_boss_clearance_ID": 11.5,
+    "central_boss_clearance_top_z": 92,
+    "shaft_lower_tip_z": 96,
+    "shaft_nominal_diameter": 6,
+    "D_bore_diameter": 6.2,
+    "D_shaft_flat_x": 573,
+    "D_bore_flat_x": 572.9,
+    "engagement_length": 18,
+    "split_width": 0.8,
+    "clamp_fastener": "M3x16 socket screw and M3 nut"
+  },
+  "brackets": {
+    "side_plate_thickness": 3,
+    "x_range": [
+      572,
+      618
+    ],
+    "y_contact_planes": [
+      -16.75,
+      16.75
+    ],
+    "motor_hole_x": [
+      581,
+      613
+    ],
+    "motor_hole_z": [
+      51.5,
+      67.5
+    ],
+    "motor_screws": "8 x M2.5x6 socket screws;3mm bracket and3mm nominal case engagement",
+    "case_allowed_max_penetration": 4,
+    "palm_hole_positions_XY": [
+      [
+        582,
+        -26
+      ],
+      [
+        582,
+        26
+      ],
+      [
+        610,
+        -26
+      ],
+      [
+        610,
+        26
+      ]
+    ],
+    "palm_screws": "4 x M3x12 socket screws and M3 nuts; deck4mm + flange3mm"
+  },
+  "qualification_limits": [
+    "Threads are smooth clearance/engagement envelopes; no helical threads or preload are solved.",
+    "Wrist bolt preload, flange material strength, thin sections, fatigue and shaft retention in the original wrist are unqualified.",
+    "The split hub requires controlled clamping and coaxial assembly; angular/parallel misalignment capacity is not established.",
+    "Motor choice is a dimensional benchmark; continuous torque, speed, controller, power supply and thermal operation are unqualified.",
+    "Cover removal is required for upper nut access. Coupler removal is required for the original horn retention screw.",
+    "No cable plug or bend-radius envelope is asserted; vendor lower rear/side connector recesses remain below the bracket bottom at Z47.",
+    "All gripper parts are rigidly grouped in the native replacement payload; soft-finger and tendon deformation are not simulated.",
+    "Two arm snapshots are checked, not the full motion path."
+  ]
+}

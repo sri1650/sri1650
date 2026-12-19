@@ -1,0 +1,256 @@
+{
+  "solid_count": 40,
+  "valid_step": true,
+  "positive_intersections": [],
+  "exact_pair_checks": 32,
+  "bbox_mm": [
+    850.0,
+    320.0,
+    332.0
+  ],
+  "old_support_mass_kg": 23.294546192452938,
+  "new_support_mass_kg": 12.954170393046596,
+  "parts": [
+    {
+      "name": "tube_800_OD100_ID90",
+      "material": "FeCrAl candidate",
+      "group": "thermal_core",
+      "volume_mm3": 1193805.2083641212
+    },
+    {
+      "name": "base_drilled",
+      "material": "steel",
+      "group": "base",
+      "volume_mm3": 2167856.991841897
+    },
+    {
+      "name": "reference_plate",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 308727.17798963323
+    },
+    {
+      "name": "reference_foot",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 56073.185970355364
+    },
+    {
+      "name": "reference_gusset_1",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 2448.0
+    },
+    {
+      "name": "reference_gusset_2",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 2447.9999999999995
+    },
+    {
+      "name": "reference_gusset_3",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 2447.9999999999995
+    },
+    {
+      "name": "reference_gusset_4",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 2447.9999999999995
+    },
+    {
+      "name": "reference_keeper",
+      "material": "steel",
+      "group": "retention",
+      "volume_mm3": 18680.035940257483
+    },
+    {
+      "name": "slide_plate",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 308727.17798963323
+    },
+    {
+      "name": "slide_foot",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 56073.185970355364
+    },
+    {
+      "name": "slide_gusset_1",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 2448.0
+    },
+    {
+      "name": "slide_gusset_2",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 2447.9999999999995
+    },
+    {
+      "name": "slide_gusset_3",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 2447.9999999999995
+    },
+    {
+      "name": "slide_gusset_4",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 2447.9999999999995
+    },
+    {
+      "name": "slide_keeper",
+      "material": "steel",
+      "group": "retention",
+      "volume_mm3": 18680.035940257483
+    },
+    {
+      "name": "housing_A_plate",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 341520.8445312228
+    },
+    {
+      "name": "housing_A_foot",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 102873.18597035532
+    },
+    {
+      "name": "housing_A_gusset_1",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 1530.0000000000002
+    },
+    {
+      "name": "housing_A_gusset_2",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 1530.0000000000002
+    },
+    {
+      "name": "housing_A_gusset_3",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 1530.0000000000002
+    },
+    {
+      "name": "housing_A_gusset_4",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 1530.0000000000002
+    },
+    {
+      "name": "housing_B_plate",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 341520.8445312228
+    },
+    {
+      "name": "housing_B_foot",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 102873.18597035532
+    },
+    {
+      "name": "housing_B_gusset_1",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 1530.0000000000002
+    },
+    {
+      "name": "housing_B_gusset_2",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 1530.0000000000002
+    },
+    {
+      "name": "housing_B_gusset_3",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 1530.0000000000002
+    },
+    {
+      "name": "housing_B_gusset_4",
+      "material": "steel",
+      "group": "supports",
+      "volume_mm3": 1530.0000000000002
+    },
+    {
+      "name": "datum_collar_L_top",
+      "material": "alloy TBD",
+      "group": "retention",
+      "volume_mm3": 22807.829485848877
+    },
+    {
+      "name": "datum_collar_L_bottom",
+      "material": "alloy TBD",
+      "group": "retention",
+      "volume_mm3": 22807.82948584889
+    },
+    {
+      "name": "datum_collar_R_top",
+      "material": "alloy TBD",
+      "group": "retention",
+      "volume_mm3": 22807.829485848877
+    },
+    {
+      "name": "datum_collar_R_bottom",
+      "material": "alloy TBD",
+      "group": "retention",
+      "volume_mm3": 22807.82948584889
+    },
+    {
+      "name": "insulation_half_1",
+      "material": "insulation",
+      "group": "thermal_core",
+      "volume_mm3": 8246680.715673206
+    },
+    {
+      "name": "shell_half_1",
+      "material": "steel candidate",
+      "group": "thermal_core",
+      "volume_mm3": 316672.53948185034
+    },
+    {
+      "name": "insulation_half_2",
+      "material": "insulation",
+      "group": "thermal_core",
+      "volume_mm3": 8246680.715673208
+    },
+    {
+      "name": "shell_half_2",
+      "material": "steel candidate",
+      "group": "thermal_core",
+      "volume_mm3": 316672.5394818485
+    },
+    {
+      "name": "shell_band_A_top",
+      "material": "steel candidate",
+      "group": "retention",
+      "volume_mm3": 44815.79096941417
+    },
+    {
+      "name": "shell_band_A_bottom",
+      "material": "steel candidate",
+      "group": "retention",
+      "volume_mm3": 44815.79096941443
+    },
+    {
+      "name": "shell_band_B_top",
+      "material": "steel candidate",
+      "group": "retention",
+      "volume_mm3": 44815.79096941417
+    },
+    {
+      "name": "shell_band_B_bottom",
+      "material": "steel candidate",
+      "group": "retention",
+      "volume_mm3": 44815.79096941443
+    }
+  ],
+  "limits": "Fastener holes only, bolts/nuts omitted. Weld beads, preload, hot contact, tolerance, wear, insulation radial compliance and plant interfaces unqualified. Service drawing is exploded for clarity; lifting and access plan not approved."
+}

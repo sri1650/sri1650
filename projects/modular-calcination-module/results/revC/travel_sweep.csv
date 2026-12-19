@@ -1,0 +1,5 @@
+hot_C,uniform_growth_mm,concept_axial_budget_mm,tolerance_reserve_mm,assembly_reserve_mm,net_axial_margin_mm,radial_growth_mm,keeper_cold_clearance_mm,vertical_top_growth_mm,keeper_top_margin_before_tolerance_mm
+200,1.584,20,2,2,14.416,0.099,2,0.198,1.802
+750,8.176,20,2,2,7.824,0.511,2,1.022,0.978
+900,10.2784,20,2,2,5.7216000000000005,0.6424,2,1.2848,0.7152000000000001
+1000,11.76,20,2,2,4.24,0.735,2,1.47,0.53

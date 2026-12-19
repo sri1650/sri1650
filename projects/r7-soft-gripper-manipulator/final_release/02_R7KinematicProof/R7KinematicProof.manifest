@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "OpenAI",
+  "description": "Performs seven independently verified 0.5-degree occurrence-transform checks and toggles the final R7 arm between HOME and BENT.",
+  "supportedOS": "mac|win",
+  "editEnabled": true,
+  "version": "1.0.1-final",
+  "runOnStartup": false
+}

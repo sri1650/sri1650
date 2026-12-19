@@ -1,0 +1,86 @@
+{
+  "thermal": {
+    "elements": 120,
+    "element_mm": 0.625,
+    "h": 8.0,
+    "eps": 0.8,
+    "k": 0.12,
+    "outer_K": 353.6522336170499,
+    "outer_C": 80.50223361704991,
+    "heat_W": 269.7355436130201,
+    "balance_W": -1.2505552149377763e-12,
+    "exact_outer_K": 353.6519334895954,
+    "exact_heat_W": 269.7340325717023,
+    "error_K": 0.0003001274544658372
+  },
+  "cooling_cases": [
+    {
+      "case": "both",
+      "elements": 120,
+      "element_mm": 0.625,
+      "h": 8,
+      "eps": 0.8,
+      "k": 0.12,
+      "outer_K": 353.6522336170499,
+      "outer_C": 80.50223361704991,
+      "heat_W": 269.7355436130201,
+      "balance_W": -1.2505552149377763e-12,
+      "exact_outer_K": 353.6519334895954,
+      "exact_heat_W": 269.7340325717023,
+      "error_K": 0.0003001274544658372
+    },
+    {
+      "case": "convection_only",
+      "elements": 120,
+      "element_mm": 0.625,
+      "h": 8,
+      "eps": 0,
+      "k": 0.12,
+      "outer_K": 395.05244302419624,
+      "outer_C": 121.90244302419626,
+      "heat_W": 256.10877311013246,
+      "balance_W": -1.4779288903810084e-12,
+      "exact_outer_K": 395.05190527808736,
+      "exact_heat_W": 256.1074216067538,
+      "error_K": 0.0005377461088755808
+    },
+    {
+      "case": "radiation_only",
+      "elements": 120,
+      "element_mm": 0.625,
+      "h": 0,
+      "eps": 0.8,
+      "k": 0.12,
+      "outer_K": 398.711267648848,
+      "outer_C": 125.561267648848,
+      "heat_W": 254.90448056706737,
+      "balance_W": 7.958078640513122e-13,
+      "exact_outer_K": 398.71088175411285,
+      "exact_heat_W": 254.90308626992265,
+      "error_K": 0.000385894735131842
+    }
+  ],
+  "beam_span": {
+    "elements": 64,
+    "case": "equivalent_span",
+    "payload_kg": 2.0,
+    "peak_nodal_deflection_mm": 0.0012225856392888144,
+    "peak_end_bending_MPa": 0.22821598599921114,
+    "reaction_left_N": 51.36731595155991,
+    "reaction_right_N": 51.367315960873135,
+    "force_balance_N": 1.5445067447217298e-09
+  },
+  "beam_overhang": {
+    "elements": 64,
+    "case": "full_tube_overhang",
+    "payload_kg": 2.0,
+    "peak_nodal_deflection_mm": 0.0007946806654762571,
+    "peak_end_bending_MPa": 0.15214399065364614,
+    "reaction_left_N": 51.36731595493219,
+    "reaction_right_N": 51.3673159570093,
+    "force_balance_N": 1.0529532801228925e-09
+  },
+  "fusion_reported_min_K": 398.266,
+  "unresolved_fusion_delta_K": 44.61376638295013,
+  "note": "Fusion discrepancy unresolved; independent FE verifies the defined reduced-order model, not Fusion settings or physical hardware."
+}

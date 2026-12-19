@@ -1,0 +1,24 @@
+{
+  "release": "R7_WORKING_7DOF_7MM_FINAL_2026-11-20",
+  "recommended_run_order": [
+    "01_R7BuildGeometry",
+    "02_R7KinematicProof"
+  ],
+  "geometry": {
+    "components": 8,
+    "finger_web_mm": 7.0,
+    "finger_dimensions_mm": [
+      95.0,
+      18.0,
+      24.0
+    ]
+  },
+  "kinematic_validation": {
+    "independent_checks": 7,
+    "passed": 7,
+    "motion_mode": "scripted_forward_kinematics_ignore_joints"
+  },
+  "native_joint_solver_claim": false,
+  "material_validation_claim": false,
+  "preserved_reference": "reference/R7_Soft_Arm_Mechanical_v04.f3d"
+}

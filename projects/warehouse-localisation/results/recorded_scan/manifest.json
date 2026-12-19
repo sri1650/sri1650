@@ -1,0 +1,23 @@
+{
+  "data": "recorded indoor scan geometry; injected rigid transforms, occlusions, outliers and noise",
+  "source_repository": "YoloPopo/SLAM-Scan-Matching",
+  "blob_sha": {
+    "intel": "3017aff0d227860e611cff1370e3d43d3d2488be",
+    "csail": "70e4652a40b1f28e9f2f221b98655bdeafefc587"
+  },
+  "selected_scans": 24,
+  "used_scans": 24,
+  "excluded": [],
+  "trial_count": 960,
+  "families": [
+    "clean",
+    "outliers_15",
+    "outliers_30",
+    "sector_occlusion",
+    "mixed"
+  ],
+  "repeats_per_scan_family": 8,
+  "elapsed_s": 3.545099659000016,
+  "acceptance": "translation <= 0.10 m AND absolute yaw <= 3 degrees",
+  "actual_trajectory_ground_truth": false
+}

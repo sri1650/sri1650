@@ -1,0 +1,16 @@
+Preserved arm group: Base
+Preserved arm group: ShoulderYaw
+Preserved arm group: ShoulderPitch
+Preserved arm group: UpperArm
+Preserved arm group: Elbow
+Preserved arm group: Forearm
+Preserved arm group: WristPitch
+Replacement Tool: 51 solids; 3 route-reference objects
+Custom part: Wrist_integral_rotor_flange_and_pilot_v04 mesh_passed= True
+Custom part: Palm_flange_nut_access_and_motor_mount_v04 mesh_passed= True
+Custom part: Palm_cover_with_upper_nut_reliefs_v04 mesh_passed= True
+Custom part: 6mm_input_D_shaft_extended_to_Z96_v04 mesh_passed= True
+Custom part: Horn_to_D_shaft_split_clamp_coupler_v04 mesh_passed= True
+Custom part: XM540_side_bracket_-1_v04 mesh_passed= True
+Custom part: XM540_side_bracket_1_v04 mesh_passed= True
+Previews corrected; master STEP files untouched

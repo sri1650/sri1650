@@ -1,0 +1,208 @@
+{
+  "process_nominal": {
+    "feed_kg_h": 1,
+    "purity": 0.98,
+    "conversion": 0.9,
+    "sensible_recovery_fraction": 0.0,
+    "insulation_mm": 75,
+    "co2_kg_h": 0.38782584976919854,
+    "cao_kg_h": 0.49417415023080147,
+    "residual_feed_kg_h": 0.118,
+    "mass_balance_kg_h": 0.0,
+    "reaction_W": 435.72527626241435,
+    "sensible_W": 244.44444444444443,
+    "recovered_W": 0.0,
+    "radial_W": 269.9602153677236,
+    "modelled_total_W": 950.1299360745825,
+    "modelled_kWh_kg_CO2": 2.4498881047769774,
+    "reaction_fraction": 0.4585954612298535
+  },
+  "process_baseline_25mm": {
+    "feed_kg_h": 1,
+    "purity": 0.98,
+    "conversion": 0.9,
+    "sensible_recovery_fraction": 0.0,
+    "insulation_mm": 25,
+    "co2_kg_h": 0.38782584976919854,
+    "cao_kg_h": 0.49417415023080147,
+    "residual_feed_kg_h": 0.118,
+    "mass_balance_kg_h": 0.0,
+    "reaction_W": 435.72527626241435,
+    "sensible_W": 244.44444444444443,
+    "recovered_W": 0.0,
+    "radial_W": 537.663879857392,
+    "modelled_total_W": 1217.833600564251,
+    "modelled_kWh_kg_CO2": 3.140155823261919,
+    "reaction_fraction": 0.3577872018480461
+  },
+  "process_hypothetical_recovery": {
+    "feed_kg_h": 1,
+    "purity": 0.98,
+    "conversion": 0.9,
+    "sensible_recovery_fraction": 0.5,
+    "insulation_mm": 75,
+    "co2_kg_h": 0.38782584976919854,
+    "cao_kg_h": 0.49417415023080147,
+    "residual_feed_kg_h": 0.118,
+    "mass_balance_kg_h": 0.0,
+    "reaction_W": 435.72527626241435,
+    "sensible_W": 244.44444444444443,
+    "recovered_W": 122.22222222222221,
+    "radial_W": 269.9602153677236,
+    "modelled_total_W": 827.9077138523603,
+    "modelled_kWh_kg_CO2": 2.1347409264881687,
+    "reaction_fraction": 0.5262969156730393
+  },
+  "process_total_reduction_pct": 21.981957499418236,
+  "travel_900": {
+    "hot_C": 900,
+    "uniform_growth_mm": 10.2784,
+    "concept_axial_budget_mm": 20,
+    "tolerance_reserve_mm": 2,
+    "assembly_reserve_mm": 2,
+    "net_axial_margin_mm": 5.7216000000000005,
+    "radial_growth_mm": 0.6424,
+    "keeper_cold_clearance_mm": 2,
+    "vertical_top_growth_mm": 1.2848,
+    "keeper_top_margin_before_tolerance_mm": 0.7152000000000001
+  },
+  "travel_1000": {
+    "hot_C": 1000,
+    "uniform_growth_mm": 11.76,
+    "concept_axial_budget_mm": 20,
+    "tolerance_reserve_mm": 2,
+    "assembly_reserve_mm": 2,
+    "net_axial_margin_mm": 4.24,
+    "radial_growth_mm": 0.735,
+    "keeper_cold_clearance_mm": 2,
+    "vertical_top_growth_mm": 1.47,
+    "keeper_top_margin_before_tolerance_mm": 0.53
+  },
+  "support_mass_reduction_pct": 44.38968552543196,
+  "support_costs": [
+    {
+      "design": "thick",
+      "quantity": 1,
+      "net_steel_kg": 23.294546192452938,
+      "stock_yield": 0.65,
+      "material_GBP": 125.43217180551582,
+      "setup_per_unit_GBP": 192.5,
+      "processing_GBP": 137.5,
+      "assembly_GBP": 17.5,
+      "overhead_fraction": 0.15,
+      "support_set_GBP": 543.8719975763432,
+      "batch_GBP": 543.8719975763432
+    },
+    {
+      "design": "fabricated",
+      "quantity": 1,
+      "net_steel_kg": 12.954170393046596,
+      "stock_yield": 0.85,
+      "material_GBP": 53.34070161842716,
+      "setup_per_unit_GBP": 302.5,
+      "processing_GBP": 82.5,
+      "assembly_GBP": 17.5,
+      "overhead_fraction": 0.15,
+      "support_set_GBP": 524.2168068611912,
+      "batch_GBP": 524.2168068611912
+    },
+    {
+      "design": "thick",
+      "quantity": 100,
+      "net_steel_kg": 23.294546192452938,
+      "stock_yield": 0.65,
+      "material_GBP": 125.43217180551582,
+      "setup_per_unit_GBP": 1.925,
+      "processing_GBP": 137.5,
+      "assembly_GBP": 17.5,
+      "overhead_fraction": 0.15,
+      "support_set_GBP": 324.7107475763431,
+      "batch_GBP": 32471.074757634313
+    },
+    {
+      "design": "fabricated",
+      "quantity": 100,
+      "net_steel_kg": 12.954170393046596,
+      "stock_yield": 0.85,
+      "material_GBP": 53.34070161842716,
+      "setup_per_unit_GBP": 3.025,
+      "processing_GBP": 82.5,
+      "assembly_GBP": 17.5,
+      "overhead_fraction": 0.15,
+      "support_set_GBP": 179.82055686119122,
+      "batch_GBP": 17982.05568611912
+    },
+    {
+      "design": "thick",
+      "quantity": 1000,
+      "net_steel_kg": 23.294546192452938,
+      "stock_yield": 0.65,
+      "material_GBP": 125.43217180551582,
+      "setup_per_unit_GBP": 0.1925,
+      "processing_GBP": 137.5,
+      "assembly_GBP": 17.5,
+      "overhead_fraction": 0.15,
+      "support_set_GBP": 322.7183725763432,
+      "batch_GBP": 322718.3725763432
+    },
+    {
+      "design": "fabricated",
+      "quantity": 1000,
+      "net_steel_kg": 12.954170393046596,
+      "stock_yield": 0.85,
+      "material_GBP": 53.34070161842716,
+      "setup_per_unit_GBP": 0.3025,
+      "processing_GBP": 82.5,
+      "assembly_GBP": 17.5,
+      "overhead_fraction": 0.15,
+      "support_set_GBP": 176.68968186119122,
+      "batch_GBP": 176689.68186119123
+    }
+  ],
+  "virtual_campaign": [
+    {
+      "scenario": "nominal",
+      "trials": 30,
+      "passes": 30,
+      "median_latency_s": null,
+      "max_latency_s": null
+    },
+    {
+      "scenario": "insulation_degradation",
+      "trials": 30,
+      "passes": 30,
+      "median_latency_s": 13.0,
+      "max_latency_s": 14
+    },
+    {
+      "scenario": "cooling_reduction",
+      "trials": 30,
+      "passes": 30,
+      "median_latency_s": 13.0,
+      "max_latency_s": 15
+    },
+    {
+      "scenario": "probe_bias",
+      "trials": 30,
+      "passes": 30,
+      "median_latency_s": 4.0,
+      "max_latency_s": 4
+    },
+    {
+      "scenario": "probe_dropout",
+      "trials": 30,
+      "passes": 30,
+      "median_latency_s": 4.0,
+      "max_latency_s": 4
+    },
+    {
+      "scenario": "support_binding",
+      "trials": 30,
+      "passes": 30,
+      "median_latency_s": 15.0,
+      "max_latency_s": 16
+    }
+  ],
+  "virtual_passes": 180,
+  "virtual_trials": 180
+}

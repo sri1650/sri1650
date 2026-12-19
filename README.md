@@ -5,6 +5,14 @@ United Kingdom · MSc in Mechatronics & Intelligent Machines
 
 I develop and validate software for autonomous robots and industrial automation. My engineering projects span **robot navigation, vision-guided manipulation, visual–inertial state estimation, and multi-robot factory orchestration**. I focus on clear software interfaces, predictable failure handling, and evidence from automated tests and reproducible simulation.
 
+## Mechanical design and field robotics
+
+| Project | Engineering focus and evidence |
+|---|---|
+| [R7 Seven-Axis Manipulator and 7 mm Compliant Gripper](projects/r7-soft-gripper-manipulator) | Fusion geometry generator, seven independent transform checks, 7 mm finger optimisation, FEA evidence, CAD, BOM and torque sizing. |
+| [Modular Calcination Module – Revision C](projects/modular-calcination-module) | Thermal and structural screening, 40 valid CAD solids, 44.4% support-steel mass reduction, DFMA and 180-case virtual diagnostic campaign. |
+| [Warehouse Robot Localisation and Reliability](projects/warehouse-localisation) | Robust scan matching and timestamp gating; 70 held-out warehouse runs, 960 recorded-scan registration trials and 29 automated tests. |
+
 ## Research and controls portfolio
 
 | Project | Engineering focus and evidence |

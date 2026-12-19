@@ -1,0 +1,14 @@
+R7 SOFT ARM - ANALYTICAL CHECK RESULTS
+All checks concern the mathematical concept model only.
+
+PASS | Home TCP equals [650, 0, 140] mm | 0.0
+PASS | Home joint centres match specification | 0.0
+PASS | Analytic positional Jacobian matches finite difference | 4.941785869405635e-11
+PASS | Gravity holding torques match potential-energy gradient | 1.7284973452547092e-09
+PASS | Bent pose has full 6D task-space rank | 6
+PASS | Straight home is correctly identified as singular | 4
+PASS | Horizontal gravity pitch torques match hand calculation | [15.644497500000002, 5.6922524999999995, 1.5156450000000004]
+PASS | Constructed bent configurations load J3 and J5 | [5.6922524999999995, 1.5156450000000004]
+PASS | 25 mm payload eccentricity produces wrist-roll load | 0.12262500000000001
+
+No Fusion runtime, collision, FEA, hardware, or soft-material simulation tests are represented here.

@@ -1,0 +1,211 @@
+{
+  "version": "1.0.0-final",
+  "document_save_name": "R7_Soft_Arm_Clean_7DOF_7mm_FINAL",
+  "units": "mm",
+  "nominal_home_tcp_mm": 670.0,
+  "payload_target_kg": 0.5,
+  "components": [
+    "Base",
+    "ShoulderYaw",
+    "ShoulderPitch",
+    "UpperArm",
+    "Elbow",
+    "Forearm",
+    "WristPitch",
+    "Tool"
+  ],
+  "joint_positions_mm": {
+    "J1_Base_yaw": [
+      0.0,
+      0.0,
+      72.0
+    ],
+    "J2_Shoulder_pitch": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "J3_Upperarm_roll": [
+      60.0,
+      0.0,
+      180.0
+    ],
+    "J4_Elbow_pitch": [
+      250.0,
+      0.0,
+      180.0
+    ],
+    "J5_Forearm_roll": [
+      300.0,
+      0.0,
+      180.0
+    ],
+    "J6_Wrist_pitch": [
+      450.0,
+      0.0,
+      180.0
+    ],
+    "J7_Tool_roll": [
+      530.0,
+      0.0,
+      180.0
+    ]
+  },
+  "joint_axes": {
+    "J1_Base_yaw": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "J2_Shoulder_pitch": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "J3_Upperarm_roll": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "J4_Elbow_pitch": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "J5_Forearm_roll": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "J6_Wrist_pitch": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "J7_Tool_roll": [
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  "joint_limits_deg": {
+    "J1_Base_yaw": [
+      -170.0,
+      170.0
+    ],
+    "J2_Shoulder_pitch": [
+      -70.0,
+      110.0
+    ],
+    "J3_Upperarm_roll": [
+      -170.0,
+      170.0
+    ],
+    "J4_Elbow_pitch": [
+      -135.0,
+      10.0
+    ],
+    "J5_Forearm_roll": [
+      -170.0,
+      170.0
+    ],
+    "J6_Wrist_pitch": [
+      -95.0,
+      95.0
+    ],
+    "J7_Tool_roll": [
+      -180.0,
+      180.0
+    ]
+  },
+  "bent_pose_deg": {
+    "J1_Base_yaw": -10.0,
+    "J2_Shoulder_pitch": 35.0,
+    "J3_Upperarm_roll": 10.0,
+    "J4_Elbow_pitch": -55.0,
+    "J5_Forearm_roll": 0.0,
+    "J6_Wrist_pitch": 30.0,
+    "J7_Tool_roll": 0.0
+  },
+  "finger": {
+    "length_mm": 95.0,
+    "thickness_mm": 18.0,
+    "width_mm": 24.0,
+    "web_mm": 7.0,
+    "slot_width_mm": 4.0,
+    "slot_radius_mm": 2.0,
+    "slot_starts_mm": [
+      26.0,
+      38.0,
+      50.0,
+      62.0,
+      74.0,
+      86.0
+    ],
+    "clamp_hole_diameter_mm": 3.4,
+    "clamp_hole_x_mm": [
+      8.0,
+      16.0
+    ],
+    "tendon_bore_diameter_mm": 2.0,
+    "tendon_bore_y_mm": 3.0,
+    "tendon_bore_z_mm": 12.0,
+    "anchor_hole_diameter_mm": 2.0,
+    "anchor_x_mm": 92.0,
+    "anchor_y_mm": 3.0,
+    "gap_mm": 30.0,
+    "start_x_mm": 45.0
+  },
+  "provisional_material": {
+    "name": "R7_PROVISIONAL_E25_NU049_NOT_VALIDATED",
+    "favorite_fallback_name": "Rubber, Black",
+    "density_g_cm3": 1.2,
+    "youngs_modulus_reference_MPa": 25.0,
+    "poissons_ratio_reference": 0.49,
+    "A01_MPa": 0.838926,
+    "A10_MPa": 3.355705,
+    "D1_MPa": 208.333333,
+    "status": "SENSITIVITY ONLY - not fitted to measured printed TPU data"
+  },
+  "fea_evidence": {
+    "selected_web_mm": 7.0,
+    "tip_load_N": 5.0,
+    "coarse_mesh_result": {
+      "nodes": 20328,
+      "elements": 12034,
+      "max_displacement_mm": 22.221,
+      "max_equivalent_strain": 0.147,
+      "max_von_mises_MPa": 2.102,
+      "integrated_reaction_N": 4.999
+    },
+    "refined_2mm_mesh_result": {
+      "nodes": 39308,
+      "elements": 24150,
+      "max_displacement_mm": 23.156,
+      "max_equivalent_strain": 0.184,
+      "max_von_mises_MPa": 2.84,
+      "integrated_reaction_N": 4.998
+    },
+    "displacement_change_percent": 4.21,
+    "limitation": "Local peak stress/strain remain mesh-sensitive; material is provisional."
+  },
+  "moving_components": [
+    "ShoulderYaw",
+    "ShoulderPitch",
+    "UpperArm",
+    "Elbow",
+    "Forearm",
+    "WristPitch",
+    "Tool"
+  ],
+  "joint_order": [
+    "J1_Base_yaw",
+    "J2_Shoulder_pitch",
+    "J3_Upperarm_roll",
+    "J4_Elbow_pitch",
+    "J5_Forearm_roll",
+    "J6_Wrist_pitch",
+    "J7_Tool_roll"
+  ],
+  "release_note": "Final reproducible package: native 8-component geometry with 7 mm compliant fingers; motion validated by deterministic seven-axis forward kinematics, not the native Fusion joint solver."
+}

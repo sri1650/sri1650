@@ -1,0 +1,53 @@
+part,group,qty,candidate_material,volume_mm3,indicative_mass_kg,manufacturing_route,maturity
+tube_800_OD100_ID90,thermal_core,1,FeCrAl candidate,1193805.21,8.476,supplier tube; cut length; verify alloy and end interface,Concept only
+base_drilled,base,1,steel,2167856.99,17.0177,cut/drill plate,Concept only
+reference_plate,supports,1,steel,308727.18,2.4235,laser/waterjet cut and deburr,Concept only
+reference_foot,supports,1,steel,56073.19,0.4402,laser/waterjet cut and deburr,Concept only
+reference_gusset_1,supports,1,steel,2448.0,0.0192,laser/waterjet cut and deburr,Concept only
+reference_gusset_2,supports,1,steel,2448.0,0.0192,laser/waterjet cut and deburr,Concept only
+reference_gusset_3,supports,1,steel,2448.0,0.0192,laser/waterjet cut and deburr,Concept only
+reference_gusset_4,supports,1,steel,2448.0,0.0192,laser/waterjet cut and deburr,Concept only
+reference_keeper,retention,1,steel,18680.04,0.1466,vendor formed or machined; review,Concept only
+slide_plate,supports,1,steel,308727.18,2.4235,laser/waterjet cut and deburr,Concept only
+slide_foot,supports,1,steel,56073.19,0.4402,laser/waterjet cut and deburr,Concept only
+slide_gusset_1,supports,1,steel,2448.0,0.0192,laser/waterjet cut and deburr,Concept only
+slide_gusset_2,supports,1,steel,2448.0,0.0192,laser/waterjet cut and deburr,Concept only
+slide_gusset_3,supports,1,steel,2448.0,0.0192,laser/waterjet cut and deburr,Concept only
+slide_gusset_4,supports,1,steel,2448.0,0.0192,laser/waterjet cut and deburr,Concept only
+slide_keeper,retention,1,steel,18680.04,0.1466,vendor formed or machined; review,Concept only
+housing_A_plate,supports,1,steel,341520.84,2.6809,laser/waterjet cut and deburr,Concept only
+housing_A_foot,supports,1,steel,102873.19,0.8076,laser/waterjet cut and deburr,Concept only
+housing_A_gusset_1,supports,1,steel,1530.0,0.012,laser/waterjet cut and deburr,Concept only
+housing_A_gusset_2,supports,1,steel,1530.0,0.012,laser/waterjet cut and deburr,Concept only
+housing_A_gusset_3,supports,1,steel,1530.0,0.012,laser/waterjet cut and deburr,Concept only
+housing_A_gusset_4,supports,1,steel,1530.0,0.012,laser/waterjet cut and deburr,Concept only
+housing_B_plate,supports,1,steel,341520.84,2.6809,laser/waterjet cut and deburr,Concept only
+housing_B_foot,supports,1,steel,102873.19,0.8076,laser/waterjet cut and deburr,Concept only
+housing_B_gusset_1,supports,1,steel,1530.0,0.012,laser/waterjet cut and deburr,Concept only
+housing_B_gusset_2,supports,1,steel,1530.0,0.012,laser/waterjet cut and deburr,Concept only
+housing_B_gusset_3,supports,1,steel,1530.0,0.012,laser/waterjet cut and deburr,Concept only
+housing_B_gusset_4,supports,1,steel,1530.0,0.012,laser/waterjet cut and deburr,Concept only
+datum_collar_L_top,retention,1,alloy TBD,22807.83,,vendor formed or machined; review,Concept only
+datum_collar_L_bottom,retention,1,alloy TBD,22807.83,,vendor formed or machined; review,Concept only
+datum_collar_R_top,retention,1,alloy TBD,22807.83,,vendor formed or machined; review,Concept only
+datum_collar_R_bottom,retention,1,alloy TBD,22807.83,,vendor formed or machined; review,Concept only
+insulation_half_1,thermal_core,1,insulation,8246680.72,,supplier-cut split insulation; compliance review,Concept only
+shell_half_1,thermal_core,1,steel candidate,316672.54,2.4859,roll sheet; trim and deburr,Concept only
+insulation_half_2,thermal_core,1,insulation,8246680.72,,supplier-cut split insulation; compliance review,Concept only
+shell_half_2,thermal_core,1,steel candidate,316672.54,2.4859,roll sheet; trim and deburr,Concept only
+shell_band_A_top,retention,1,steel candidate,44815.79,0.3518,vendor formed or machined; review,Concept only
+shell_band_A_bottom,retention,1,steel candidate,44815.79,0.3518,vendor formed or machined; review,Concept only
+shell_band_B_top,retention,1,steel candidate,44815.79,0.3518,vendor formed or machined; review,Concept only
+shell_band_B_bottom,retention,1,steel candidate,44815.79,0.3518,vendor formed or machined; review,Concept only
+base_fasteners,retention,16,grade TBD,,,M8 concept through-holes; nuts/underside clearance review,Not modelled
+keeper_fasteners,retention,4,grade TBD,,,M6 concept; engagement and preload TBD,Not modelled
+collar_fasteners,retention,4,grade TBD,,,"M6 concept; temperature, slip and preload TBD",Not modelled
+shell_band_fasteners,retention,4,grade TBD,,,M6 concept; thermal cycling and preload TBD,Not modelled
+guard,open,TBD,TBD,,,requires competent design review,Not modelled
+thermal isolation pads,open,TBD,TBD,,,requires competent design review,Not modelled
+heater,open,TBD,TBD,,,requires competent design review,Not modelled
+electrical protection,open,TBD,TBD,,,requires competent design review,Not modelled
+end seals and interfaces,open,TBD,TBD,,,requires competent design review,Not modelled
+gas and particulate handling,open,TBD,TBD,,,requires competent design review,Not modelled
+insulation compliance,open,TBD,TBD,,,requires competent design review,Not modelled
+instrumentation brackets and probes,open,TBD,TBD,,,requires competent design review,Not modelled

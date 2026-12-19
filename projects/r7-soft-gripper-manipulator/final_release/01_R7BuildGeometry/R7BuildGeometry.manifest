@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "OpenAI",
+  "description": "Creates the final eight-component R7 geometry with two 7 mm-web compliant fingers; intentionally skips unreliable native joint creation.",
+  "supportedOS": "mac|win",
+  "editEnabled": true,
+  "version": "1.0.0-final",
+  "runOnStartup": false
+}

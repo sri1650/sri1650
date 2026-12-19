@@ -1,0 +1,14 @@
+{
+  "solid_count": 40,
+  "valid_step": true,
+  "positive_intersections": [],
+  "exact_pair_checks": 32,
+  "bbox_mm": [
+    850.0,
+    320.0,
+    332.0
+  ],
+  "old_support_mass_kg": 23.294546192452938,
+  "new_support_mass_kg": 12.954170393046596,
+  "limits": "Fastener holes only, bolts/nuts omitted. Weld beads, preload, hot contact, tolerance, wear, insulation radial compliance and plant interfaces unqualified. Service drawing is exploded for clarity; lifting and access plan not approved."
+}

@@ -1,0 +1,19 @@
+Preserved arm group: Base
+Preserved arm group: ShoulderYaw
+Preserved arm group: ShoulderPitch
+Preserved arm group: UpperArm
+Preserved arm group: Elbow
+Preserved arm group: Forearm
+Preserved arm group: WristPitch
+Replacement Tool: 51 solids; 3 route-reference objects
+Checking 89 Tool solids and assembly access.
+Checking arm groups at Home
+Checking arm groups at Bent
+{
+  "integrated_solid_count": 96,
+  "replacement_Tool_solid_count": 89,
+  "all_solid_breps_valid": true,
+  "all_checked_poses_clear": true,
+  "all_insertion_envelopes_clear": true,
+  "all_step_roundtrips_passed": true
+}

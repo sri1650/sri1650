@@ -1,0 +1,114 @@
+development clean done
+development map_change done
+development wheel_slip done
+development dropout done
+development delayed_scan done
+development mixed done
+development aisle_alias done
+[
+  {
+    "family": "clean",
+    "runs": 3,
+    "odom_rmse_m": 0.4123021859735366,
+    "baseline_rmse_m": 0.00829305882306973,
+    "robust_rmse_m": 0.005186978271793121,
+    "improvement_pct": 37.45397949711965,
+    "coverage": 1.0,
+    "normal_advisory_fraction": 0.0,
+    "observable_fault_advisory_fraction": null,
+    "events": 0,
+    "detected": 0,
+    "confident_error_gt_0_5m": 0,
+    "runtime_ms_frame": 3.6635784545456898
+  },
+  {
+    "family": "map_change",
+    "runs": 3,
+    "odom_rmse_m": 0.44641875815730536,
+    "baseline_rmse_m": 0.12227998534375069,
+    "robust_rmse_m": 0.011834437565148246,
+    "improvement_pct": 90.32185231959298,
+    "coverage": 1.0,
+    "normal_advisory_fraction": 0.0,
+    "observable_fault_advisory_fraction": null,
+    "events": 0,
+    "detected": 0,
+    "confident_error_gt_0_5m": 0,
+    "runtime_ms_frame": 3.806724212121494
+  },
+  {
+    "family": "wheel_slip",
+    "runs": 3,
+    "odom_rmse_m": 6.961992484129725,
+    "baseline_rmse_m": 0.01287814730479412,
+    "robust_rmse_m": 0.008428041098553577,
+    "improvement_pct": 34.555484581108274,
+    "coverage": 1.0,
+    "normal_advisory_fraction": 0.0,
+    "observable_fault_advisory_fraction": null,
+    "events": 0,
+    "detected": 0,
+    "confident_error_gt_0_5m": 0,
+    "runtime_ms_frame": 3.93540218181849
+  },
+  {
+    "family": "dropout",
+    "runs": 3,
+    "odom_rmse_m": 0.5097616003800148,
+    "baseline_rmse_m": 0.08786107040407076,
+    "robust_rmse_m": 0.08880518239423145,
+    "improvement_pct": -1.0745509766939336,
+    "coverage": 0.696969696969697,
+    "normal_advisory_fraction": 0.021739130434782608,
+    "observable_fault_advisory_fraction": 1.0,
+    "events": 3,
+    "detected": 3,
+    "confident_error_gt_0_5m": 0,
+    "runtime_ms_frame": 2.5469834696974485
+  },
+  {
+    "family": "delayed_scan",
+    "runs": 3,
+    "odom_rmse_m": 0.3882526154003888,
+    "baseline_rmse_m": 3.249474601359579,
+    "robust_rmse_m": 0.06878345385044111,
+    "improvement_pct": 97.88324383819888,
+    "coverage": 0.696969696969697,
+    "normal_advisory_fraction": 0.021739130434782608,
+    "observable_fault_advisory_fraction": 1.0,
+    "events": 3,
+    "detected": 3,
+    "confident_error_gt_0_5m": 4,
+    "runtime_ms_frame": 3.5704507575756548
+  },
+  {
+    "family": "mixed",
+    "runs": 3,
+    "odom_rmse_m": 2.3987327262066205,
+    "baseline_rmse_m": 3.3698687866461654,
+    "robust_rmse_m": 0.07343349195909817,
+    "improvement_pct": 97.82087978469387,
+    "coverage": 0.8181818181818182,
+    "normal_advisory_fraction": 0.0,
+    "observable_fault_advisory_fraction": 1.0,
+    "events": 3,
+    "detected": 3,
+    "confident_error_gt_0_5m": 0,
+    "runtime_ms_frame": 3.9033750833332514
+  },
+  {
+    "family": "aisle_alias",
+    "runs": 3,
+    "odom_rmse_m": 0.4123021859735366,
+    "baseline_rmse_m": 0.027659147231199173,
+    "robust_rmse_m": 0.05965977716325207,
+    "improvement_pct": -115.69637221481862,
+    "coverage": 0.696969696969697,
+    "normal_advisory_fraction": 0.021739130434782608,
+    "observable_fault_advisory_fraction": 1.0,
+    "events": 3,
+    "detected": 3,
+    "confident_error_gt_0_5m": 0,
+    "runtime_ms_frame": 2.5739057272727277
+  }
+]

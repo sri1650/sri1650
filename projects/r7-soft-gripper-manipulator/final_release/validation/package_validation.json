@@ -1,0 +1,173 @@
+{
+  "release": "R7_WORKING_7DOF_7MM_FINAL_2026-11-20",
+  "checks": [
+    {
+      "name": "R7BuildGeometry.py: Python compile and AST parse",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "R7KinematicProof.py: Python compile and AST parse",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "builder avoids native joint creation",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "builder creates exactly named 7 mm fingers",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "builder validates final finger bounding dimensions",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "builder closes incomplete new document on failure",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "kinematic controller uses ignoreJoints=True",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "kinematic controller verifies actual transform2 matrices",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "kinematic controller requires 7/7",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "kinematic controller does not use native rotationValue",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "kinematic controller restores original state on failure",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "configuration has eight components",
+      "passed": true,
+      "details": "['Base', 'ShoulderYaw', 'ShoulderPitch', 'UpperArm', 'Elbow', 'Forearm', 'WristPitch', 'Tool']"
+    },
+    {
+      "name": "configuration has seven moving components",
+      "passed": true,
+      "details": "['ShoulderYaw', 'ShoulderPitch', 'UpperArm', 'Elbow', 'Forearm', 'WristPitch', 'Tool']"
+    },
+    {
+      "name": "configuration has seven axes and seven poses",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "configuration specifies 7.0 mm web",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "finger STEP readback: 95 x 18 x 24 mm",
+      "passed": true,
+      "details": "[18.0, 24.0, 95.0]"
+    },
+    {
+      "name": "reference assembly STEP imports",
+      "passed": true,
+      "details": "{'solids': 24, 'bbox_mm': [760.0, 180.0, 212.0]}"
+    },
+    {
+      "name": "v04 reference retained",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "home FK position: ShoulderYaw",
+      "passed": true,
+      "details": "{'actual': [0.0, 0.0, 72.0], 'expected': [0.0, 0.0, 72.0]}"
+    },
+    {
+      "name": "home FK position: ShoulderPitch",
+      "passed": true,
+      "details": "{'actual': [0.0, 0.0, 180.0], 'expected': [0.0, 0.0, 180.0]}"
+    },
+    {
+      "name": "home FK position: UpperArm",
+      "passed": true,
+      "details": "{'actual': [60.0, 0.0, 180.0], 'expected': [60.0, 0.0, 180.0]}"
+    },
+    {
+      "name": "home FK position: Elbow",
+      "passed": true,
+      "details": "{'actual': [250.0, 0.0, 180.0], 'expected': [250.0, 0.0, 180.0]}"
+    },
+    {
+      "name": "home FK position: Forearm",
+      "passed": true,
+      "details": "{'actual': [300.0, 0.0, 180.0], 'expected': [300.0, 0.0, 180.0]}"
+    },
+    {
+      "name": "home FK position: WristPitch",
+      "passed": true,
+      "details": "{'actual': [450.0, 0.0, 180.0], 'expected': [450.0, 0.0, 180.0]}"
+    },
+    {
+      "name": "home FK position: Tool",
+      "passed": true,
+      "details": "{'actual': [530.0, 0.0, 180.0], 'expected': [530.0, 0.0, 180.0]}"
+    },
+    {
+      "name": "bent Tool transform differs visibly from home",
+      "passed": true,
+      "details": "11.53764013502401"
+    },
+    {
+      "name": "0.5-degree FK movement exists: J1_Base_yaw",
+      "passed": true,
+      "details": "0.008726535498373935"
+    },
+    {
+      "name": "0.5-degree FK movement exists: J2_Shoulder_pitch",
+      "passed": true,
+      "details": "0.008726535498373935"
+    },
+    {
+      "name": "0.5-degree FK movement exists: J3_Upperarm_roll",
+      "passed": true,
+      "details": "0.008726535498373935"
+    },
+    {
+      "name": "0.5-degree FK movement exists: J4_Elbow_pitch",
+      "passed": true,
+      "details": "0.008726535498373935"
+    },
+    {
+      "name": "0.5-degree FK movement exists: J5_Forearm_roll",
+      "passed": true,
+      "details": "0.008726535498373935"
+    },
+    {
+      "name": "0.5-degree FK movement exists: J6_Wrist_pitch",
+      "passed": true,
+      "details": "0.008726535498373935"
+    },
+    {
+      "name": "0.5-degree FK movement exists: J7_Tool_roll",
+      "passed": true,
+      "details": "0.008726535498373935"
+    }
+  ],
+  "status": "passed",
+  "passed": 33,
+  "total": 33
+}

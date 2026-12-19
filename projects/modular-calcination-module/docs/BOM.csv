@@ -1,0 +1,11 @@
+ID,Description,Qty,Concept material,Envelope or geometry (mm),Status
+01,Process tube,1,Kanthal APM candidate,OD 100 ID 90 L 800,Vendor availability and compatibility unconfirmed
+02,Base plate,1,Steel concept,850 x 320 x 8,Flatness and frame sizing not qualified
+03,Reference cradle,1,Steel concept,30 axial x 130 wide x 192 high,Reference restraint not designed
+04,Sliding cradle,1,Steel concept,30 axial x 130 wide x 192 high,Sliding mechanism and hot clearances not designed
+05,Housing cradles,2,Steel concept,30 axial x 280 wide x 192 high,Saddle loads and thermal bridges unresolved
+06,Insulation halves,2,Generic high-temperature insulation,ID 100 OD 250 L 400,Conductivity assumed; supplier and hazard review required
+07,Housing halves,2,Generic metal shell,ID 250 OD 254 L 400,Seams and fasteners not designed
+08,Guard and thermal isolation,TBD,TBD,TBD,Not modelled; required before physical review
+09,Heating and temperature instrumentation,TBD,TBD,TBD,Not modelled; independent specialist design required
+10,End interfaces seals and extraction,TBD,TBD,TBD,Not modelled; process and safety design required

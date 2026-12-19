@@ -1,0 +1,7 @@
+scenario,trials,passes,median_latency_s,max_latency_s
+nominal,30,30,,
+insulation_degradation,30,30,13.0,14
+cooling_reduction,30,30,13.0,15
+probe_bias,30,30,4.0,4
+probe_dropout,30,30,4.0,4
+support_binding,30,30,15.0,16

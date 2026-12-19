@@ -1,0 +1,467 @@
+{
+  "project": "R7 Soft Arm - engineering concept V0.1",
+  "status": "Analytical design estimates; not measured hardware or validated load rating",
+  "gravity_m_per_s2": 9.81,
+  "coordinate_convention": "X forward, Y left, Z up; right-handed positive angles",
+  "joint_centres_home_mm": [
+    [
+      0.0,
+      0.0,
+      55.0
+    ],
+    [
+      0.0,
+      0.0,
+      140.0
+    ],
+    [
+      60.0,
+      0.0,
+      140.0
+    ],
+    [
+      280.0,
+      0.0,
+      140.0
+    ],
+    [
+      330.0,
+      0.0,
+      140.0
+    ],
+    [
+      490.0,
+      0.0,
+      140.0
+    ],
+    [
+      540.0,
+      0.0,
+      140.0
+    ]
+  ],
+  "joint_axes_home": [
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "exploration_limits_deg": [
+    [
+      -170.0,
+      170.0
+    ],
+    [
+      -85.0,
+      85.0
+    ],
+    [
+      -170.0,
+      170.0
+    ],
+    [
+      -135.0,
+      135.0
+    ],
+    [
+      -170.0,
+      170.0
+    ],
+    [
+      -100.0,
+      100.0
+    ],
+    [
+      -170.0,
+      170.0
+    ]
+  ],
+  "tcp_home_mm": [
+    650.0,
+    0.0,
+    140.0
+  ],
+  "mass_budget": [
+    {
+      "group": "C1",
+      "description": "Yaw carrier + shoulder drive stator",
+      "mass_kg": 0.7,
+      "home_com_mm": [
+        0.0,
+        0.0,
+        100.0
+      ]
+    },
+    {
+      "group": "C2",
+      "description": "Shoulder output + upper-roll drive stator",
+      "mass_kg": 0.6,
+      "home_com_mm": [
+        35.0,
+        0.0,
+        140.0
+      ]
+    },
+    {
+      "group": "C3",
+      "description": "Upper arm + elbow drive stator",
+      "mass_kg": 1.15,
+      "home_com_mm": [
+        170.0,
+        0.0,
+        140.0
+      ]
+    },
+    {
+      "group": "C4",
+      "description": "Elbow output + forearm-roll drive stator",
+      "mass_kg": 0.65,
+      "home_com_mm": [
+        305.0,
+        0.0,
+        140.0
+      ]
+    },
+    {
+      "group": "C5",
+      "description": "Forearm + wrist-pitch drive stator",
+      "mass_kg": 0.7,
+      "home_com_mm": [
+        415.0,
+        0.0,
+        140.0
+      ]
+    },
+    {
+      "group": "C6",
+      "description": "Wrist-pitch output + tool-roll drive stator",
+      "mass_kg": 0.45,
+      "home_com_mm": [
+        515.0,
+        0.0,
+        140.0
+      ]
+    },
+    {
+      "group": "C7",
+      "description": "Tool-roll output + full gripper including assumed 0.20 kg servo",
+      "mass_kg": 0.55,
+      "home_com_mm": [
+        605.0,
+        0.0,
+        140.0
+      ]
+    },
+    {
+      "group": "payload",
+      "description": "Nominal object at TCP",
+      "mass_kg": 0.5,
+      "home_com_mm": [
+        650.0,
+        0.0,
+        140.0
+      ]
+    }
+  ],
+  "moving_structure_and_actuators_kg": 4.8,
+  "payload_kg": 0.5,
+  "fixed_base_mass_assumption_kg": 2.5,
+  "home_holding_torque_signed_Nm": [
+    0.0,
+    -15.644497500000002,
+    0.0,
+    -5.6922524999999995,
+    0.0,
+    -1.5156450000000004,
+    0.0
+  ],
+  "home_holding_torque_magnitude_Nm": [
+    0.0,
+    15.644497500000002,
+    0.0,
+    5.6922524999999995,
+    0.0,
+    1.5156450000000004,
+    0.0
+  ],
+  "provisional_pitch_gravity_allowance_factor": 2.0,
+  "provisional_pitch_output_allowance_Nm": {
+    "J2": 31.288995000000003,
+    "J4": 11.384504999999999,
+    "J6": 3.0312900000000007
+  },
+  "bent_pose_deg": [
+    20.0,
+    -35.0,
+    25.0,
+    55.0,
+    -20.0,
+    -30.0,
+    10.0
+  ],
+  "bent_tcp_mm": [
+    485.4871079534991,
+    312.11324284421005,
+    280.1039061514402
+  ],
+  "bent_holding_torque_Nm": [
+    0.0,
+    -13.271598870486805,
+    1.6076533680716083,
+    -5.115305711510207,
+    -0.014378263788175364,
+    -1.4717092095627349,
+    -6.199707422434833e-17
+  ],
+  "home_jacobian_rank": 4,
+  "bent_jacobian_rank": 6,
+  "gravity_sample": {
+    "count": 4096,
+    "seed": 20261031,
+    "collision_filtered": false,
+    "guaranteed_global_maximum": false,
+    "max_abs_Nm": [
+      0.0,
+      15.644497500000002,
+      5.5788347949291275,
+      5.6922524999999995,
+      1.5107313998990142,
+      1.5156450000000004,
+      4.274187212382831e-16
+    ],
+    "argmax_pose_deg": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        121.95518529329598,
+        -1.3312601286669121,
+        -93.14685166935067,
+        -87.97391819555486,
+        119.00583333699502,
+        -22.772962774638515,
+        89.04459161102994
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        6.418937076179816,
+        66.91309215071018,
+        -59.26092311305853,
+        -80.72664810289761,
+        113.35313320811304,
+        89.78447101178207,
+        8.100714853782023
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -9.633998788523883,
+        1.236742183195716,
+        75.63198571201332,
+        -2.766448031504723,
+        -169.2100376742053,
+        44.22569379799632,
+        -155.42772878591921
+      ]
+    ]
+  },
+  "roll_load_cases": {
+    "poses_deg": [
+      [
+        0.0,
+        0.0,
+        90.0,
+        90.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        90.0,
+        90.0,
+        0.0
+      ]
+    ],
+    "holding_torques_Nm": [
+      [
+        0.0,
+        -9.952245000000001,
+        5.6922524999999995,
+        0.0,
+        4.944644693694044e-16,
+        0.0,
+        9.8838437434523e-17
+      ],
+      [
+        0.0,
+        -14.1288525,
+        1.5156450000000004,
+        -4.176607499999999,
+        1.5156450000000004,
+        0.0,
+        9.8838437434523e-17
+      ]
+    ],
+    "collision_checked": false,
+    "description": "Constructed analytical poses demonstrating roll-axis gravity loads; not physical motion commands"
+  },
+  "wrist_roll_example": {
+    "payload_eccentricity_tool_y_mm": 25,
+    "home_holding_torque_Nm": 0.12262500000000001
+  },
+  "unanchored_base": {
+    "plate_width_mm": 200,
+    "gross_mass_kg": 7.8,
+    "home_overturning_moment_about_base_axis_Nm": 15.644497500000002,
+    "assumed_ground_support_half_width_m": 0.1,
+    "system_com_x_m": 0.20445512820512823,
+    "net_overturning_about_front_edge_Nm": 7.992697500000001,
+    "stable_at_home": false
+  },
+  "gripper_simplified_pinch_screen": {
+    "payload_kg": 0.5,
+    "assumed_friction_coefficient": 0.5,
+    "load_factor": 2.0,
+    "normal_force_required_each_finger_N": 9.81,
+    "assumed_contact_lever_mm": 50.0,
+    "assumed_tendon_offset_mm": 14.0,
+    "ideal_tendon_tension_each_N": 35.03571428571429,
+    "spool_radius_mm": 8.0,
+    "assumed_transmission_efficiency": 0.7,
+    "minimum_motor_torque_from_load_only_Nm": 0.8008163265306125,
+    "excludes": [
+      "elastic return moment",
+      "guide friction variation",
+      "contact geometry changes",
+      "acceleration",
+      "creep"
+    ],
+    "is_gripper_prediction": false
+  },
+  "checks": [
+    {
+      "check": "Home TCP equals [650, 0, 140] mm",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "check": "Home joint centres match specification",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "check": "Analytic positional Jacobian matches finite difference",
+      "passed": true,
+      "value": 4.941785869405635e-11
+    },
+    {
+      "check": "Gravity holding torques match potential-energy gradient",
+      "passed": true,
+      "value": 1.7284973452547092e-09
+    },
+    {
+      "check": "Bent pose has full 6D task-space rank",
+      "passed": true,
+      "value": 6
+    },
+    {
+      "check": "Straight home is correctly identified as singular",
+      "passed": true,
+      "value": 4
+    },
+    {
+      "check": "Horizontal gravity pitch torques match hand calculation",
+      "passed": true,
+      "value": [
+        15.644497500000002,
+        5.6922524999999995,
+        1.5156450000000004
+      ]
+    },
+    {
+      "check": "Constructed bent configurations load J3 and J5",
+      "passed": true,
+      "value": [
+        5.6922524999999995,
+        1.5156450000000004
+      ]
+    },
+    {
+      "check": "25 mm payload eccentricity produces wrist-roll load",
+      "passed": true,
+      "value": 0.12262500000000001
+    }
+  ],
+  "limitations": [
+    "Masses and COMs are assumptions, not CAD/material extraction.",
+    "No gearbox dynamics, friction, thermal model, impacts, cable drag, or external contact wrench.",
+    "Joint limits and test poses have not been verified against solid CAD collision.",
+    "Sampling is for gravity screening only and cannot establish global joint torque ratings.",
+    "No elastic deformation or grasp simulation has been run."
+  ]
+}

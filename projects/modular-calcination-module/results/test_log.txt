@@ -1,0 +1,17 @@
+test_conductivity_trend (test_screen.ScreenTests.test_conductivity_trend) ... ok
+test_energy_balance (test_screen.ScreenTests.test_energy_balance) ... ok
+test_equal_temperature (test_screen.ScreenTests.test_equal_temperature) ... ok
+test_hagen_poiseuille (test_screen.ScreenTests.test_hagen_poiseuille) ... ok
+test_invalid_inputs (test_screen.ScreenTests.test_invalid_inputs) ... ok
+test_payload_trend (test_screen.ScreenTests.test_payload_trend) ... ok
+test_pressure_trend (test_screen.ScreenTests.test_pressure_trend) ... ok
+test_thermal_bounds (test_screen.ScreenTests.test_thermal_bounds) ... ok
+test_thickness_trend (test_screen.ScreenTests.test_thickness_trend) ... ok
+test_uniform_growth (test_screen.ScreenTests.test_uniform_growth) ... ok
+test_zero_expansion (test_screen.ScreenTests.test_zero_expansion) ... ok
+test_zero_flow (test_screen.ScreenTests.test_zero_flow) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK

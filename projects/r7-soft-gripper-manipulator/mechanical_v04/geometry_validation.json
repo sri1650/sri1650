@@ -1,0 +1,3621 @@
+{
+  "status": "Mechanical CAD development; forces, fits, preload and thermal operation unqualified",
+  "all_solid_breps_valid": true,
+  "integrated_solid_count": 96,
+  "replacement_Tool_solid_count": 89,
+  "rigid_group_count": 8,
+  "solid_parts_by_group": {
+    "Base": [
+      {
+        "name": "Mounting_plate",
+        "role": "original_arm_structure",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 700651.4250689856,
+        "centroid_mm": [
+          2.907677140270958e-16,
+          1.650996773200024e-15,
+          13.721623003400623
+        ],
+        "bounding_box": {
+          "min_mm": [
+            -100.0,
+            -100.0,
+            0.0
+          ],
+          "max_mm": [
+            100.0,
+            100.0,
+            47.0
+          ],
+          "size_mm": [
+            200.0,
+            200.0,
+            47.0
+          ]
+        },
+        "color_rgb": [
+          0.21568627450980393,
+          0.2549019607843137,
+          0.30980392156862746
+        ]
+      }
+    ],
+    "ShoulderYaw": [
+      {
+        "name": "Yaw_output_flange",
+        "role": "original_arm_structure",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 337629.5695247565,
+        "centroid_mm": [
+          -1.2930071778532277e-15,
+          1.5571540049824484e-15,
+          106.70739621703903
+        ],
+        "bounding_box": {
+          "min_mm": [
+            -46.0,
+            -45.0,
+            28.0
+          ],
+          "max_mm": [
+            46.0,
+            45.0,
+            182.0
+          ],
+          "size_mm": [
+            92.0,
+            90.0,
+            154.0
+          ]
+        },
+        "color_rgb": [
+          0.2,
+          0.5137254901960784,
+          0.6588235294117647
+        ]
+      }
+    ],
+    "ShoulderPitch": [
+      {
+        "name": "Shoulder_pitch_rotor",
+        "role": "original_arm_structure",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 305109.2935728236,
+        "centroid_mm": [
+          13.638268227088428,
+          -2.0863942340581782e-08,
+          140.00000001439741
+        ],
+        "bounding_box": {
+          "min_mm": [
+            -32.0000001,
+            -45.0,
+            107.9999999
+          ],
+          "max_mm": [
+            78.0000001,
+            45.0,
+            172.0000001
+          ],
+          "size_mm": [
+            110.00000019999999,
+            90.0,
+            64.00000019999999
+          ]
+        },
+        "color_rgb": [
+          0.8823529411764706,
+          0.6431372549019608,
+          0.25882352941176473
+        ]
+      }
+    ],
+    "UpperArm": [
+      {
+        "name": "Upper_roll_rotor",
+        "role": "original_arm_structure",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 347588.97738362156,
+        "centroid_mm": [
+          189.85481756558272,
+          3.30069950083008e-15,
+          140.00000000000009
+        ],
+        "bounding_box": {
+          "min_mm": [
+            54.0,
+            -36.0,
+            105.0
+          ],
+          "max_mm": [
+            316.0,
+            36.0,
+            175.0
+          ],
+          "size_mm": [
+            262.0,
+            72.0,
+            70.0
+          ]
+        },
+        "color_rgb": [
+          0.807843137254902,
+          0.8431372549019608,
+          0.8705882352941177
+        ]
+      }
+    ],
+    "Elbow": [
+      {
+        "name": "Elbow_rotor",
+        "role": "original_arm_structure",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 184489.40175503542,
+        "centroid_mm": [
+          291.6601435937401,
+          1.6911922512599836e-08,
+          140.00000000791562
+        ],
+        "bounding_box": {
+          "min_mm": [
+            250.9999999,
+            -36.0,
+            110.9999999
+          ],
+          "max_mm": [
+            348.0000001,
+            36.0,
+            169.0000001
+          ],
+          "size_mm": [
+            97.00000020000002,
+            72.0,
+            58.00000019999999
+          ]
+        },
+        "color_rgb": [
+          0.8823529411764706,
+          0.6431372549019608,
+          0.25882352941176473
+        ]
+      }
+    ],
+    "Forearm": [
+      {
+        "name": "Forearm_roll_rotor",
+        "role": "original_arm_structure",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 209713.5766936062,
+        "centroid_mm": [
+          432.0856668011987,
+          1.0949168184434716e-15,
+          140.00000000000006
+        ],
+        "bounding_box": {
+          "min_mm": [
+            325.0,
+            -31.0,
+            108.0
+          ],
+          "max_mm": [
+            522.0,
+            31.0,
+            172.0
+          ],
+          "size_mm": [
+            197.0,
+            62.0,
+            64.0
+          ]
+        },
+        "color_rgb": [
+          0.807843137254902,
+          0.8431372549019608,
+          0.8705882352941177
+        ]
+      }
+    ],
+    "WristPitch": [
+      {
+        "name": "Wrist_pitch_rotor",
+        "role": "original_arm_structure",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 137069.18201131508,
+        "centroid_mm": [
+          501.8920778056977,
+          -5.46401220053793e-08,
+          140.00000001190432
+        ],
+        "bounding_box": {
+          "min_mm": [
+            461.9999999,
+            -31.0,
+            111.9999999
+          ],
+          "max_mm": [
+            556.0000001,
+            31.0,
+            168.0000001
+          ],
+          "size_mm": [
+            94.00000019999999,
+            62.0,
+            56.00000019999999
+          ]
+        },
+        "color_rgb": [
+          0.2,
+          0.5137254901960784,
+          0.6588235294117647
+        ]
+      }
+    ],
+    "Tool": [
+      {
+        "name": "Wrist_integral_rotor_flange_and_pilot_v04",
+        "role": "machined_rotor_flange",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 22265.252534154264,
+        "centroid_mm": [
+          550.7621482459697,
+          2.674836565146101e-16,
+          139.99999999999994
+        ],
+        "bounding_box": {
+          "min_mm": [
+            536.0,
+            -24.0,
+            116.0
+          ],
+          "max_mm": [
+            563.0,
+            24.0,
+            164.0
+          ],
+          "size_mm": [
+            27.0,
+            48.0,
+            48.0
+          ]
+        },
+        "color_rgb": [
+          0.22,
+          0.42,
+          0.5
+        ]
+      },
+      {
+        "name": "Palm_flange_nut_access_and_motor_mount_v04",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 74521.6326758905,
+        "centroid_mm": [
+          590.9455741799452,
+          1.0164135007887907e-06,
+          132.20485282479635
+        ],
+        "bounding_box": {
+          "min_mm": [
+            560.0,
+            -58.0,
+            115.9999999
+          ],
+          "max_mm": [
+            642.0,
+            58.0,
+            164.0
+          ],
+          "size_mm": [
+            82.0,
+            116.0,
+            48.000000099999994
+          ]
+        },
+        "color_rgb": [
+          0.28,
+          0.34,
+          0.4
+        ]
+      },
+      {
+        "name": "Palm_cover_with_upper_nut_reliefs_v04",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 19775.251917123027,
+        "centroid_mm": [
+          590.8586950605544,
+          -2.2904156609913393e-15,
+          157.505632050125
+        ],
+        "bounding_box": {
+          "min_mm": [
+            560.0,
+            -57.0,
+            156.0
+          ],
+          "max_mm": [
+            620.0,
+            57.0,
+            159.00000000000003
+          ],
+          "size_mm": [
+            60.0,
+            114.0,
+            3.0000000000000284
+          ]
+        },
+        "color_rgb": [
+          0.5,
+          0.57,
+          0.62
+        ]
+      },
+      {
+        "name": "Lower_bearing_retainer",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 841.9232224302053,
+        "centroid_mm": [
+          577.3192565118036,
+          -3.7133885300373876e-16,
+          117.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.2,
+            -15.000000000000002,
+            116.0
+          ],
+          "max_mm": [
+            590.0,
+            15.000000000000002,
+            118.0
+          ],
+          "size_mm": [
+            24.799999999999955,
+            30.000000000000004,
+            2.0
+          ]
+        },
+        "color_rgb": [
+          0.5,
+          0.57,
+          0.62
+        ]
+      },
+      {
+        "name": "Upper_bearing_retainer",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 420.96161121510266,
+        "centroid_mm": [
+          577.3192565118036,
+          -3.7133885300373876e-16,
+          135.50000000000006
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.2,
+            -15.000000000000002,
+            135.0
+          ],
+          "max_mm": [
+            590.0,
+            15.000000000000002,
+            136.0
+          ],
+          "size_mm": [
+            24.799999999999955,
+            30.000000000000004,
+            1.0
+          ]
+        },
+        "color_rgb": [
+          0.5,
+          0.57,
+          0.62
+        ]
+      },
+      {
+        "name": "Lower_606_bearing_REFERENCE",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 1192.2344120373266,
+        "centroid_mm": [
+          575.0000000000001,
+          7.930383792309942e-17,
+          121.00000000000003
+        ],
+        "bounding_box": {
+          "min_mm": [
+            566.5,
+            -8.5,
+            118.0
+          ],
+          "max_mm": [
+            583.5,
+            8.5,
+            124.0
+          ],
+          "size_mm": [
+            17.0,
+            17.0,
+            6.0
+          ]
+        },
+        "color_rgb": [
+          0.25,
+          0.29,
+          0.34
+        ]
+      },
+      {
+        "name": "Upper_606_bearing_REFERENCE",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 1192.2344120373266,
+        "centroid_mm": [
+          575.0000000000001,
+          7.930383792309942e-17,
+          132.00000000000003
+        ],
+        "bounding_box": {
+          "min_mm": [
+            566.5,
+            -8.5,
+            129.0
+          ],
+          "max_mm": [
+            583.5,
+            8.5,
+            135.0
+          ],
+          "size_mm": [
+            17.0,
+            17.0,
+            6.0
+          ]
+        },
+        "color_rgb": [
+          0.25,
+          0.29,
+          0.34
+        ]
+      },
+      {
+        "name": "6mm_input_D_shaft_extended_to_Z96_v04",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 1442.7840441266576,
+        "centroid_mm": [
+          575.1296689929994,
+          -3.9341540049479795e-16,
+          122.80087834215136
+        ],
+        "bounding_box": {
+          "min_mm": [
+            571.0,
+            -4.0,
+            96.0
+          ],
+          "max_mm": [
+            579.0,
+            4.0,
+            149.0
+          ],
+          "size_mm": [
+            8.0,
+            8.0,
+            53.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Lower_inner_race_spacer",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 20.07477705643865,
+        "centroid_mm": [
+          575.0,
+          -1.7723868533814423e-16,
+          117.50000000000006
+        ],
+        "bounding_box": {
+          "min_mm": [
+            571.0,
+            -4.0,
+            117.0
+          ],
+          "max_mm": [
+            579.0,
+            4.0,
+            118.0
+          ],
+          "size_mm": [
+            8.0,
+            8.0,
+            1.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Upper_inner_race_spacer",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 40.1495541128773,
+        "centroid_mm": [
+          575.0,
+          -1.7723868533814423e-16,
+          136.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            571.0,
+            -4.0,
+            135.0
+          ],
+          "max_mm": [
+            579.0,
+            4.0,
+            137.0
+          ],
+          "size_mm": [
+            8.0,
+            8.0,
+            2.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "8mm_effective_radius_tendon_spool",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 2130.8191256296955,
+        "centroid_mm": [
+          575.0972094497532,
+          -0.03459048246674306,
+          142.77712095709447
+        ],
+        "bounding_box": {
+          "min_mm": [
+            566.0,
+            -9.0,
+            136.9999999
+          ],
+          "max_mm": [
+            584.0,
+            9.0,
+            149.0000001
+          ],
+          "size_mm": [
+            18.0,
+            18.0,
+            12.000000199999988
+          ]
+        },
+        "color_rgb": [
+          0.91,
+          0.64,
+          0.22
+        ]
+      },
+      {
+        "name": "3mm_linear_guide_rod_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 197.92033717615678,
+        "centroid_mm": [
+          602.9999999999999,
+          -9.999999999999998,
+          130.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            589.0,
+            -11.5,
+            128.5
+          ],
+          "max_mm": [
+            617.0,
+            -8.5,
+            131.5
+          ],
+          "size_mm": [
+            28.0,
+            3.0,
+            3.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "3mm_linear_guide_rod_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 197.92033717615678,
+        "centroid_mm": [
+          602.9999999999999,
+          9.999999999999998,
+          130.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            589.0,
+            8.5,
+            128.5
+          ],
+          "max_mm": [
+            617.0,
+            11.5,
+            131.5
+          ],
+          "size_mm": [
+            28.0,
+            3.0,
+            3.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Sliding_carriage_and_input_fork",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 3292.1750623495986,
+        "centroid_mm": [
+          609.4227254183983,
+          -8.633109993281968e-17,
+          132.14813131318533
+        ],
+        "bounding_box": {
+          "min_mm": [
+            600.0,
+            -24.0,
+            126.0
+          ],
+          "max_mm": [
+            616.8000000000001,
+            24.0,
+            143.5
+          ],
+          "size_mm": [
+            16.800000000000068,
+            48.0,
+            17.5
+          ]
+        },
+        "color_rgb": [
+          0.91,
+          0.64,
+          0.22
+        ]
+      },
+      {
+        "name": "Input_tendon_anchor_pin",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 49.48008429403932,
+        "centroid_mm": [
+          603.4999999999999,
+          5.048337018687564e-18,
+          139.99999999999997
+        ],
+        "bounding_box": {
+          "min_mm": [
+            602.0,
+            -1.5,
+            136.5
+          ],
+          "max_mm": [
+            605.0,
+            1.5,
+            143.5
+          ],
+          "size_mm": [
+            3.0,
+            3.0,
+            7.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Rocker_stop_pin_-1_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 37.69911184307776,
+        "centroid_mm": [
+          605.2387672168514,
+          -19.999999999999996,
+          138.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            604.2387672168514,
+            -21.0,
+            132.0
+          ],
+          "max_mm": [
+            606.2387672168514,
+            -19.0,
+            144.0
+          ],
+          "size_mm": [
+            2.0,
+            2.0,
+            12.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Rocker_stop_pin_-1_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 37.69911184307776,
+        "centroid_mm": [
+          605.2387672168514,
+          19.999999999999996,
+          138.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            604.2387672168514,
+            19.0,
+            132.0
+          ],
+          "max_mm": [
+            606.2387672168514,
+            21.0,
+            144.0
+          ],
+          "size_mm": [
+            2.0,
+            2.0,
+            12.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Rocker_stop_pin_1_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 37.69911184307776,
+        "centroid_mm": [
+          614.7612327831484,
+          -19.999999999999996,
+          138.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            613.7612327831486,
+            -21.0,
+            132.0
+          ],
+          "max_mm": [
+            615.7612327831486,
+            -19.0,
+            144.0
+          ],
+          "size_mm": [
+            2.0,
+            2.0,
+            12.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Rocker_stop_pin_1_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 37.69911184307776,
+        "centroid_mm": [
+          614.7612327831484,
+          19.999999999999996,
+          138.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            613.7612327831486,
+            19.0,
+            132.0
+          ],
+          "max_mm": [
+            615.7612327831486,
+            21.0,
+            144.0
+          ],
+          "size_mm": [
+            2.0,
+            2.0,
+            12.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Rocking_equalizer_bar",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 1951.66018245448,
+        "centroid_mm": [
+          610.0000000000001,
+          -5.906315886685524e-17,
+          140.00000000000003
+        ],
+        "bounding_box": {
+          "min_mm": [
+            608.0,
+            -42.0,
+            137.0
+          ],
+          "max_mm": [
+            612.0,
+            42.0,
+            143.0
+          ],
+          "size_mm": [
+            4.0,
+            84.0,
+            6.0
+          ]
+        },
+        "color_rgb": [
+          0.91,
+          0.64,
+          0.22
+        ]
+      },
+      {
+        "name": "Rocker_pivot_pin_REFERENCE",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 127.23450247038683,
+        "centroid_mm": [
+          610.0,
+          2.3882477615006346e-17,
+          134.99999999999997
+        ],
+        "bounding_box": {
+          "min_mm": [
+            608.5,
+            -1.5,
+            126.0
+          ],
+          "max_mm": [
+            611.5,
+            1.5,
+            144.0
+          ],
+          "size_mm": [
+            3.0,
+            3.0,
+            18.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "TPU_finger_-1",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 30743.643319601866,
+        "centroid_mm": [
+          665.5164637363348,
+          -45.41261444533933,
+          140.00000001942195
+        ],
+        "bounding_box": {
+          "min_mm": [
+            620.0,
+            -54.0,
+            127.9999999
+          ],
+          "max_mm": [
+            715.0000001,
+            -36.0,
+            152.0000001
+          ],
+          "size_mm": [
+            95.00000009999997,
+            18.0,
+            24.000000199999988
+          ]
+        },
+        "color_rgb": [
+          0.12,
+          0.61,
+          0.53
+        ]
+      },
+      {
+        "name": "Root_compression_sleeve_-1_8",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 278.21944540190987,
+        "centroid_mm": [
+          628.0000000000002,
+          -45.000000000000014,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            625.5,
+            -47.5,
+            128.0
+          ],
+          "max_mm": [
+            630.5,
+            -42.5,
+            152.0
+          ],
+          "size_mm": [
+            5.0,
+            5.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "M3x35_clamp_bolt_REFERENCE_-1_8",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 318.67530479851473,
+        "centroid_mm": [
+          627.9999999999999,
+          -45.00000000000001,
+          141.7495378927911
+        ],
+        "bounding_box": {
+          "min_mm": [
+            625.25,
+            -47.75,
+            120.0
+          ],
+          "max_mm": [
+            630.75,
+            -42.25,
+            158.0
+          ],
+          "size_mm": [
+            5.5,
+            5.5,
+            38.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "M3_clamp_nut_REFERENCE_-1_8",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 54.46430052700926,
+        "centroid_mm": [
+          627.9999999999999,
+          -45.000000000000014,
+          123.49999999999999
+        ],
+        "bounding_box": {
+          "min_mm": [
+            624.824575,
+            -47.749998717812204,
+            122.0
+          ],
+          "max_mm": [
+            631.175425,
+            -42.250001282187796,
+            125.0
+          ],
+          "size_mm": [
+            6.350850000000037,
+            5.499997435624408,
+            3.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Root_compression_sleeve_-1_16",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 278.21944540190987,
+        "centroid_mm": [
+          636.0000000000001,
+          -45.000000000000014,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            633.5,
+            -47.5,
+            128.0
+          ],
+          "max_mm": [
+            638.5,
+            -42.5,
+            152.0
+          ],
+          "size_mm": [
+            5.0,
+            5.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "M3x35_clamp_bolt_REFERENCE_-1_16",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 318.67530479851473,
+        "centroid_mm": [
+          636.0000000000001,
+          -45.00000000000001,
+          141.7495378927911
+        ],
+        "bounding_box": {
+          "min_mm": [
+            633.25,
+            -47.75,
+            120.0
+          ],
+          "max_mm": [
+            638.75,
+            -42.25,
+            158.0
+          ],
+          "size_mm": [
+            5.5,
+            5.5,
+            38.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "M3_clamp_nut_REFERENCE_-1_16",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 54.46430052700926,
+        "centroid_mm": [
+          636.0,
+          -45.000000000000014,
+          123.49999999999996
+        ],
+        "bounding_box": {
+          "min_mm": [
+            632.824575,
+            -47.749998717812204,
+            122.0
+          ],
+          "max_mm": [
+            639.175425,
+            -42.250001282187796,
+            125.0
+          ],
+          "size_mm": [
+            6.350850000000037,
+            5.499997435624408,
+            3.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Removable_upper_finger_clamp_-1",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 1661.524783386752,
+        "centroid_mm": [
+          630.9672137200976,
+          -44.99999999999999,
+          153.49999999999997
+        ],
+        "bounding_box": {
+          "min_mm": [
+            620.0,
+            -58.0,
+            152.0
+          ],
+          "max_mm": [
+            642.0,
+            -32.0,
+            155.0
+          ],
+          "size_mm": [
+            22.0,
+            26.0,
+            3.0
+          ]
+        },
+        "color_rgb": [
+          0.5,
+          0.57,
+          0.62
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_-1_1",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          654.0,
+          -35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            650.0,
+            -36.0,
+            128.0
+          ],
+          "max_mm": [
+            658.0,
+            -34.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_-1_2",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          666.0,
+          -35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            662.0,
+            -36.0,
+            128.0
+          ],
+          "max_mm": [
+            670.0,
+            -34.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_-1_3",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          678.0,
+          -35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            674.0,
+            -36.0,
+            128.0
+          ],
+          "max_mm": [
+            682.0,
+            -34.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_-1_4",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          690.0,
+          -35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            686.0,
+            -36.0,
+            128.0
+          ],
+          "max_mm": [
+            694.0,
+            -34.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_-1_5",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          702.0,
+          -35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            698.0,
+            -36.0,
+            128.0
+          ],
+          "max_mm": [
+            706.0,
+            -34.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_-1_6",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 240.0,
+        "centroid_mm": [
+          712.5,
+          -35.0,
+          139.99999999999997
+        ],
+        "bounding_box": {
+          "min_mm": [
+            710.0,
+            -36.0,
+            128.0
+          ],
+          "max_mm": [
+            715.0,
+            -34.0,
+            152.0
+          ],
+          "size_mm": [
+            5.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Distal_anchor_washer_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 7.916813487046255,
+        "centroid_mm": [
+          712.0,
+          -38.999999999999986,
+          152.25000000000003
+        ],
+        "bounding_box": {
+          "min_mm": [
+            709.5,
+            -41.5,
+            152.0
+          ],
+          "max_mm": [
+            714.5,
+            -36.5,
+            152.5
+          ],
+          "size_mm": [
+            5.0,
+            5.0,
+            0.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "TPU_finger_1",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 30743.643545365085,
+        "centroid_mm": [
+          665.5164640135154,
+          45.41261438473446,
+          140.0000000199337
+        ],
+        "bounding_box": {
+          "min_mm": [
+            620.0,
+            36.0,
+            127.9999999
+          ],
+          "max_mm": [
+            715.0000001,
+            54.0,
+            152.0000001
+          ],
+          "size_mm": [
+            95.00000009999997,
+            18.0,
+            24.000000199999988
+          ]
+        },
+        "color_rgb": [
+          0.12,
+          0.61,
+          0.53
+        ]
+      },
+      {
+        "name": "Root_compression_sleeve_1_8",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 278.21944540190987,
+        "centroid_mm": [
+          628.0000000000002,
+          45.000000000000014,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            625.5,
+            42.5,
+            128.0
+          ],
+          "max_mm": [
+            630.5,
+            47.5,
+            152.0
+          ],
+          "size_mm": [
+            5.0,
+            5.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "M3x35_clamp_bolt_REFERENCE_1_8",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 318.67530479851473,
+        "centroid_mm": [
+          627.9999999999999,
+          45.00000000000001,
+          141.7495378927911
+        ],
+        "bounding_box": {
+          "min_mm": [
+            625.25,
+            42.25,
+            120.0
+          ],
+          "max_mm": [
+            630.75,
+            47.75,
+            158.0
+          ],
+          "size_mm": [
+            5.5,
+            5.5,
+            38.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "M3_clamp_nut_REFERENCE_1_8",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 54.46430052700926,
+        "centroid_mm": [
+          627.9999999999999,
+          45.00000000000001,
+          123.49999999999999
+        ],
+        "bounding_box": {
+          "min_mm": [
+            624.824575,
+            42.250001282187796,
+            122.0
+          ],
+          "max_mm": [
+            631.175425,
+            47.749998717812204,
+            125.0
+          ],
+          "size_mm": [
+            6.350850000000037,
+            5.499997435624408,
+            3.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Root_compression_sleeve_1_16",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 278.21944540190987,
+        "centroid_mm": [
+          636.0000000000001,
+          45.000000000000014,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            633.5,
+            42.5,
+            128.0
+          ],
+          "max_mm": [
+            638.5,
+            47.5,
+            152.0
+          ],
+          "size_mm": [
+            5.0,
+            5.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "M3x35_clamp_bolt_REFERENCE_1_16",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 318.67530479851473,
+        "centroid_mm": [
+          636.0000000000001,
+          45.00000000000001,
+          141.7495378927911
+        ],
+        "bounding_box": {
+          "min_mm": [
+            633.25,
+            42.25,
+            120.0
+          ],
+          "max_mm": [
+            638.75,
+            47.75,
+            158.0
+          ],
+          "size_mm": [
+            5.5,
+            5.5,
+            38.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "M3_clamp_nut_REFERENCE_1_16",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 54.464300527009264,
+        "centroid_mm": [
+          635.9999999999999,
+          45.0,
+          123.49999999999999
+        ],
+        "bounding_box": {
+          "min_mm": [
+            632.824575,
+            42.250001282187796,
+            122.0
+          ],
+          "max_mm": [
+            639.175425,
+            47.749998717812204,
+            125.0
+          ],
+          "size_mm": [
+            6.350850000000037,
+            5.499997435624408,
+            3.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Removable_upper_finger_clamp_1",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 1661.524783386752,
+        "centroid_mm": [
+          630.9672137200976,
+          44.99999999999999,
+          153.49999999999997
+        ],
+        "bounding_box": {
+          "min_mm": [
+            620.0,
+            32.0,
+            152.0
+          ],
+          "max_mm": [
+            642.0,
+            58.0,
+            155.0
+          ],
+          "size_mm": [
+            22.0,
+            26.0,
+            3.0
+          ]
+        },
+        "color_rgb": [
+          0.5,
+          0.57,
+          0.62
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_1_1",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          654.0,
+          35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            650.0,
+            34.0,
+            128.0
+          ],
+          "max_mm": [
+            658.0,
+            36.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_1_2",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          666.0,
+          35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            662.0,
+            34.0,
+            128.0
+          ],
+          "max_mm": [
+            670.0,
+            36.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_1_3",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          678.0,
+          35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            674.0,
+            34.0,
+            128.0
+          ],
+          "max_mm": [
+            682.0,
+            36.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_1_4",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          690.0,
+          35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            686.0,
+            34.0,
+            128.0
+          ],
+          "max_mm": [
+            694.0,
+            36.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_1_5",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 384.0,
+        "centroid_mm": [
+          702.0,
+          35.0,
+          140.0
+        ],
+        "bounding_box": {
+          "min_mm": [
+            698.0,
+            34.0,
+            128.0
+          ],
+          "max_mm": [
+            706.0,
+            36.0,
+            152.0
+          ],
+          "size_mm": [
+            8.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Silicone_contact_pad_1_6",
+        "role": "solid_part",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 240.0,
+        "centroid_mm": [
+          712.5,
+          35.0,
+          139.99999999999997
+        ],
+        "bounding_box": {
+          "min_mm": [
+            710.0,
+            34.0,
+            128.0
+          ],
+          "max_mm": [
+            715.0,
+            36.0,
+            152.0
+          ],
+          "size_mm": [
+            5.0,
+            2.0,
+            24.0
+          ]
+        },
+        "color_rgb": [
+          0.43,
+          0.83,
+          0.73
+        ]
+      },
+      {
+        "name": "Distal_anchor_washer_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 7.916813487046255,
+        "centroid_mm": [
+          712.0,
+          38.999999999999986,
+          152.25000000000003
+        ],
+        "bounding_box": {
+          "min_mm": [
+            709.5,
+            36.5,
+            152.0
+          ],
+          "max_mm": [
+            714.5,
+            41.5,
+            152.5
+          ],
+          "size_mm": [
+            5.0,
+            5.0,
+            0.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_ISO10642_M4x16_screw_-1_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 246.80216822505494,
+        "centroid_mm": [
+          563.6774191552583,
+          -12.727922061357855,
+          127.27207793864216
+        ],
+        "bounding_box": {
+          "min_mm": [
+            557.02,
+            -17.207922061357856,
+            122.79207793864214
+          ],
+          "max_mm": [
+            573.02,
+            -8.247922061357855,
+            131.75207793864215
+          ],
+          "size_mm": [
+            16.0,
+            8.96,
+            8.960000000000008
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_M4_washer_4p3x9x0p8_-1_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 39.27619135517931,
+        "centroid_mm": [
+          565.4000000000001,
+          -12.727922061357855,
+          127.27207793864213
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.0,
+            -17.227922061357855,
+            122.77207793864214
+          ],
+          "max_mm": [
+            565.8,
+            -8.227922061357855,
+            131.77207793864216
+          ],
+          "size_mm": [
+            0.7999999999999545,
+            9.0,
+            9.000000000000014
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_M4_nut_AF7x3p2_-1_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 93.5446453079244,
+        "centroid_mm": [
+          567.3999999999997,
+          -12.727922061357853,
+          127.27207793864213
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.8,
+            -16.227922061357855,
+            123.23062605431475
+          ],
+          "max_mm": [
+            569.0000000000001,
+            -9.227922061357855,
+            131.3135298229695
+          ],
+          "size_mm": [
+            3.200000000000159,
+            7.0,
+            8.08290376865476
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_ISO10642_M4x16_screw_-1_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 246.80216822505528,
+        "centroid_mm": [
+          563.6774191552581,
+          -12.727922061357852,
+          152.72792206135787
+        ],
+        "bounding_box": {
+          "min_mm": [
+            557.02,
+            -17.207922061357856,
+            148.24792206135785
+          ],
+          "max_mm": [
+            573.02,
+            -8.247922061357855,
+            157.20792206135783
+          ],
+          "size_mm": [
+            16.0,
+            8.96,
+            8.95999999999998
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_M4_washer_4p3x9x0p8_-1_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 39.27619135517925,
+        "centroid_mm": [
+          565.3999999999999,
+          -12.727922061357853,
+          152.7279220613578
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.0,
+            -17.227922061357855,
+            148.22792206135784
+          ],
+          "max_mm": [
+            565.8,
+            -8.227922061357855,
+            157.22792206135784
+          ],
+          "size_mm": [
+            0.7999999999999545,
+            9.0,
+            9.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_M4_nut_AF7x3p2_-1_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 93.54464530792478,
+        "centroid_mm": [
+          567.3999999999999,
+          -12.727922061357855,
+          152.72792206135784
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.8,
+            -16.227922061357855,
+            148.68647017703046
+          ],
+          "max_mm": [
+            569.0,
+            -9.227922061357855,
+            156.76937394568523
+          ],
+          "size_mm": [
+            3.2000000000000455,
+            7.0,
+            8.082903768654774
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_ISO10642_M4x16_screw_1_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 246.80216822505497,
+        "centroid_mm": [
+          563.6774191552583,
+          12.727922061357853,
+          127.27207793864214
+        ],
+        "bounding_box": {
+          "min_mm": [
+            557.02,
+            8.247922061357855,
+            122.79207793864214
+          ],
+          "max_mm": [
+            573.02,
+            17.207922061357856,
+            131.75207793864215
+          ],
+          "size_mm": [
+            16.0,
+            8.96,
+            8.960000000000008
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_M4_washer_4p3x9x0p8_1_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 39.27619135517931,
+        "centroid_mm": [
+          565.4000000000001,
+          12.727922061357855,
+          127.27207793864213
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.0,
+            8.227922061357855,
+            122.77207793864214
+          ],
+          "max_mm": [
+            565.8,
+            17.227922061357855,
+            131.77207793864216
+          ],
+          "size_mm": [
+            0.7999999999999545,
+            9.0,
+            9.000000000000014
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_M4_nut_AF7x3p2_1_-1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 93.5446453079244,
+        "centroid_mm": [
+          567.4,
+          12.727922061357853,
+          127.27207793864214
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.8,
+            9.227922061357855,
+            123.23062605431475
+          ],
+          "max_mm": [
+            569.0000000000001,
+            16.227922061357855,
+            131.3135298229695
+          ],
+          "size_mm": [
+            3.200000000000159,
+            7.0,
+            8.08290376865476
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_ISO10642_M4x16_screw_1_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 246.80216822505528,
+        "centroid_mm": [
+          563.6774191552581,
+          12.727922061357853,
+          152.72792206135787
+        ],
+        "bounding_box": {
+          "min_mm": [
+            557.02,
+            8.247922061357855,
+            148.24792206135785
+          ],
+          "max_mm": [
+            573.02,
+            17.207922061357856,
+            157.20792206135783
+          ],
+          "size_mm": [
+            16.0,
+            8.96,
+            8.95999999999998
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_M4_washer_4p3x9x0p8_1_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 39.27619135517925,
+        "centroid_mm": [
+          565.3999999999999,
+          12.727922061357853,
+          152.7279220613578
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.0,
+            8.227922061357855,
+            148.22792206135784
+          ],
+          "max_mm": [
+            565.8,
+            17.227922061357855,
+            157.22792206135784
+          ],
+          "size_mm": [
+            0.7999999999999545,
+            9.0,
+            9.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Wrist_M4_nut_AF7x3p2_1_1",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 93.54464530792478,
+        "centroid_mm": [
+          567.4000000000001,
+          12.727922061357853,
+          152.72792206135787
+        ],
+        "bounding_box": {
+          "min_mm": [
+            565.8,
+            9.227922061357855,
+            148.68647017703046
+          ],
+          "max_mm": [
+            569.0,
+            16.227922061357855,
+            156.76937394568523
+          ],
+          "size_mm": [
+            3.2000000000000455,
+            7.0,
+            8.082903768654774
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "role": "vendor_fit_reference",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 84589.52873542969,
+        "centroid_mm": [
+          590.0285856978355,
+          1.3486251518050051e-09,
+          60.181668037482176
+        ],
+        "bounding_box": {
+          "min_mm": [
+            561.25,
+            -16.750000100000005,
+            34.99999999999975
+          ],
+          "max_mm": [
+            619.75,
+            16.7500001,
+            89.3000000000015
+          ],
+          "size_mm": [
+            58.5,
+            33.5000002,
+            54.30000000000175
+          ]
+        },
+        "color_rgb": [
+          0.27,
+          0.29,
+          0.31
+        ]
+      },
+      {
+        "name": "Horn_M2p5x5_socket_screw_0",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 59.57597592350261,
+        "centroid_mm": [
+          585.9999999999999,
+          4.928440529324674e-16,
+          86.66005927608033
+        ],
+        "bounding_box": {
+          "min_mm": [
+            583.75,
+            -2.25,
+            82.0
+          ],
+          "max_mm": [
+            588.25,
+            2.25,
+            89.5
+          ],
+          "size_mm": [
+            4.5,
+            4.5,
+            7.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Horn_M2p5x5_socket_screw_90",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 59.57597592350261,
+        "centroid_mm": [
+          574.9999999999999,
+          10.999999999999998,
+          86.66005927608036
+        ],
+        "bounding_box": {
+          "min_mm": [
+            572.75,
+            8.75,
+            82.0
+          ],
+          "max_mm": [
+            577.25,
+            13.25,
+            89.5
+          ],
+          "size_mm": [
+            4.5,
+            4.5,
+            7.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Horn_M2p5x5_socket_screw_180",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 59.57597592350261,
+        "centroid_mm": [
+          564.0,
+          8.683143583236948e-16,
+          86.66005927608036
+        ],
+        "bounding_box": {
+          "min_mm": [
+            561.75,
+            -2.2499999999999987,
+            82.0
+          ],
+          "max_mm": [
+            566.25,
+            2.2500000000000013,
+            89.5
+          ],
+          "size_mm": [
+            4.5,
+            4.5,
+            7.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Horn_M2p5x5_socket_screw_270",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 59.57597592350261,
+        "centroid_mm": [
+          574.9999999999999,
+          -10.999999999999998,
+          86.66005927608036
+        ],
+        "bounding_box": {
+          "min_mm": [
+            572.75,
+            -13.25,
+            82.0
+          ],
+          "max_mm": [
+            577.25,
+            -8.75,
+            89.5
+          ],
+          "size_mm": [
+            4.5,
+            4.5,
+            7.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Horn_to_D_shaft_split_clamp_coupler_v04",
+        "role": "machined_adapter",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 5246.187817777774,
+        "centroid_mm": [
+          575.8631131250315,
+          7.281244744044173e-15,
+          96.82660514596179
+        ],
+        "bounding_box": {
+          "min_mm": [
+            560.0,
+            -15.0,
+            84.0
+          ],
+          "max_mm": [
+            590.0,
+            15.0,
+            114.0
+          ],
+          "size_mm": [
+            30.0,
+            30.0,
+            30.0
+          ]
+        },
+        "color_rgb": [
+          0.9,
+          0.63,
+          0.22
+        ]
+      },
+      {
+        "name": "Coupler_clamp_M3x16_socket_screw",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 175.49545846876046,
+        "centroid_mm": [
+          583.9999999999999,
+          -1.34336840383583,
+          105.99999999999999
+        ],
+        "bounding_box": {
+          "min_mm": [
+            581.25,
+            -9.0,
+            103.25
+          ],
+          "max_mm": [
+            586.75,
+            10.0,
+            108.75
+          ],
+          "size_mm": [
+            5.5,
+            19.0,
+            5.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Coupler_clamp_M3_nut",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 43.571499051093966,
+        "centroid_mm": [
+          584.0,
+          7.200000000000003,
+          106.00000000000004
+        ],
+        "bounding_box": {
+          "min_mm": [
+            580.8245735194571,
+            6.0,
+            103.25
+          ],
+          "max_mm": [
+            587.1754264805429,
+            8.4,
+            108.75
+          ],
+          "size_mm": [
+            6.35085296108582,
+            2.4000000000000004,
+            5.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Motor_side_M2p5x6_screw_-1_581_51.5",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 64.4847144447369,
+        "centroid_mm": [
+          580.9999999999999,
+          -19.017262596146917,
+          51.50000000000001
+        ],
+        "bounding_box": {
+          "min_mm": [
+            578.75,
+            -22.25,
+            49.25
+          ],
+          "max_mm": [
+            583.25,
+            -13.75,
+            53.75
+          ],
+          "size_mm": [
+            4.5,
+            8.5,
+            4.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Motor_side_M2p5x6_screw_-1_581_67.5",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 64.48471444473688,
+        "centroid_mm": [
+          581.0,
+          -19.01726259614692,
+          67.50000000000001
+        ],
+        "bounding_box": {
+          "min_mm": [
+            578.75,
+            -22.25,
+            65.25
+          ],
+          "max_mm": [
+            583.25,
+            -13.75,
+            69.75
+          ],
+          "size_mm": [
+            4.5,
+            8.5,
+            4.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Motor_side_M2p5x6_screw_-1_613_51.5",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 64.48471444473691,
+        "centroid_mm": [
+          613.0,
+          -19.01726259614692,
+          51.5
+        ],
+        "bounding_box": {
+          "min_mm": [
+            610.75,
+            -22.25,
+            49.25
+          ],
+          "max_mm": [
+            615.25,
+            -13.75,
+            53.75
+          ],
+          "size_mm": [
+            4.5,
+            8.5,
+            4.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Motor_side_M2p5x6_screw_-1_613_67.5",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 64.4847144447369,
+        "centroid_mm": [
+          613.0000000000002,
+          -19.017262596146924,
+          67.5
+        ],
+        "bounding_box": {
+          "min_mm": [
+            610.75,
+            -22.25,
+            65.25
+          ],
+          "max_mm": [
+            615.25,
+            -13.75,
+            69.75
+          ],
+          "size_mm": [
+            4.5,
+            8.5,
+            4.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Bracket_to_palm_M3x12_screw_-1_582",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 147.22112458645213,
+        "centroid_mm": [
+          582.0000000000001,
+          -26.000000000000004,
+          121.13779511112762
+        ],
+        "bounding_box": {
+          "min_mm": [
+            579.25,
+            -28.75,
+            112.0
+          ],
+          "max_mm": [
+            584.75,
+            -23.25,
+            127.0
+          ],
+          "size_mm": [
+            5.5,
+            5.5,
+            15.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Bracket_to_palm_M3_nut_-1_582",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 43.5714990510939,
+        "centroid_mm": [
+          582.0000000000001,
+          -26.000000000000007,
+          115.8
+        ],
+        "bounding_box": {
+          "min_mm": [
+            578.8245735194571,
+            -28.75,
+            114.6
+          ],
+          "max_mm": [
+            585.1754264805429,
+            -23.25,
+            117.00000000000004
+          ],
+          "size_mm": [
+            6.35085296108582,
+            5.5,
+            2.4000000000000483
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Bracket_to_palm_M3x12_screw_-1_610",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 147.22112458645208,
+        "centroid_mm": [
+          610.0000000000001,
+          -26.000000000000007,
+          121.13779511112763
+        ],
+        "bounding_box": {
+          "min_mm": [
+            607.25,
+            -28.75,
+            112.0
+          ],
+          "max_mm": [
+            612.75,
+            -23.25,
+            127.0
+          ],
+          "size_mm": [
+            5.5,
+            5.5,
+            15.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Bracket_to_palm_M3_nut_-1_610",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 43.571499051093916,
+        "centroid_mm": [
+          609.9999999999994,
+          -26.0,
+          115.79999999999998
+        ],
+        "bounding_box": {
+          "min_mm": [
+            606.8245735194571,
+            -28.75,
+            114.6
+          ],
+          "max_mm": [
+            613.1754264805429,
+            -23.25,
+            117.00000000000004
+          ],
+          "size_mm": [
+            6.35085296108582,
+            5.5,
+            2.4000000000000483
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "XM540_side_bracket_-1_v04",
+        "role": "machined_bracket",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 8246.81815205274,
+        "centroid_mm": [
+          594.9767318163509,
+          -19.704841958442003,
+          86.01519145785824
+        ],
+        "bounding_box": {
+          "min_mm": [
+            572.0,
+            -31.75,
+            47.0
+          ],
+          "max_mm": [
+            618.0,
+            -16.75,
+            120.0
+          ],
+          "size_mm": [
+            46.0,
+            15.0,
+            73.0
+          ]
+        },
+        "color_rgb": [
+          0.48,
+          0.54,
+          0.6
+        ]
+      },
+      {
+        "name": "Motor_side_M2p5x6_screw_1_581_51.5",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 64.4847144447369,
+        "centroid_mm": [
+          580.9999999999999,
+          19.017262596146917,
+          51.49999999999999
+        ],
+        "bounding_box": {
+          "min_mm": [
+            578.75,
+            13.75,
+            49.25
+          ],
+          "max_mm": [
+            583.25,
+            22.25,
+            53.75
+          ],
+          "size_mm": [
+            4.5,
+            8.5,
+            4.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Motor_side_M2p5x6_screw_1_581_67.5",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 64.4847144447369,
+        "centroid_mm": [
+          581.0,
+          19.017262596146917,
+          67.5
+        ],
+        "bounding_box": {
+          "min_mm": [
+            578.75,
+            13.75,
+            65.25
+          ],
+          "max_mm": [
+            583.25,
+            22.25,
+            69.75
+          ],
+          "size_mm": [
+            4.5,
+            8.5,
+            4.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Motor_side_M2p5x6_screw_1_613_51.5",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 64.48471444473691,
+        "centroid_mm": [
+          612.9999999999999,
+          19.01726259614692,
+          51.49999999999999
+        ],
+        "bounding_box": {
+          "min_mm": [
+            610.75,
+            13.75,
+            49.25
+          ],
+          "max_mm": [
+            615.25,
+            22.25,
+            53.75
+          ],
+          "size_mm": [
+            4.5,
+            8.5,
+            4.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Motor_side_M2p5x6_screw_1_613_67.5",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 64.4847144447369,
+        "centroid_mm": [
+          613.0000000000002,
+          19.017262596146917,
+          67.5
+        ],
+        "bounding_box": {
+          "min_mm": [
+            610.75,
+            13.75,
+            65.25
+          ],
+          "max_mm": [
+            615.25,
+            22.25,
+            69.75
+          ],
+          "size_mm": [
+            4.5,
+            8.5,
+            4.5
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Bracket_to_palm_M3x12_screw_1_582",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 147.22112458645213,
+        "centroid_mm": [
+          582.0000000000001,
+          26.000000000000004,
+          121.13779511112762
+        ],
+        "bounding_box": {
+          "min_mm": [
+            579.25,
+            23.25,
+            112.0
+          ],
+          "max_mm": [
+            584.75,
+            28.75,
+            127.0
+          ],
+          "size_mm": [
+            5.5,
+            5.5,
+            15.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Bracket_to_palm_M3_nut_1_582",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 43.5714990510939,
+        "centroid_mm": [
+          582.0000000000001,
+          26.000000000000014,
+          115.8
+        ],
+        "bounding_box": {
+          "min_mm": [
+            578.8245735194571,
+            23.25,
+            114.6
+          ],
+          "max_mm": [
+            585.1754264805429,
+            28.75,
+            117.00000000000004
+          ],
+          "size_mm": [
+            6.35085296108582,
+            5.5,
+            2.4000000000000483
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Bracket_to_palm_M3x12_screw_1_610",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 147.22112458645208,
+        "centroid_mm": [
+          610.0000000000001,
+          26.000000000000007,
+          121.13779511112763
+        ],
+        "bounding_box": {
+          "min_mm": [
+            607.25,
+            23.25,
+            112.0
+          ],
+          "max_mm": [
+            612.75,
+            28.75,
+            127.0
+          ],
+          "size_mm": [
+            5.5,
+            5.5,
+            15.0
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "Bracket_to_palm_M3_nut_1_610",
+        "role": "nominal_hardware",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 43.571499051093916,
+        "centroid_mm": [
+          609.9999999999994,
+          25.999999999999996,
+          115.79999999999998
+        ],
+        "bounding_box": {
+          "min_mm": [
+            606.8245735194571,
+            23.25,
+            114.6
+          ],
+          "max_mm": [
+            613.1754264805429,
+            28.75,
+            117.00000000000004
+          ],
+          "size_mm": [
+            6.35085296108582,
+            5.5,
+            2.4000000000000483
+          ]
+        },
+        "color_rgb": [
+          0.66,
+          0.7,
+          0.74
+        ]
+      },
+      {
+        "name": "XM540_side_bracket_1_v04",
+        "role": "machined_bracket",
+        "solid_count": 1,
+        "valid_brep": true,
+        "volume_mm3": 8246.818152052743,
+        "centroid_mm": [
+          594.9767318163509,
+          19.704841958441985,
+          86.01519145785821
+        ],
+        "bounding_box": {
+          "min_mm": [
+            572.0,
+            16.75,
+            47.0
+          ],
+          "max_mm": [
+            618.0,
+            31.75,
+            120.0
+          ],
+          "size_mm": [
+            46.0,
+            15.0,
+            73.0
+          ]
+        },
+        "color_rgb": [
+          0.48,
+          0.54,
+          0.6
+        ]
+      }
+    ]
+  },
+  "Tool_internal_check": {
+    "unintended_intersections_over_0_01_mm3": [],
+    "bounded_nominal_thread_engagements": [
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Horn_M2p5x5_socket_screw_0",
+        "volume_mm3": 2.8804477642778434,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Horn_M2p5x5_socket_screw_90",
+        "volume_mm3": 2.880447764239536,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Horn_M2p5x5_socket_screw_180",
+        "volume_mm3": 2.880447764277844,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Horn_M2p5x5_socket_screw_270",
+        "volume_mm3": 2.8804477642395367,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Motor_side_M2p5x6_screw_-1_581_51.5",
+        "volume_mm3": 4.488550503822381,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Motor_side_M2p5x6_screw_-1_581_67.5",
+        "volume_mm3": 4.4885505038223865,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Motor_side_M2p5x6_screw_-1_613_51.5",
+        "volume_mm3": 4.488550503822399,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Motor_side_M2p5x6_screw_-1_613_67.5",
+        "volume_mm3": 4.488550503822382,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Motor_side_M2p5x6_screw_1_581_51.5",
+        "volume_mm3": 4.488550503822382,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Motor_side_M2p5x6_screw_1_581_67.5",
+        "volume_mm3": 4.4885505038224105,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Motor_side_M2p5x6_screw_1_613_51.5",
+        "volume_mm3": 4.488550503822374,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      },
+      {
+        "part_a": "ROBOTIS_XM540_W270_VENDOR_FIT_REFERENCE",
+        "part_b": "Motor_side_M2p5x6_screw_1_613_67.5",
+        "volume_mm3": 4.488550503822354,
+        "outside_thread_envelope_mm3": 0.0,
+        "classification": "Nominal screw thread engaging simplified manufacturer reference"
+      }
+    ],
+    "threshold_mm3": 0.01,
+    "excluded_geometry": "Zero-thickness tendon reference wires only"
+  },
+  "washer_nut_vertical_insertion_into_bare_palm": [
+    {
+      "name": "Washer_vertical_insertion_-1_-1",
+      "intersection_with_bare_palm_mm3": 0.0
+    },
+    {
+      "name": "Nut_vertical_insertion_-1_-1",
+      "intersection_with_bare_palm_mm3": 0.0
+    },
+    {
+      "name": "Washer_vertical_insertion_-1_1",
+      "intersection_with_bare_palm_mm3": 0.0
+    },
+    {
+      "name": "Nut_vertical_insertion_-1_1",
+      "intersection_with_bare_palm_mm3": 0.0
+    },
+    {
+      "name": "Washer_vertical_insertion_1_-1",
+      "intersection_with_bare_palm_mm3": 0.0
+    },
+    {
+      "name": "Nut_vertical_insertion_1_-1",
+      "intersection_with_bare_palm_mm3": 0.0
+    },
+    {
+      "name": "Washer_vertical_insertion_1_1",
+      "intersection_with_bare_palm_mm3": 0.0
+    },
+    {
+      "name": "Nut_vertical_insertion_1_1",
+      "intersection_with_bare_palm_mm3": 0.0
+    }
+  ],
+  "payload_roundtrip": {
+    "file": "R7_Tool_Mechanical_Payload_v04.step",
+    "valid_brep": true,
+    "solid_count": 89,
+    "expected_solid_count": 89,
+    "volume_mm3": 311146.41017852584,
+    "source_volume_mm3": 311146.4056532504,
+    "absolute_volume_error_mm3": 0.004525275435298681,
+    "bounding_box": {
+      "min_mm": [
+        536.0,
+        -58.0,
+        34.9999999999982
+      ],
+      "max_mm": [
+        715.0000001,
+        58.0,
+        164.0
+      ],
+      "size_mm": [
+        179.00000009999997,
+        116.0,
+        129.0000000000018
+      ]
+    },
+    "passed": true
+  },
+  "named_payload_roundtrip": {
+    "file": "R7_Tool_Mechanical_Named_v04.step",
+    "valid_brep": true,
+    "solid_count": 89,
+    "expected_solid_count": 89,
+    "volume_mm3": 311146.4102934058,
+    "source_volume_mm3": 311146.4056532504,
+    "absolute_volume_error_mm3": 0.0046401554136537015,
+    "bounding_box": {
+      "min_mm": [
+        536.0,
+        -58.0,
+        34.9999999999982
+      ],
+      "max_mm": [
+        715.0000001,
+        58.0,
+        164.0
+      ],
+      "size_mm": [
+        179.00000009999997,
+        116.0,
+        129.0000000000018
+      ]
+    },
+    "passed": true
+  },
+  "poses": [
+    {
+      "rigid_group_pair_count": 28,
+      "exact_boolean_pair_count": 7,
+      "intersections_over_0_01_mm3": [],
+      "minimum_moving_geometry_z_mm": 28.0,
+      "label": "Home",
+      "angles_deg": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Tool_transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "tcp_mm": [
+        670.0,
+        0.0,
+        140.0
+      ],
+      "step_roundtrip": {
+        "file": "R7_Arm_Mechanical_Home_v04.step",
+        "valid_brep": true,
+        "solid_count": 96,
+        "expected_solid_count": 96,
+        "volume_mm3": 2533397.717279804,
+        "source_volume_mm3": 2533397.7204066757,
+        "absolute_volume_error_mm3": 0.003126871772110462,
+        "bounding_box": {
+          "min_mm": [
+            -100.0,
+            -100.0,
+            0.0
+          ],
+          "max_mm": [
+            715.0000001,
+            100.0,
+            182.0
+          ],
+          "size_mm": [
+            815.0000001,
+            200.0,
+            182.0
+          ]
+        },
+        "passed": true
+      }
+    },
+    {
+      "rigid_group_pair_count": 28,
+      "exact_boolean_pair_count": 10,
+      "intersections_over_0_01_mm3": [],
+      "minimum_moving_geometry_z_mm": 28.0,
+      "label": "Bent",
+      "angles_deg": [
+        20,
+        -35,
+        25,
+        55,
+        -20,
+        -30,
+        10
+      ],
+      "Tool_transform": [
+        [
+          0.7379609211981609,
+          -0.6728153019851667,
+          -0.052280476269546364,
+          13.131775852430962
+        ],
+        [
+          0.6313775514794348,
+          0.7157084149251032,
+          -0.2985361825528526,
+          -56.48710006002314
+        ],
+        [
+          0.2382772886202029,
+          0.1872993171904405,
+          0.9529653191526958,
+          -8.19147613306906
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "tcp_mm": [
+        500.2463263774623,
+        324.7407938737988,
+        284.8694519238443
+      ],
+      "step_roundtrip": {
+        "file": "R7_Arm_Mechanical_Bent_v04.step",
+        "valid_brep": true,
+        "solid_count": 96,
+        "expected_solid_count": 96,
+        "volume_mm3": 2533397.7336387187,
+        "source_volume_mm3": 2533397.736138795,
+        "absolute_volume_error_mm3": 0.002500076312571764,
+        "bounding_box": {
+          "min_mm": [
+            -100.0,
+            -100.0,
+            0.0
+          ],
+          "max_mm": [
+            570.4139598539205,
+            395.38347228683955,
+            359.69707963470717
+          ],
+          "size_mm": [
+            670.4139598539205,
+            495.38347228683955,
+            359.69707963470717
+          ]
+        },
+        "passed": true
+      }
+    }
+  ],
+  "all_checked_poses_clear": true,
+  "all_insertion_envelopes_clear": true,
+  "all_step_roundtrips_passed": true
+}

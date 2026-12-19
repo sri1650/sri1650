@@ -1,0 +1,12 @@
+{
+  "source": "synthetic_warehouse",
+  "fixed_segments": 48,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "runs": 21,
+  "frames": 2772,
+  "elapsed_s": 20.08190558199999
+}

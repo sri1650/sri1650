@@ -1,0 +1,3143 @@
+{
+  "revision": "0.4",
+  "date": "2026-11-01",
+  "status": "Conditional dimensional and external-load screening; no certified load capacity",
+  "interface": "J7 rotor-integral flange to gripper palm; original arm/TCP retained",
+  "nominal_geometry": {
+    "rotor_flange_x_mm": [
+      557,
+      561
+    ],
+    "palm_flange_x_mm": [
+      561,
+      565
+    ],
+    "mating_plane_x_mm": 561.0,
+    "pilot_diameter_length_mm": [
+      20,
+      2
+    ],
+    "pilot_recess_diameter_depth_mm": [
+      20.2,
+      2.2
+    ],
+    "pilot_nominal_radial_clearance_mm": 0.09999999999999964,
+    "pilot_nominal_bottom_clearance_mm": 0.20000000000000018,
+    "pilot_recess_remaining_central_flange_thickness_mm": 1.7999999999999998,
+    "pilot_function": "Radial location with clearance; circular pilot alone does not provide torsional indexing or axial retention",
+    "bolt_pitch_circle_diameter_mm": 36,
+    "through_hole_diameter_mm": 4.5,
+    "counterseat_diameter_mm": 9.0,
+    "counterseat_included_angle_deg": 90,
+    "counterseat_to_through_hole_depth_mm": 2.25,
+    "remaining_rotor_flange_land_mm": 1.75,
+    "counterseat_outer_radial_ligament_mm": 1.5,
+    "nominal_screw": {
+      "callout": "M4 x 16, 0.7 mm pitch, 90-degree countersunk head, schematic thread geometry",
+      "head_envelope_diameter_height_mm": [
+        8.96,
+        2.48
+      ],
+      "head_top_x_mm": 557.02,
+      "overall_length_mm_including_head": 16.0,
+      "tip_x_mm": 573.02,
+      "rear_socket_face_x_mm": 556,
+      "head_to_socket_axial_clearance_mm": 1.0199999999999818
+    },
+    "nominal_washer": {
+      "ID_OD_thickness_mm": [
+        4.3,
+        9,
+        0.8
+      ],
+      "x_bounds_mm": [
+        565.0,
+        565.8
+      ]
+    },
+    "nominal_nut": {
+      "across_flats_mm": 7,
+      "ideal_hex_across_corners_mm": 8.08290376865476,
+      "height_mm": 3.2,
+      "x_bounds_mm": [
+        565.8,
+        569.0
+      ]
+    },
+    "screw_projection_beyond_nut_mm": 4.019999999999982,
+    "screw_projection_in_nominal_thread_pitches": 5.742857142857117,
+    "tail_clearance_bore_end_x_mm": 574,
+    "screw_tip_to_relief_end_clearance_mm": 0.9800000000000182,
+    "lower_bolt_centres_z_mm": 127.27207793864214,
+    "unrelieved_deck_top_z_mm": 124,
+    "unrelieved_lower_nut_bottom_z_mm": 123.23062605431475,
+    "washer_relief_diameter_mm": 9.2,
+    "remaining_deck_floor_under_lower_washer_relief_mm": 2.672077938642147,
+    "remaining_deck_floor_under_lower_nut_relief_mm": 3.1220779386421356,
+    "upper_cover_pocket_roof_thickness_mm": 1.5,
+    "straight_rear_driver_access_with_rotor_installed": false,
+    "assembly_sequence_requirement": "Fit and tighten rotor/gripper interface before inserting the rotor into the wrist; lower nut/washer insertion and carrier/cover access require the CAD agent's stated sequence",
+    "scope": "Nominal geometry arithmetic; no manufacturing tolerances or dimensional-fit certification"
+  },
+  "load_assumptions": {
+    "gravity_m_per_s2": 9.81,
+    "mating_plane_x_mm": 561.0,
+    "payload_kg": 0.5,
+    "payload_x_mm": 670.0,
+    "tool_mass_cases_kg": [
+      0.55,
+      0.75,
+      1.0
+    ],
+    "assumed_tool_com_x_mm": 625.0,
+    "mass_convention": "For this interface-only screen, each named Tool budget is applied in full as an assumed palm-side carried mass at [625,0,140] mm. It is not an extracted mass or exact partition of the previous whole-C7 budgets.",
+    "mass_partition_followup": "With known total C7 mass m7 and COM x7, upstream rotor mass mu and COM xu, use downstream mass m7-mu and moment m7*(x7-561)-mu*(xu-561), before adding payload. Do not assume the current unpartitioned budgets are a proven upper bound on bending.",
+    "load_multiplier": "1x static gravity and an independently stated provisional 2x gravity multiplier; not a validated dynamic factor or factor of safety",
+    "bolt_allocation": "Four identical stations on PCD36, rigid flange, equal stiffness; all shear/torsion allocated to bolts with no friction or pilot-load-sharing credit",
+    "normal_allocation": "Linear normal reaction by bolt station; separating increments are reported, compression is a face-contact allocation; screw preload and contact separation are not solved"
+  },
+  "load_cases": [
+    {
+      "assumed_palm_side_tool_mass_kg": 0.55,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 0.0,
+      "gravity_load_multiplier": 1.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -10.300500000000001
+        ],
+        "moment_Nm": [
+          -0.0,
+          0.8799570000000001,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.0,
+      "home_external_bending_moment_magnitude_Nm": 0.8799570000000001,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.0,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            17.28398782923808,
+            0.0,
+            -2.5751250000000003
+          ],
+          "positive_separating_allocation_N": 17.28398782923808,
+          "shear_magnitude_N": 2.5751250000000003
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            17.283987829238082,
+            0.0,
+            -2.5751250000000003
+          ],
+          "positive_separating_allocation_N": 17.283987829238082,
+          "shear_magnitude_N": 2.5751250000000003
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -17.28398782923808,
+            0.0,
+            -2.5751250000000003
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 2.5751250000000003
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -17.283987829238086,
+            0.0,
+            -2.5751250000000003
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 2.5751250000000003
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 17.283987829238082,
+      "home_maximum_station_shear_allocation_N": 2.5751250000000003,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 24.57852191097189,
+            "maximum_shear_allocation_N": 2.5751250000000003
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 24.57852191097189,
+            "maximum_shear_allocation_N": 2.5751250000000003
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 24.57852191097189,
+            "maximum_shear_allocation_N": 2.5751250000000003
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 24.57852191097189,
+            "maximum_shear_allocation_N": 2.5751250000000003
+          }
+        ],
+        "maximum_station_separating_allocation_N": 24.57852191097189,
+        "maximum_station_shear_allocation_N": 2.5751250000000003
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 0.55,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 0.0,
+      "gravity_load_multiplier": 2.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -20.601000000000003
+        ],
+        "moment_Nm": [
+          -0.0,
+          1.7599140000000002,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.0,
+      "home_external_bending_moment_magnitude_Nm": 1.7599140000000002,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.0,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            34.56797565847616,
+            0.0,
+            -5.150250000000001
+          ],
+          "positive_separating_allocation_N": 34.56797565847616,
+          "shear_magnitude_N": 5.150250000000001
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            34.567975658476165,
+            0.0,
+            -5.150250000000001
+          ],
+          "positive_separating_allocation_N": 34.567975658476165,
+          "shear_magnitude_N": 5.150250000000001
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -34.56797565847616,
+            0.0,
+            -5.150250000000001
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 5.150250000000001
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -34.56797565847617,
+            0.0,
+            -5.150250000000001
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 5.150250000000001
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 34.567975658476165,
+      "home_maximum_station_shear_allocation_N": 5.150250000000001,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 49.15704382194378,
+            "maximum_shear_allocation_N": 5.150250000000001
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 49.15704382194378,
+            "maximum_shear_allocation_N": 5.150250000000001
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 49.15704382194378,
+            "maximum_shear_allocation_N": 5.150250000000001
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 49.15704382194378,
+            "maximum_shear_allocation_N": 5.150250000000001
+          }
+        ],
+        "maximum_station_separating_allocation_N": 49.15704382194378,
+        "maximum_station_shear_allocation_N": 5.150250000000001
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 0.55,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 25.0,
+      "gravity_load_multiplier": 1.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -10.300500000000001
+        ],
+        "moment_Nm": [
+          -0.12262500000000001,
+          0.8799570000000001,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.12262500000000001,
+      "home_external_bending_moment_magnitude_Nm": 0.8799570000000001,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.12262500000000001,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            17.28398782923808,
+            1.204291236708339,
+            -3.7794162367083395
+          ],
+          "positive_separating_allocation_N": 17.28398782923808,
+          "shear_magnitude_N": 3.9666490231815477
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            17.283987829238082,
+            1.2042912367083392,
+            -1.3708337632916614
+          ],
+          "positive_separating_allocation_N": 17.283987829238082,
+          "shear_magnitude_N": 1.8246924643327926
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -17.28398782923808,
+            -1.204291236708339,
+            -1.3708337632916612
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 1.8246924643327924
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -17.283987829238086,
+            -1.2042912367083392,
+            -3.779416236708339
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 3.9666490231815477
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 17.283987829238082,
+      "home_maximum_station_shear_allocation_N": 3.9666490231815477,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 24.946138192976676,
+            "maximum_shear_allocation_N": 4.0853880871273915
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 24.443817356862674,
+            "maximum_shear_allocation_N": 2.9143826536010575
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 24.443817356862677,
+            "maximum_shear_allocation_N": 2.9143826536010575
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 24.946138192976676,
+            "maximum_shear_allocation_N": 4.085388087127391
+          }
+        ],
+        "maximum_station_separating_allocation_N": 24.946138192976676,
+        "maximum_station_shear_allocation_N": 4.0853880871273915
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 0.55,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 25.0,
+      "gravity_load_multiplier": 2.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -20.601000000000003
+        ],
+        "moment_Nm": [
+          -0.24525000000000002,
+          1.7599140000000002,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.24525000000000002,
+      "home_external_bending_moment_magnitude_Nm": 1.7599140000000002,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.24525000000000002,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            34.56797565847616,
+            2.408582473416678,
+            -7.558832473416679
+          ],
+          "positive_separating_allocation_N": 34.56797565847616,
+          "shear_magnitude_N": 7.933298046363095
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            34.567975658476165,
+            2.4085824734166783,
+            -2.741667526583323
+          ],
+          "positive_separating_allocation_N": 34.567975658476165,
+          "shear_magnitude_N": 3.6493849286655853
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -34.56797565847616,
+            -2.408582473416678,
+            -2.7416675265833224
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 3.649384928665585
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -34.56797565847617,
+            -2.4085824734166783,
+            -7.558832473416678
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 7.933298046363095
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 34.567975658476165,
+      "home_maximum_station_shear_allocation_N": 7.933298046363095,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 49.89227638595335,
+            "maximum_shear_allocation_N": 8.170776174254783
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 48.88763471372535,
+            "maximum_shear_allocation_N": 5.828765307202115
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 48.887634713725355,
+            "maximum_shear_allocation_N": 5.828765307202115
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 49.89227638595335,
+            "maximum_shear_allocation_N": 8.170776174254781
+          }
+        ],
+        "maximum_station_separating_allocation_N": 49.89227638595335,
+        "maximum_station_shear_allocation_N": 8.170776174254783
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 0.75,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 0.0,
+      "gravity_load_multiplier": 1.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -12.2625
+        ],
+        "moment_Nm": [
+          -0.0,
+          1.005525,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.0,
+      "home_external_bending_moment_magnitude_Nm": 1.005525,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.0,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            19.750376282016756,
+            0.0,
+            -3.065625
+          ],
+          "positive_separating_allocation_N": 19.750376282016756,
+          "shear_magnitude_N": 3.065625
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            19.75037628201676,
+            0.0,
+            -3.065625
+          ],
+          "positive_separating_allocation_N": 19.75037628201676,
+          "shear_magnitude_N": 3.065625
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -19.750376282016756,
+            0.0,
+            -3.065625
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 3.065625
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -19.75037628201676,
+            0.0,
+            -3.065625
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 3.065625
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 19.75037628201676,
+      "home_maximum_station_shear_allocation_N": 3.065625,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 28.09898188908497,
+            "maximum_shear_allocation_N": 3.065625
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 28.09898188908497,
+            "maximum_shear_allocation_N": 3.065625
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 28.09898188908497,
+            "maximum_shear_allocation_N": 3.065625
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 28.098981889084968,
+            "maximum_shear_allocation_N": 3.065625
+          }
+        ],
+        "maximum_station_separating_allocation_N": 28.09898188908497,
+        "maximum_station_shear_allocation_N": 3.065625
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 0.75,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 0.0,
+      "gravity_load_multiplier": 2.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -24.525
+        ],
+        "moment_Nm": [
+          -0.0,
+          2.01105,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.0,
+      "home_external_bending_moment_magnitude_Nm": 2.01105,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.0,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            39.50075256403351,
+            0.0,
+            -6.13125
+          ],
+          "positive_separating_allocation_N": 39.50075256403351,
+          "shear_magnitude_N": 6.13125
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            39.50075256403352,
+            0.0,
+            -6.13125
+          ],
+          "positive_separating_allocation_N": 39.50075256403352,
+          "shear_magnitude_N": 6.13125
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -39.50075256403351,
+            0.0,
+            -6.13125
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 6.13125
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -39.50075256403352,
+            0.0,
+            -6.13125
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 6.13125
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 39.50075256403352,
+      "home_maximum_station_shear_allocation_N": 6.13125,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 56.19796377816994,
+            "maximum_shear_allocation_N": 6.13125
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 56.19796377816994,
+            "maximum_shear_allocation_N": 6.13125
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 56.19796377816994,
+            "maximum_shear_allocation_N": 6.13125
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 56.197963778169935,
+            "maximum_shear_allocation_N": 6.13125
+          }
+        ],
+        "maximum_station_separating_allocation_N": 56.19796377816994,
+        "maximum_station_shear_allocation_N": 6.13125
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 0.75,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 25.0,
+      "gravity_load_multiplier": 1.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -12.2625
+        ],
+        "moment_Nm": [
+          -0.12262500000000001,
+          1.005525,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.12262500000000001,
+      "home_external_bending_moment_magnitude_Nm": 1.005525,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.12262500000000001,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            19.750376282016756,
+            1.204291236708339,
+            -4.2699162367083385
+          ],
+          "positive_separating_allocation_N": 19.750376282016756,
+          "shear_magnitude_N": 4.4364965965633285
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            19.75037628201676,
+            1.2042912367083392,
+            -1.861333763291661
+          ],
+          "positive_separating_allocation_N": 19.75037628201676,
+          "shear_magnitude_N": 2.2169530354028697
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -19.750376282016756,
+            -1.204291236708339,
+            -1.8613337632916607
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 2.2169530354028693
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -19.75037628201676,
+            -1.2042912367083392,
+            -4.2699162367083385
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 4.4364965965633285
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 19.75037628201676,
+      "home_maximum_station_shear_allocation_N": 4.4364965965633285,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 28.462636455966464,
+            "maximum_shear_allocation_N": 4.568432238713646
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 27.938976921931825,
+            "maximum_shear_allocation_N": 3.387565262123348
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 27.938976921931825,
+            "maximum_shear_allocation_N": 3.3875652621233474
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 28.46263645596646,
+            "maximum_shear_allocation_N": 4.568432238713647
+          }
+        ],
+        "maximum_station_separating_allocation_N": 28.462636455966464,
+        "maximum_station_shear_allocation_N": 4.568432238713647
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 0.75,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 25.0,
+      "gravity_load_multiplier": 2.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -24.525
+        ],
+        "moment_Nm": [
+          -0.24525000000000002,
+          2.01105,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.24525000000000002,
+      "home_external_bending_moment_magnitude_Nm": 2.01105,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.24525000000000002,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            39.50075256403351,
+            2.408582473416678,
+            -8.539832473416677
+          ],
+          "positive_separating_allocation_N": 39.50075256403351,
+          "shear_magnitude_N": 8.872993193126657
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            39.50075256403352,
+            2.4085824734166783,
+            -3.722667526583322
+          ],
+          "positive_separating_allocation_N": 39.50075256403352,
+          "shear_magnitude_N": 4.433906070805739
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -39.50075256403351,
+            -2.408582473416678,
+            -3.7226675265833213
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 4.4339060708057385
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -39.50075256403352,
+            -2.4085824734166783,
+            -8.539832473416677
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 8.872993193126657
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 39.50075256403352,
+      "home_maximum_station_shear_allocation_N": 8.872993193126657,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 56.92527291193293,
+            "maximum_shear_allocation_N": 9.136864477427292
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 55.87795384386365,
+            "maximum_shear_allocation_N": 6.775130524246696
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 55.87795384386365,
+            "maximum_shear_allocation_N": 6.775130524246695
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 56.92527291193292,
+            "maximum_shear_allocation_N": 9.136864477427293
+          }
+        ],
+        "maximum_station_separating_allocation_N": 56.92527291193293,
+        "maximum_station_shear_allocation_N": 9.136864477427293
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 1.0,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 0.0,
+      "gravity_load_multiplier": 1.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -14.715
+        ],
+        "moment_Nm": [
+          -0.0,
+          1.1624850000000002,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.0,
+      "home_external_bending_moment_magnitude_Nm": 1.1624850000000002,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.0,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            22.83336184799011,
+            0.0,
+            -3.67875
+          ],
+          "positive_separating_allocation_N": 22.83336184799011,
+          "shear_magnitude_N": 3.67875
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            22.83336184799011,
+            0.0,
+            -3.67875
+          ],
+          "positive_separating_allocation_N": 22.83336184799011,
+          "shear_magnitude_N": 3.67875
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -22.83336184799011,
+            0.0,
+            -3.67875
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 3.67875
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -22.833361847990112,
+            0.0,
+            -3.67875
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 3.67875
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 22.83336184799011,
+      "home_maximum_station_shear_allocation_N": 3.67875,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 32.50012350938071,
+            "maximum_shear_allocation_N": 3.67875
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 32.50012350938071,
+            "maximum_shear_allocation_N": 3.67875
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 32.50012350938071,
+            "maximum_shear_allocation_N": 3.67875
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 32.50012350938071,
+            "maximum_shear_allocation_N": 3.67875
+          }
+        ],
+        "maximum_station_separating_allocation_N": 32.50012350938071,
+        "maximum_station_shear_allocation_N": 3.67875
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 1.0,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 0.0,
+      "gravity_load_multiplier": 2.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -29.43
+        ],
+        "moment_Nm": [
+          -0.0,
+          2.3249700000000004,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.0,
+      "home_external_bending_moment_magnitude_Nm": 2.3249700000000004,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.0,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            45.66672369598022,
+            0.0,
+            -7.3575
+          ],
+          "positive_separating_allocation_N": 45.66672369598022,
+          "shear_magnitude_N": 7.3575
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            45.66672369598022,
+            0.0,
+            -7.3575
+          ],
+          "positive_separating_allocation_N": 45.66672369598022,
+          "shear_magnitude_N": 7.3575
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -45.66672369598022,
+            0.0,
+            -7.3575
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 7.3575
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -45.666723695980224,
+            0.0,
+            -7.3575
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 7.3575
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 45.66672369598022,
+      "home_maximum_station_shear_allocation_N": 7.3575,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 65.00024701876141,
+            "maximum_shear_allocation_N": 7.3575
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 65.00024701876141,
+            "maximum_shear_allocation_N": 7.3575
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 65.00024701876141,
+            "maximum_shear_allocation_N": 7.3575
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 65.00024701876141,
+            "maximum_shear_allocation_N": 7.3575
+          }
+        ],
+        "maximum_station_separating_allocation_N": 65.00024701876141,
+        "maximum_station_shear_allocation_N": 7.3575
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 1.0,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 25.0,
+      "gravity_load_multiplier": 1.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -14.715
+        ],
+        "moment_Nm": [
+          -0.12262500000000001,
+          1.1624850000000002,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.12262500000000001,
+      "home_external_bending_moment_magnitude_Nm": 1.1624850000000002,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.12262500000000001,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            22.83336184799011,
+            1.204291236708339,
+            -4.883041236708339
+          ],
+          "positive_separating_allocation_N": 22.83336184799011,
+          "shear_magnitude_N": 5.029354740143769
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            22.83336184799011,
+            1.2042912367083392,
+            -2.4744587632916613
+          ],
+          "positive_separating_allocation_N": 22.83336184799011,
+          "shear_magnitude_N": 2.7519563139780034
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -22.83336184799011,
+            -1.204291236708339,
+            -2.474458763291661
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 2.751956313978003
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -22.833361847990112,
+            -1.2042912367083392,
+            -4.883041236708339
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 5.029354740143769
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 22.83336184799011,
+      "home_maximum_station_shear_allocation_N": 5.029354740143769,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 32.86001283025333,
+            "maximum_shear_allocation_N": 5.174599238329557
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 32.31622119165679,
+            "maximum_shear_allocation_N": 3.986538395739144
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 32.31622119165679,
+            "maximum_shear_allocation_N": 3.986538395739144
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 32.86001283025333,
+            "maximum_shear_allocation_N": 5.174599238329557
+          }
+        ],
+        "maximum_station_separating_allocation_N": 32.86001283025333,
+        "maximum_station_shear_allocation_N": 5.174599238329557
+      }
+    },
+    {
+      "assumed_palm_side_tool_mass_kg": 1.0,
+      "assumed_tool_group_weighted_COM_home_mm": [
+        625.0,
+        0.0,
+        140.0
+      ],
+      "payload_kg": 0.5,
+      "payload_eccentricity_y_mm": 25.0,
+      "gravity_load_multiplier": 2.0,
+      "home_external_wrench_at_X561": {
+        "force_N": [
+          0.0,
+          0.0,
+          -29.43
+        ],
+        "moment_Nm": [
+          -0.24525000000000002,
+          2.3249700000000004,
+          0.0
+        ]
+      },
+      "home_external_roll_torque_magnitude_Nm": 0.24525000000000002,
+      "home_external_bending_moment_magnitude_Nm": 2.3249700000000004,
+      "maximum_roll_torque_all_gravity_directions_Nm": 0.24525000000000002,
+      "home_station_actions": [
+        {
+          "angle_deg": 45.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357855,
+            12.727922061357853
+          ],
+          "external_station_force_N": [
+            45.66672369598022,
+            2.408582473416678,
+            -9.766082473416677
+          ],
+          "positive_separating_allocation_N": 45.66672369598022,
+          "shear_magnitude_N": 10.058709480287538
+        },
+        {
+          "angle_deg": 135.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357853,
+            12.727922061357855
+          ],
+          "external_station_force_N": [
+            45.66672369598022,
+            2.4085824734166783,
+            -4.9489175265833225
+          ],
+          "positive_separating_allocation_N": 45.66672369598022,
+          "shear_magnitude_N": 5.503912627956007
+        },
+        {
+          "angle_deg": 225.0,
+          "position_relative_to_interface_mm": [
+            0,
+            -12.727922061357857,
+            -12.727922061357853
+          ],
+          "external_station_force_N": [
+            -45.66672369598022,
+            -2.408582473416678,
+            -4.948917526583322
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 5.503912627956006
+        },
+        {
+          "angle_deg": 315.0,
+          "position_relative_to_interface_mm": [
+            0,
+            12.727922061357852,
+            -12.727922061357857
+          ],
+          "external_station_force_N": [
+            -45.666723695980224,
+            -2.4085824734166783,
+            -9.766082473416677
+          ],
+          "positive_separating_allocation_N": 0.0,
+          "shear_magnitude_N": 10.058709480287538
+        }
+      ],
+      "home_maximum_station_separating_allocation_N": 45.66672369598022,
+      "home_maximum_station_shear_allocation_N": 10.058709480287538,
+      "all_gravity_directions": {
+        "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+        "maxima_simultaneous": false,
+        "station_maxima": [
+          {
+            "angle_deg": 45.0,
+            "maximum_positive_separating_allocation_N": 65.72002566050666,
+            "maximum_shear_allocation_N": 10.349198476659113
+          },
+          {
+            "angle_deg": 135.0,
+            "maximum_positive_separating_allocation_N": 64.63244238331357,
+            "maximum_shear_allocation_N": 7.973076791478288
+          },
+          {
+            "angle_deg": 225.0,
+            "maximum_positive_separating_allocation_N": 64.63244238331357,
+            "maximum_shear_allocation_N": 7.973076791478288
+          },
+          {
+            "angle_deg": 315.0,
+            "maximum_positive_separating_allocation_N": 65.72002566050666,
+            "maximum_shear_allocation_N": 10.349198476659113
+          }
+        ],
+        "maximum_station_separating_allocation_N": 65.72002566050666,
+        "maximum_station_shear_allocation_N": 10.349198476659113
+      }
+    }
+  ],
+  "motor_placement_sensitivity": {
+    "status": "Separate conditional placement case; original reference load cases retained",
+    "motor_vendor_CAD_placement": {
+      "rotation_about_global_Z_deg": 90,
+      "translation_mm": [
+        575,
+        0,
+        59.5
+      ],
+      "homogeneous_transform_mm": [
+        [
+          0,
+          -1,
+          0,
+          575
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          59.5
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "mass_basis": "Project-supplied catalog motor mass 0.165 kg, included within each palm-side total; case-centre COM is assumed, not measured or density-extracted",
+    "reference_case_for_comparison": "Same total mass previously placed at [625,0,140] mm",
+    "mass_distributions": [
+      {
+        "total_assumed_palm_side_tool_mass_kg": 0.55,
+        "motor_reference_mass_kg_included_in_total": 0.165,
+        "remaining_assumed_mass_kg": 0.385,
+        "motor_assumed_COM_home_mm": [
+          590.5,
+          0.0,
+          59.5
+        ],
+        "remaining_mass_assumed_COM_home_mm": [
+          625.0,
+          0.0,
+          140.0
+        ],
+        "weighted_COM_home_mm": [
+          614.65,
+          0.0,
+          115.85
+        ],
+        "status": "Conditional distribution; motor COM uses case centre, not measured mass properties"
+      },
+      {
+        "total_assumed_palm_side_tool_mass_kg": 0.75,
+        "motor_reference_mass_kg_included_in_total": 0.165,
+        "remaining_assumed_mass_kg": 0.585,
+        "motor_assumed_COM_home_mm": [
+          590.5,
+          0.0,
+          59.5
+        ],
+        "remaining_mass_assumed_COM_home_mm": [
+          625.0,
+          0.0,
+          140.0
+        ],
+        "weighted_COM_home_mm": [
+          617.41,
+          0.0,
+          122.28999999999998
+        ],
+        "status": "Conditional distribution; motor COM uses case centre, not measured mass properties"
+      },
+      {
+        "total_assumed_palm_side_tool_mass_kg": 1.0,
+        "motor_reference_mass_kg_included_in_total": 0.165,
+        "remaining_assumed_mass_kg": 0.835,
+        "motor_assumed_COM_home_mm": [
+          590.5,
+          0.0,
+          59.5
+        ],
+        "remaining_mass_assumed_COM_home_mm": [
+          625.0,
+          0.0,
+          140.0
+        ],
+        "weighted_COM_home_mm": [
+          619.3075,
+          0.0,
+          126.71749999999999
+        ],
+        "status": "Conditional distribution; motor COM uses case centre, not measured mass properties"
+      }
+    ],
+    "load_cases": [
+      {
+        "assumed_palm_side_tool_mass_kg": 0.55,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          614.65,
+          0.0,
+          115.85
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 0.0,
+        "gravity_load_multiplier": 1.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -10.300500000000001
+          ],
+          "moment_Nm": [
+            0.0,
+            0.8241135749999999,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.0,
+        "home_external_bending_moment_magnitude_Nm": 0.8241135749999999,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.13030132500000005,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              16.187119370844123,
+              0.0,
+              -2.5751250000000003
+            ],
+            "positive_separating_allocation_N": 16.187119370844123,
+            "shear_magnitude_N": 2.5751250000000003
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              16.187119370844126,
+              0.0,
+              -2.5751250000000003
+            ],
+            "positive_separating_allocation_N": 16.187119370844126,
+            "shear_magnitude_N": 2.5751250000000003
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -16.187119370844123,
+              0.0,
+              -2.5751250000000003
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 2.5751250000000003
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -16.187119370844126,
+              0.0,
+              -2.5751250000000003
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 2.5751250000000003
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 16.187119370844126,
+        "home_maximum_station_shear_allocation_N": 2.5751250000000003,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 22.892049178600313,
+              "maximum_shear_allocation_N": 2.943184181279821
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 22.892049178600313,
+              "maximum_shear_allocation_N": 2.943184181279821
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 23.460788574954694,
+              "maximum_shear_allocation_N": 4.182887192944264
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 23.46078857495469,
+              "maximum_shear_allocation_N": 4.182887192944264
+            }
+          ],
+          "maximum_station_separating_allocation_N": 23.460788574954694,
+          "maximum_station_shear_allocation_N": 4.182887192944264
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 0.55,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          614.65,
+          0.0,
+          115.85
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 0.0,
+        "gravity_load_multiplier": 2.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -20.601000000000003
+          ],
+          "moment_Nm": [
+            0.0,
+            1.6482271499999999,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.0,
+        "home_external_bending_moment_magnitude_Nm": 1.6482271499999999,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.2606026500000001,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              32.374238741688245,
+              0.0,
+              -5.150250000000001
+            ],
+            "positive_separating_allocation_N": 32.374238741688245,
+            "shear_magnitude_N": 5.150250000000001
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              32.37423874168825,
+              0.0,
+              -5.150250000000001
+            ],
+            "positive_separating_allocation_N": 32.37423874168825,
+            "shear_magnitude_N": 5.150250000000001
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -32.374238741688245,
+              0.0,
+              -5.150250000000001
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 5.150250000000001
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -32.37423874168825,
+              0.0,
+              -5.150250000000001
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 5.150250000000001
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 32.37423874168825,
+        "home_maximum_station_shear_allocation_N": 5.150250000000001,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 45.78409835720063,
+              "maximum_shear_allocation_N": 5.886368362559642
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 45.78409835720063,
+              "maximum_shear_allocation_N": 5.886368362559642
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 46.92157714990939,
+              "maximum_shear_allocation_N": 8.365774385888528
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 46.92157714990938,
+              "maximum_shear_allocation_N": 8.365774385888528
+            }
+          ],
+          "maximum_station_separating_allocation_N": 46.92157714990939,
+          "maximum_station_shear_allocation_N": 8.365774385888528
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 0.55,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          614.65,
+          0.0,
+          115.85
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 25.0,
+        "gravity_load_multiplier": 1.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -10.300500000000001
+          ],
+          "moment_Nm": [
+            -0.12262500000000001,
+            0.8241135749999999,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.12262500000000001,
+        "home_external_bending_moment_magnitude_Nm": 0.8241135749999999,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.17892827032572478,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              16.187119370844123,
+              1.204291236708339,
+              -3.7794162367083395
+            ],
+            "positive_separating_allocation_N": 16.187119370844123,
+            "shear_magnitude_N": 3.9666490231815477
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              16.187119370844126,
+              1.2042912367083392,
+              -1.3708337632916614
+            ],
+            "positive_separating_allocation_N": 16.187119370844126,
+            "shear_magnitude_N": 1.8246924643327926
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -16.187119370844123,
+              -1.204291236708339,
+              -1.3708337632916612
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 1.8246924643327924
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -16.187119370844126,
+              -1.2042912367083392,
+              -3.779416236708339
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 3.9666490231815477
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 16.187119370844126,
+        "home_maximum_station_shear_allocation_N": 3.9666490231815477,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 23.020059274524186,
+              "maximum_shear_allocation_N": 4.067638421036273
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 23.016760007672744,
+              "maximum_shear_allocation_N": 2.5762296744638262
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 23.05376780915536,
+              "maximum_shear_allocation_N": 4.135540821804623
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 24.10277017235781,
+              "maximum_shear_allocation_N": 5.059854098104677
+            }
+          ],
+          "maximum_station_separating_allocation_N": 24.10277017235781,
+          "maximum_station_shear_allocation_N": 5.059854098104677
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 0.55,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          614.65,
+          0.0,
+          115.85
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 25.0,
+        "gravity_load_multiplier": 2.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -20.601000000000003
+          ],
+          "moment_Nm": [
+            -0.24525000000000002,
+            1.6482271499999999,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.24525000000000002,
+        "home_external_bending_moment_magnitude_Nm": 1.6482271499999999,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.35785654065144956,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              32.374238741688245,
+              2.408582473416678,
+              -7.558832473416679
+            ],
+            "positive_separating_allocation_N": 32.374238741688245,
+            "shear_magnitude_N": 7.933298046363095
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              32.37423874168825,
+              2.4085824734166783,
+              -2.741667526583323
+            ],
+            "positive_separating_allocation_N": 32.37423874168825,
+            "shear_magnitude_N": 3.6493849286655853
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -32.374238741688245,
+              -2.408582473416678,
+              -2.7416675265833224
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 3.649384928665585
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -32.37423874168825,
+              -2.4085824734166783,
+              -7.558832473416678
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 7.933298046363095
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 32.37423874168825,
+        "home_maximum_station_shear_allocation_N": 7.933298046363095,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 46.04011854904837,
+              "maximum_shear_allocation_N": 8.135276842072546
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 46.03352001534549,
+              "maximum_shear_allocation_N": 5.1524593489276524
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 46.10753561831072,
+              "maximum_shear_allocation_N": 8.271081643609246
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 48.20554034471562,
+              "maximum_shear_allocation_N": 10.119708196209354
+            }
+          ],
+          "maximum_station_separating_allocation_N": 48.20554034471562,
+          "maximum_station_shear_allocation_N": 10.119708196209354
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 0.75,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          617.41,
+          0.0,
+          122.28999999999998
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 0.0,
+        "gravity_load_multiplier": 1.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -12.2625
+          ],
+          "moment_Nm": [
+            0.0,
+            0.9496815749999998,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.0,
+        "home_external_bending_moment_magnitude_Nm": 0.9496815749999998,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.13030132500000016,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              18.653507823622796,
+              0.0,
+              -3.065625
+            ],
+            "positive_separating_allocation_N": 18.653507823622796,
+            "shear_magnitude_N": 3.065625
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              18.6535078236228,
+              0.0,
+              -3.065625
+            ],
+            "positive_separating_allocation_N": 18.6535078236228,
+            "shear_magnitude_N": 3.065625
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -18.653507823622796,
+              0.0,
+              -3.065625
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 3.065625
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -18.653507823622803,
+              0.0,
+              -3.065625
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 3.065625
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 18.6535078236228,
+        "home_maximum_station_shear_allocation_N": 3.065625,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 26.384901227201727,
+              "maximum_shear_allocation_N": 3.413620664237737
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 26.384901227201727,
+              "maximum_shear_allocation_N": 3.413620664237737
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 26.973082166022262,
+              "maximum_shear_allocation_N": 4.665171566228682
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 26.973082166022262,
+              "maximum_shear_allocation_N": 4.665171566228682
+            }
+          ],
+          "maximum_station_separating_allocation_N": 26.973082166022262,
+          "maximum_station_shear_allocation_N": 4.665171566228682
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 0.75,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          617.41,
+          0.0,
+          122.28999999999998
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 0.0,
+        "gravity_load_multiplier": 2.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -24.525
+          ],
+          "moment_Nm": [
+            0.0,
+            1.8993631499999997,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.0,
+        "home_external_bending_moment_magnitude_Nm": 1.8993631499999997,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.2606026500000003,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              37.30701564724559,
+              0.0,
+              -6.13125
+            ],
+            "positive_separating_allocation_N": 37.30701564724559,
+            "shear_magnitude_N": 6.13125
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              37.3070156472456,
+              0.0,
+              -6.13125
+            ],
+            "positive_separating_allocation_N": 37.3070156472456,
+            "shear_magnitude_N": 6.13125
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -37.30701564724559,
+              0.0,
+              -6.13125
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 6.13125
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -37.307015647245606,
+              0.0,
+              -6.13125
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 6.13125
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 37.3070156472456,
+        "home_maximum_station_shear_allocation_N": 6.13125,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 52.769802454403454,
+              "maximum_shear_allocation_N": 6.827241328475474
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 52.769802454403454,
+              "maximum_shear_allocation_N": 6.827241328475474
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 53.946164332044525,
+              "maximum_shear_allocation_N": 9.330343132457363
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 53.946164332044525,
+              "maximum_shear_allocation_N": 9.330343132457363
+            }
+          ],
+          "maximum_station_separating_allocation_N": 53.946164332044525,
+          "maximum_station_shear_allocation_N": 9.330343132457363
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 0.75,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          617.41,
+          0.0,
+          122.28999999999998
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 25.0,
+        "gravity_load_multiplier": 1.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -12.2625
+          ],
+          "moment_Nm": [
+            -0.12262500000000001,
+            0.9496815749999998,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.12262500000000001,
+        "home_external_bending_moment_magnitude_Nm": 0.9496815749999998,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.17892827032572486,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              18.653507823622796,
+              1.204291236708339,
+              -4.2699162367083385
+            ],
+            "positive_separating_allocation_N": 18.653507823622796,
+            "shear_magnitude_N": 4.4364965965633285
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              18.6535078236228,
+              1.2042912367083392,
+              -1.861333763291661
+            ],
+            "positive_separating_allocation_N": 18.6535078236228,
+            "shear_magnitude_N": 2.2169530354028697
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -18.653507823622796,
+              -1.204291236708339,
+              -1.8613337632916607
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 2.2169530354028693
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -18.653507823622803,
+              -1.2042912367083392,
+              -4.2699162367083385
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 4.4364965965633285
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 18.6535078236228,
+        "home_maximum_station_shear_allocation_N": 4.4364965965633285,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 26.54059241205374,
+              "maximum_shear_allocation_N": 4.5153073990209505
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 26.448544742917665,
+              "maximum_shear_allocation_N": 3.066586406330966
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 26.575401253194464,
+              "maximum_shear_allocation_N": 4.585178991963249
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 27.576165621133526,
+              "maximum_shear_allocation_N": 5.550332906624605
+            }
+          ],
+          "maximum_station_separating_allocation_N": 27.576165621133526,
+          "maximum_station_shear_allocation_N": 5.550332906624605
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 0.75,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          617.41,
+          0.0,
+          122.28999999999998
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 25.0,
+        "gravity_load_multiplier": 2.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -24.525
+          ],
+          "moment_Nm": [
+            -0.24525000000000002,
+            1.8993631499999997,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.24525000000000002,
+        "home_external_bending_moment_magnitude_Nm": 1.8993631499999997,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.35785654065144973,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              37.30701564724559,
+              2.408582473416678,
+              -8.539832473416677
+            ],
+            "positive_separating_allocation_N": 37.30701564724559,
+            "shear_magnitude_N": 8.872993193126657
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              37.3070156472456,
+              2.4085824734166783,
+              -3.722667526583322
+            ],
+            "positive_separating_allocation_N": 37.3070156472456,
+            "shear_magnitude_N": 4.433906070805739
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -37.30701564724559,
+              -2.408582473416678,
+              -3.7226675265833213
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 4.4339060708057385
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -37.307015647245606,
+              -2.4085824734166783,
+              -8.539832473416677
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 8.872993193126657
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 37.3070156472456,
+        "home_maximum_station_shear_allocation_N": 8.872993193126657,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 53.08118482410748,
+              "maximum_shear_allocation_N": 9.030614798041901
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 52.89708948583533,
+              "maximum_shear_allocation_N": 6.133172812661932
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 53.15080250638893,
+              "maximum_shear_allocation_N": 9.170357983926499
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 55.15233124226705,
+              "maximum_shear_allocation_N": 11.10066581324921
+            }
+          ],
+          "maximum_station_separating_allocation_N": 55.15233124226705,
+          "maximum_station_shear_allocation_N": 11.10066581324921
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 1.0,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          619.3075,
+          0.0,
+          126.71749999999999
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 0.0,
+        "gravity_load_multiplier": 1.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -14.715
+          ],
+          "moment_Nm": [
+            0.0,
+            1.1066415750000003,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.0,
+        "home_external_bending_moment_magnitude_Nm": 1.1066415750000003,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.13030132500000013,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              21.736493389596152,
+              0.0,
+              -3.67875
+            ],
+            "positive_separating_allocation_N": 21.736493389596152,
+            "shear_magnitude_N": 3.67875
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              21.736493389596156,
+              0.0,
+              -3.67875
+            ],
+            "positive_separating_allocation_N": 21.736493389596156,
+            "shear_magnitude_N": 3.67875
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -21.736493389596152,
+              0.0,
+              -3.67875
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 3.67875
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -21.73649338959616,
+              0.0,
+              -3.67875
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 3.67875
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 21.736493389596156,
+        "home_maximum_station_shear_allocation_N": 3.67875,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 30.760418142712023,
+              "maximum_shear_allocation_N": 4.010408837470234
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 30.760418142712023,
+              "maximum_shear_allocation_N": 4.010408837470234
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 31.366611274306376,
+              "maximum_shear_allocation_N": 5.270602113677601
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 31.366611274306372,
+              "maximum_shear_allocation_N": 5.270602113677601
+            }
+          ],
+          "maximum_station_separating_allocation_N": 31.366611274306376,
+          "maximum_station_shear_allocation_N": 5.270602113677601
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 1.0,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          619.3075,
+          0.0,
+          126.71749999999999
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 0.0,
+        "gravity_load_multiplier": 2.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -29.43
+          ],
+          "moment_Nm": [
+            0.0,
+            2.2132831500000005,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.0,
+        "home_external_bending_moment_magnitude_Nm": 2.2132831500000005,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.26060265000000027,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              43.472986779192304,
+              0.0,
+              -7.3575
+            ],
+            "positive_separating_allocation_N": 43.472986779192304,
+            "shear_magnitude_N": 7.3575
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              43.47298677919231,
+              0.0,
+              -7.3575
+            ],
+            "positive_separating_allocation_N": 43.47298677919231,
+            "shear_magnitude_N": 7.3575
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -43.472986779192304,
+              0.0,
+              -7.3575
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 7.3575
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -43.47298677919232,
+              0.0,
+              -7.3575
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 7.3575
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 43.47298677919231,
+        "home_maximum_station_shear_allocation_N": 7.3575,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 61.520836285424046,
+              "maximum_shear_allocation_N": 8.020817674940467
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 61.520836285424046,
+              "maximum_shear_allocation_N": 8.020817674940467
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 62.73322254861275,
+              "maximum_shear_allocation_N": 10.541204227355202
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 62.733222548612744,
+              "maximum_shear_allocation_N": 10.541204227355202
+            }
+          ],
+          "maximum_station_separating_allocation_N": 62.73322254861275,
+          "maximum_station_shear_allocation_N": 10.541204227355202
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 1.0,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          619.3075,
+          0.0,
+          126.71749999999999
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 25.0,
+        "gravity_load_multiplier": 1.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -14.715
+          ],
+          "moment_Nm": [
+            -0.12262500000000001,
+            1.1066415750000003,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.12262500000000001,
+        "home_external_bending_moment_magnitude_Nm": 1.1066415750000003,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.17892827032572484,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              21.736493389596152,
+              1.204291236708339,
+              -4.883041236708339
+            ],
+            "positive_separating_allocation_N": 21.736493389596152,
+            "shear_magnitude_N": 5.029354740143769
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              21.736493389596156,
+              1.2042912367083392,
+              -2.4744587632916613
+            ],
+            "positive_separating_allocation_N": 21.736493389596156,
+            "shear_magnitude_N": 2.7519563139780034
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -21.736493389596152,
+              -1.204291236708339,
+              -2.474458763291661
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 2.751956313978003
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -21.73649338959616,
+              -1.2042912367083392,
+              -4.883041236708339
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 5.029354740143769
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 21.736493389596156,
+        "home_maximum_station_shear_allocation_N": 5.029354740143769,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 30.941830608192653,
+              "maximum_shear_allocation_N": 5.089610149966252
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 30.767065285876495,
+              "maximum_shear_allocation_N": 3.67961340969614
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 30.977662416791848,
+              "maximum_shear_allocation_N": 5.161037554520188
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 31.932985703198337,
+              "maximum_shear_allocation_N": 6.163437358019983
+            }
+          ],
+          "maximum_station_separating_allocation_N": 31.932985703198337,
+          "maximum_station_shear_allocation_N": 6.163437358019983
+        }
+      },
+      {
+        "assumed_palm_side_tool_mass_kg": 1.0,
+        "assumed_tool_group_weighted_COM_home_mm": [
+          619.3075,
+          0.0,
+          126.71749999999999
+        ],
+        "payload_kg": 0.5,
+        "payload_eccentricity_y_mm": 25.0,
+        "gravity_load_multiplier": 2.0,
+        "home_external_wrench_at_X561": {
+          "force_N": [
+            0.0,
+            0.0,
+            -29.43
+          ],
+          "moment_Nm": [
+            -0.24525000000000002,
+            2.2132831500000005,
+            0.0
+          ]
+        },
+        "home_external_roll_torque_magnitude_Nm": 0.24525000000000002,
+        "home_external_bending_moment_magnitude_Nm": 2.2132831500000005,
+        "maximum_roll_torque_all_gravity_directions_Nm": 0.3578565406514497,
+        "home_station_actions": [
+          {
+            "angle_deg": 45.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357855,
+              12.727922061357853
+            ],
+            "external_station_force_N": [
+              43.472986779192304,
+              2.408582473416678,
+              -9.766082473416677
+            ],
+            "positive_separating_allocation_N": 43.472986779192304,
+            "shear_magnitude_N": 10.058709480287538
+          },
+          {
+            "angle_deg": 135.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357853,
+              12.727922061357855
+            ],
+            "external_station_force_N": [
+              43.47298677919231,
+              2.4085824734166783,
+              -4.9489175265833225
+            ],
+            "positive_separating_allocation_N": 43.47298677919231,
+            "shear_magnitude_N": 5.503912627956007
+          },
+          {
+            "angle_deg": 225.0,
+            "position_relative_to_interface_mm": [
+              0,
+              -12.727922061357857,
+              -12.727922061357853
+            ],
+            "external_station_force_N": [
+              -43.472986779192304,
+              -2.408582473416678,
+              -4.948917526583322
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 5.503912627956006
+          },
+          {
+            "angle_deg": 315.0,
+            "position_relative_to_interface_mm": [
+              0,
+              12.727922061357852,
+              -12.727922061357857
+            ],
+            "external_station_force_N": [
+              -43.47298677919232,
+              -2.4085824734166783,
+              -9.766082473416677
+            ],
+            "positive_separating_allocation_N": 0.0,
+            "shear_magnitude_N": 10.058709480287538
+          }
+        ],
+        "home_maximum_station_separating_allocation_N": 43.47298677919231,
+        "home_maximum_station_shear_allocation_N": 10.058709480287538,
+        "all_gravity_directions": {
+          "method": "Closed-form maxima over all gravity directions, within the stated rigid linear allocation",
+          "maxima_simultaneous": false,
+          "station_maxima": [
+            {
+              "angle_deg": 45.0,
+              "maximum_positive_separating_allocation_N": 61.883661216385306,
+              "maximum_shear_allocation_N": 10.179220299932505
+            },
+            {
+              "angle_deg": 135.0,
+              "maximum_positive_separating_allocation_N": 61.53413057175299,
+              "maximum_shear_allocation_N": 7.35922681939228
+            },
+            {
+              "angle_deg": 225.0,
+              "maximum_positive_separating_allocation_N": 61.955324833583695,
+              "maximum_shear_allocation_N": 10.322075109040377
+            },
+            {
+              "angle_deg": 315.0,
+              "maximum_positive_separating_allocation_N": 63.865971406396675,
+              "maximum_shear_allocation_N": 12.326874716039965
+            }
+          ],
+          "maximum_station_separating_allocation_N": 63.865971406396675,
+          "maximum_station_shear_allocation_N": 12.326874716039965
+        }
+      }
+    ],
+    "whole_arm_increment_from_motor_placement": {
+      "available": true,
+      "method": "Existing arm axes/orientation; incremental moment of the relocated 0.165 kg only",
+      "motor_COM_displacement_in_tool_home_frame_mm": [
+        -34.5,
+        0.0,
+        -80.5
+      ],
+      "independent_of_total_tool_mass_case": true,
+      "scope": "No absolute whole-arm torque, mass partition, new sampling or motor rating is recomputed",
+      "poses": {
+        "home": {
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "motor_COM_shift_world_mm": [
+            -34.5,
+            0.0,
+            -80.5
+          ],
+          "delta_holding_torque_signed_Nm_1x_gravity": [
+            0.0,
+            0.05584342500000001,
+            0.0,
+            0.05584342500000001,
+            0.0,
+            0.05584342500000001,
+            0.0
+          ],
+          "delta_holding_torque_signed_Nm_2x_gravity": [
+            0.0,
+            0.11168685000000002,
+            0.0,
+            0.11168685000000002,
+            0.0,
+            0.11168685000000002,
+            0.0
+          ]
+        },
+        "existing_bent": {
+          "angles_deg": [
+            20.0,
+            -35.0,
+            25.0,
+            55.0,
+            -20.0,
+            -29.999999999999996,
+            10.0
+          ],
+          "motor_COM_shift_world_mm": [
+            -21.251073441638074,
+            2.2496371694641333,
+            -84.934274649189
+          ],
+          "delta_holding_torque_signed_Nm_1x_gravity": [
+            0.0,
+            0.031078170109850266,
+            0.012440133951815183,
+            0.02448509700968014,
+            0.02436111561625413,
+            0.02364846585767849,
+            0.024405349201509687
+          ],
+          "delta_holding_torque_signed_Nm_2x_gravity": [
+            0.0,
+            0.06215634021970053,
+            0.024880267903630366,
+            0.04897019401936028,
+            0.04872223123250826,
+            0.04729693171535698,
+            0.048810698403019374
+          ]
+        }
+      }
+    },
+    "distinction_from_old_C7": "These palm-side totals are not the former whole-C7 total. Actual upstream rotor mass partition remains unresolved; the arm result is only a mass-relocation delta and does not add another motor mass."
+  },
+  "verification": {
+    "passed": true,
+    "maximum_force_residual_N": 1.4210854715202004e-14,
+    "maximum_moment_residual_Nm": 2.220446049250313e-16,
+    "meaning": "Checks arithmetic equilibrium of the simplified allocation, not physical joint strength"
+  },
+  "open_items": [
+    "Actual materials, printing/machining process, fastener strength class and compatible nut are not selected.",
+    "No tightening torque, preload, locking method or sustained clamp force has been qualified.",
+    "Head reduced loadability, thread stripping, countersink pull-through, washer bearing and local flange/deck strength are not checked.",
+    "Prying, bolt/flange flexibility, fatigue, creep, impact and arbitrary cable/actuator loads are excluded.",
+    "The circular pilot centres with clearance; preload friction and eventual bolt/hole bearing, not the pilot shape alone, transmit roll torque.",
+    "Actual Tool mass partition and three-dimensional COM remain unresolved; the separate 165 g motor placement case uses an assumed case-centre COM and remainder COM.",
+    "The J7 housing, bearing arrangement, motor coupling and rotor-to-housing axial retention remain unselected.",
+    "Geometric clearance, assembly sequence and analytical equilibrium do not establish a demonstrated payload rating."
+  ],
+  "sources": {
+    "screw_envelope": "https://www.ettinger.de/en/product-datasheet/bfd8036d2fb43ff1eda299c5ded0c745/create",
+    "DIN_ISO_head_comparison": "https://www.wurthindustry.uk/web/media/downloads/brochures/en_wis/connect-volume-I.pdf",
+    "nut_envelope": "https://www.pgb-europe.com/en-gb/246313/hexagon-nut-cl8-en-iso-4032-m4-zp",
+    "fastener_design_background": "https://ntrs.nasa.gov/citations/19900009424"
+  }
+}

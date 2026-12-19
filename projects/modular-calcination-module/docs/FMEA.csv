@@ -1,0 +1,10 @@
+Failure mode,Effect,Concept mitigation / next analysis,Verification evidence,Status
+Axial restraint or binding,Thermal stress and distortion,Separate reference and sliding locations; engineer real sliding joint,Cold and hot displacement under controlled professional test,Open
+Hot shell or exposed ends,Burn or heat exposure,Guarding and isolation; assess end losses and hot spots,Measured surface map against approved risk-based limits,Open
+Insulation degradation or gaps,Heat loss and local hot spots,Review supplier properties ageing and installation,Independent thermal cycling and inspection,Open
+High-temperature creep,Tube sag or rupture,Check temperature-dependent creep and support/contact loads,Qualified lifetime assessment and material evidence,Open
+Blocked flow or solids accumulation,Pressure rise and process upset,Separate process hazard review; do not use empty-tube pressure model as sizing basis,Validated process flow and pressure protection review,Open
+Seal or interface leakage,Hot gas or dust release,Design interfaces and containment with specialists,Approved leak and containment test,Open
+Sensor drift or failure,Misleading measurements,Calibration traceability and independent monitoring,Calibration record and fault-injection review,Open
+Electrical or heater fault,Fire or shock,Qualified electrical and protection design,Formal specialist inspection and test,Open
+Housing support heat bridge,Unexpected heat loss and local temperature,Model support conduction and contact conditions,Compare predicted and measured temperature maps,Open

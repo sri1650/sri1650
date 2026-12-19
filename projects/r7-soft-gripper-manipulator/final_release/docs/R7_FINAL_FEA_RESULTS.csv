@@ -1,0 +1,5 @@
+case,web_mm,mesh_mm,nodes,elements,load_N,max_displacement_mm,max_equivalent_strain,max_von_mises_MPa,integrated_reaction_N,status
+2mm_web,2,coarse,20773,11900,5,72.623,0.467,6.479,4.999,rejected_too_compliant
+5mm_web,5,coarse,20205,11848,5,37.724,0.186,2.971,4.999,improved_but_compliant
+7mm_web,7,coarse,20328,12034,5,22.221,0.147,2.102,4.999,selected_geometry_screen
+7mm_web,7,2.0,39308,24150,5,23.156,0.184,2.840,4.998,selected_refined_sensitivity

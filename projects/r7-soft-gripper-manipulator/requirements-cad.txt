@@ -1,0 +1,7 @@
+# Used for the neutral CAD/engineering generation in this package.
+# NOT needed by the script that runs inside Autodesk Fusion.
+cadquery==2.7.0
+numpy>=2.0,<3
+matplotlib>=3.8,<4
+# Optional, only to rebuild the illustrated PDF:
+reportlab>=4.0,<5

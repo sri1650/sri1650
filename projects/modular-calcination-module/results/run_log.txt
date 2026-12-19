@@ -1,0 +1,58 @@
+{
+  "baseline": {
+    "insulation_mm": 25,
+    "k_W_mK": 0.12,
+    "hot_C": 900,
+    "ambient_C": 20,
+    "h_W_m2K": 8,
+    "emissivity": 0.8,
+    "shell_C": 176.78288878222304,
+    "radial_loss_W": 537.663879857392,
+    "convection_W": 242.72764040783971,
+    "radiation_W": 294.9362394495522,
+    "balance_error_W": 0.0
+  },
+  "selected": {
+    "insulation_mm": 75,
+    "k_W_mK": 0.12,
+    "hot_C": 900,
+    "ambient_C": 20,
+    "h_W_m2K": 8,
+    "emissivity": 0.8,
+    "shell_C": 79.7010837813718,
+    "radial_loss_W": 269.9602153677236,
+    "convection_W": 152.44591199872713,
+    "radiation_W": 117.51430336899654,
+    "balance_error_W": -5.684341886080802e-14
+  },
+  "radial_loss_reduction_pct": 49.79015227146617,
+  "mechanics": {
+    "hot_C": 900,
+    "end_zone_mean_C": 200,
+    "tube_mass_kg": 8.476016979385273,
+    "payload_kg": 2,
+    "E_GPa": 140.0,
+    "free_growth_mm": 5.9312000000000005,
+    "uniform_hot_growth_mm": 10.2784,
+    "travel_allowance_mm": 15,
+    "uniform_travel_margin_mm": 4.7216000000000005,
+    "fully_restrained_elastic_indicator_MPa": 1798.72,
+    "udl_bending_MPa": 0.22821598597747172,
+    "udl_deflection_mm": 0.0012225856391650269,
+    "creep_benchmark_MPa": 5.9
+  },
+  "flow": {
+    "reference_L_min": 50,
+    "hot_C": 900,
+    "hot_actual_L_min": 200.09380863039405,
+    "density_kg_m3": 0.3008884494269433,
+    "viscosity_Pa_s": 4.564098301631975e-05,
+    "velocity_m_s": 0.524212653919522,
+    "Re": 311.02875084063356,
+    "friction_factor_Darcy": 0.20576875876273135,
+    "minor_K": 2,
+    "major_Pa": 0.07561665053860601,
+    "minor_Pa": 0.0826838168898352,
+    "total_Pa": 0.15830046742844123
+  }
+}

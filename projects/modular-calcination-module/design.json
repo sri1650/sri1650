@@ -1,0 +1,12 @@
+{
+  "tube_od_mm": 100, "tube_id_mm": 90, "tube_length_mm": 800,
+  "hot_length_mm": 400, "support_span_mm": 600,
+  "baseline_insulation_mm": 25, "selected_insulation_mm": 75,
+  "shell_thickness_mm": 2, "hot_C": 900, "ambient_C": 20,
+  "end_zone_mean_C": 200, "insulation_k_W_mK": 0.12,
+  "outside_h_W_m2K": 8, "shell_emissivity": 0.8,
+  "flow_reference_L_min": 50, "minor_K": 2,
+  "payload_kg": 2, "travel_allowance_mm": 15,
+  "base_length_mm": 850, "base_width_mm": 320, "base_thickness_mm": 8,
+  "tube_axis_height_mm": 200
+}

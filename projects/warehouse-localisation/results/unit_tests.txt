@@ -1,0 +1,34 @@
+test_interpolate_wrap (test_localisation.Adapter.test_interpolate_wrap) ... ok
+test_map_origin (test_localisation.Adapter.test_map_origin) ... ok
+test_no_calibration_fail_closed (test_localisation.Adapter.test_no_calibration_fail_closed) ... ok
+test_no_extrapolation (test_localisation.Adapter.test_no_extrapolation) ... ok
+test_transform_chain (test_localisation.Adapter.test_transform_chain) ... ok
+test_clean_small_error (test_localisation.Core.test_clean_small_error) ... ok
+test_compose_between (test_localisation.Core.test_compose_between) ... ok
+test_degraded_predicts (test_localisation.Core.test_degraded_predicts) ... ok
+test_delay_source_stamp (test_localisation.Core.test_delay_source_stamp) ... ok
+test_delayed_rejects (test_localisation.Core.test_delayed_rejects) ... ok
+test_dropout_rejects (test_localisation.Core.test_dropout_rejects) ... ok
+test_event_labels_not_estimator_input (test_localisation.Core.test_event_labels_not_estimator_input) ... ok
+test_fault_injection_immutable (test_localisation.Core.test_fault_injection_immutable) ... ok
+test_groundtruth_not_estimator_input (test_localisation.Core.test_groundtruth_not_estimator_input) ... ok
+test_hash (test_localisation.Core.test_hash) ... ok
+test_hysteresis_recovery (test_localisation.Core.test_hysteresis_recovery) ... ok
+test_injection_reproducible (test_localisation.Core.test_injection_reproducible) ... ok
+test_invalid_blob (test_localisation.Core.test_invalid_blob) ... ok
+test_layout_changes (test_localisation.Core.test_layout_changes) ... ok
+test_layout_deterministic (test_localisation.Core.test_layout_deterministic) ... ok
+test_nohit (test_localisation.Core.test_nohit) ... ok
+test_npz_roundtrip (test_localisation.Core.test_npz_roundtrip) ... ok
+test_raycast (test_localisation.Core.test_raycast) ... ok
+test_real_range_filter (test_localisation.Core.test_real_range_filter) ... ok
+test_seeds_disjoint (test_localisation.Core.test_seeds_disjoint) ... ok
+test_transform (test_localisation.Core.test_transform) ... ok
+test_validation_shape (test_localisation.Core.test_validation_shape) ... ok
+test_validation_time (test_localisation.Core.test_validation_time) ... ok
+test_wrap (test_localisation.Core.test_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.674s
+
+OK

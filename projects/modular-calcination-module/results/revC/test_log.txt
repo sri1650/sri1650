@@ -1,0 +1,37 @@
+test_beam_balance (test_local_fea.LocalFE.test_beam_balance) ... ok
+test_beam_equivalence (test_local_fea.LocalFE.test_beam_equivalence) ... ok
+test_beam_payload (test_local_fea.LocalFE.test_beam_payload) ... ok
+test_beam_refinement (test_local_fea.LocalFE.test_beam_refinement) ... ok
+test_cooling_trend (test_local_fea.LocalFE.test_cooling_trend) ... ok
+test_heat_balance (test_local_fea.LocalFE.test_heat_balance) ... ok
+test_radial_convergence (test_local_fea.LocalFE.test_radial_convergence) ... ok
+test_thermal_exact (test_local_fea.LocalFE.test_thermal_exact) ... ok
+test_cad (test_revC.RevC.test_cad) ... ok
+test_campaign (test_revC.RevC.test_campaign) ... ok
+test_cost_allocation (test_revC.RevC.test_cost_allocation) ... ok
+test_energy_balance (test_revC.RevC.test_energy_balance) ... ok
+test_full_conversion (test_revC.RevC.test_full_conversion) ... ok
+test_insulation (test_revC.RevC.test_insulation) ... ok
+test_invalid (test_revC.RevC.test_invalid) ... ok
+test_mass_balance (test_revC.RevC.test_mass_balance) ... ok
+test_nominal (test_revC.RevC.test_nominal) ... ok
+test_recovery (test_revC.RevC.test_recovery) ... ok
+test_travel (test_revC.RevC.test_travel) ... ok
+test_zero_feed (test_revC.RevC.test_zero_feed) ... ok
+test_conductivity_trend (test_screen.ScreenTests.test_conductivity_trend) ... ok
+test_energy_balance (test_screen.ScreenTests.test_energy_balance) ... ok
+test_equal_temperature (test_screen.ScreenTests.test_equal_temperature) ... ok
+test_hagen_poiseuille (test_screen.ScreenTests.test_hagen_poiseuille) ... ok
+test_invalid_inputs (test_screen.ScreenTests.test_invalid_inputs) ... ok
+test_payload_trend (test_screen.ScreenTests.test_payload_trend) ... ok
+test_pressure_trend (test_screen.ScreenTests.test_pressure_trend) ... ok
+test_thermal_bounds (test_screen.ScreenTests.test_thermal_bounds) ... ok
+test_thickness_trend (test_screen.ScreenTests.test_thickness_trend) ... ok
+test_uniform_growth (test_screen.ScreenTests.test_uniform_growth) ... ok
+test_zero_expansion (test_screen.ScreenTests.test_zero_expansion) ... ok
+test_zero_flow (test_screen.ScreenTests.test_zero_flow) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.029s
+
+OK

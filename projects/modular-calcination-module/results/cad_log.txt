@@ -1,0 +1,54 @@
+{
+  "solids": 10,
+  "valid": true,
+  "pairwise_positive_volume_intersections": [],
+  "total_volume_mm3": 23463969.832362507,
+  "bbox_mm": [
+    850.0,
+    320.0,
+    327.0
+  ],
+  "parts": [
+    {
+      "name": "01_tube",
+      "volume_mm3": 1193805.2083641212
+    },
+    {
+      "name": "02_base",
+      "volume_mm3": 2175999.9999999995
+    },
+    {
+      "name": "03_axial_reference_saddle",
+      "volume_mm3": 630990.2754903827
+    },
+    {
+      "name": "04_axial_sliding_saddle",
+      "volume_mm3": 630990.2754903827
+    },
+    {
+      "name": "05_housing_saddle_1",
+      "volume_mm3": 852738.7813537534
+    },
+    {
+      "name": "05_housing_saddle_2",
+      "volume_mm3": 852738.7813537533
+    },
+    {
+      "name": "06_insulation_half_1",
+      "volume_mm3": 8246680.715673206
+    },
+    {
+      "name": "06_insulation_half_2",
+      "volume_mm3": 8246680.715673208
+    },
+    {
+      "name": "07_shell_half_1",
+      "volume_mm3": 316672.53948185034
+    },
+    {
+      "name": "07_shell_half_2",
+      "volume_mm3": 316672.5394818485
+    }
+  ],
+  "limitations": "Cold geometry only; not a designed restraint, sliding mechanism, heater, seal, guard, fasteners or structural support qualification."
+}
