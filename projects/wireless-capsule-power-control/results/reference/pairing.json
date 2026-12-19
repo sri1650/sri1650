@@ -1,0 +1,10 @@
+[
+  {
+    "scenario": "nominal",
+    "draw": 0,
+    "world_signature": "880d26e69f15b0a53a97e5989ff58389c58a6a81da911df66e6d5d6ffc0ae6da",
+    "cases": 21,
+    "conditions": 10,
+    "nuisance_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  }
+]

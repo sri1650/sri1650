@@ -1,0 +1,165 @@
+{
+  "experiment_version": "0.4",
+  "engine_version": "0.3 unchanged",
+  "navigation_runs": 1701,
+  "reference_runs": 21,
+  "sensitivity_runs": 1680,
+  "shared_sensitivity_worlds": 60,
+  "selected_traces": 30,
+  "draws_per_family": 20,
+  "primary_pid_runs": 1200,
+  "selected_mpc_runs": 360,
+  "fixed20_context_runs": 120,
+  "healthy_max_component_energy_prediction_error_J": 1.1257661469699087e-13,
+  "baseline_sleep_energy_J": 0.29519999999999363,
+  "double_wake_sleep_energy_J": 0.3751999999999943,
+  "double_wake_finite_increment_J": 0.08000000000000068,
+  "healthy_10mJ_energy_saving_fraction": 0.07473569084935427,
+  "all_family_screens": [
+    {
+      "controller": "pid",
+      "condition": "wake_0p5",
+      "families": 3,
+      "energy_screen_met_in_all": true,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long",
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "pid",
+      "condition": "baseline",
+      "families": 3,
+      "energy_screen_met_in_all": true,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long",
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "pid",
+      "condition": "wake_2",
+      "families": 3,
+      "energy_screen_met_in_all": true,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long",
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "pid",
+      "condition": "wake_4",
+      "families": 3,
+      "energy_screen_met_in_all": true,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long",
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "pid",
+      "condition": "wake_8",
+      "families": 3,
+      "energy_screen_met_in_all": true,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long",
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "pid",
+      "condition": "wake_10",
+      "families": 3,
+      "energy_screen_met_in_all": false,
+      "energy_screen_families": [
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "pid",
+      "condition": "startup_25",
+      "families": 3,
+      "energy_screen_met_in_all": true,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long",
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "pid",
+      "condition": "startup_100",
+      "families": 3,
+      "energy_screen_met_in_all": true,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long",
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "pid",
+      "condition": "startup_200",
+      "families": 3,
+      "energy_screen_met_in_all": true,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long",
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "pid",
+      "condition": "startup_400",
+      "families": 3,
+      "energy_screen_met_in_all": false,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long"
+      ]
+    },
+    {
+      "controller": "mpc",
+      "condition": "baseline",
+      "families": 3,
+      "energy_screen_met_in_all": true,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long",
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "mpc",
+      "condition": "wake_10",
+      "families": 3,
+      "energy_screen_met_in_all": false,
+      "energy_screen_families": [
+        "power_radio"
+      ]
+    },
+    {
+      "controller": "mpc",
+      "condition": "startup_400",
+      "families": 3,
+      "energy_screen_met_in_all": false,
+      "energy_screen_families": [
+        "nominal",
+        "marginal_long"
+      ]
+    }
+  ],
+  "max_energy_balance_residual_J": 3.0392632854869817e-12,
+  "solver_calls": 314140,
+  "solver_failures": 0,
+  "solver_deadline_misses": 2,
+  "force_limit_violations": 0,
+  "force_slew_violations": 0,
+  "automated_checks": 9,
+  "scope": "Exploratory one-factor sensitivity in reused illustrative world generators; new draws, no retuned controller or new hardware evidence"
+}

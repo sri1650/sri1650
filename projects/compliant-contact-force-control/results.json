@@ -1,0 +1,296 @@
+{
+  "study": "Simulation-only robotic catheter contact force benchmark",
+  "model": {
+    "time_step_s": 0.01,
+    "duration_s": 12.0,
+    "evaluation_start_s": 2.0,
+    "force_reference_N": 0.5,
+    "illustrative_guard_N": 1.1,
+    "velocity_limit_mps": 0.055,
+    "nominal_stiffness_Npm": 140.0,
+    "nominal_damping_Nspm": 1.4,
+    "equations": "d=x-y; F=max(0,k*d+c*(v-y_dot)) when d>0, else 0; motor velocity first-order lag; x_dot=v"
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "development": {
+    "seed": 1103,
+    "cases": 12,
+    "candidate_gains_per_controller": 12,
+    "selected_gains": {
+      "Fixed gain": {
+        "kp_mps_per_N": 0.1,
+        "ki_mps_per_Ns": 0.0
+      },
+      "Scheduled gain": {
+        "kp_mps_per_N": 0.1,
+        "ki_mps_per_Ns": 0.0
+      }
+    },
+    "score": "mean force RMSE + 0.25*contact_loss_fraction + 0.25*above_bench_guard_fraction + 0.12*command_rms_mps"
+  },
+  "test": {
+    "seed": 2941,
+    "cases": 60,
+    "summary": {
+      "force_rmse_N": {
+        "fixed_mean": 0.13536593817595344,
+        "scheduled_mean": 0.14592506731711946,
+        "fixed_median": 0.08654596333983502,
+        "scheduled_median": 0.09280317438824609
+      },
+      "force_mae_N": {
+        "fixed_mean": 0.10924712761025915,
+        "scheduled_mean": 0.11757686847226469,
+        "fixed_median": 0.07056619488806712,
+        "scheduled_median": 0.07300805277030475
+      },
+      "peak_force_N": {
+        "fixed_mean": 0.8408136048323123,
+        "scheduled_mean": 0.8568319350750204,
+        "fixed_median": 0.695119987205524,
+        "scheduled_median": 0.7064831017439633
+      },
+      "max_overshoot_N": {
+        "fixed_mean": 0.3408136048323122,
+        "scheduled_mean": 0.3568319350750204,
+        "fixed_median": 0.19511998720552398,
+        "scheduled_median": 0.20648310174396334
+      },
+      "within_20pct": {
+        "fixed_mean": 0.6767500000000001,
+        "scheduled_mean": 0.6567166666666666,
+        "fixed_median": 0.7044999999999999,
+        "scheduled_median": 0.6964999999999999
+      },
+      "contact_loss_fraction": {
+        "fixed_mean": 0.013316666666666668,
+        "scheduled_mean": 0.017683333333333332,
+        "fixed_median": 0.0,
+        "scheduled_median": 0.0
+      },
+      "above_bench_guard_fraction": {
+        "fixed_mean": 0.018166666666666668,
+        "scheduled_mean": 0.019366666666666664,
+        "fixed_median": 0.0,
+        "scheduled_median": 0.0
+      },
+      "command_rms_mps": {
+        "fixed_mean": 0.016632403597575587,
+        "scheduled_mean": 0.016715138042326144,
+        "fixed_median": 0.01506929498702627,
+        "scheduled_median": 0.015567191734605794
+      },
+      "control_effort_m2ps": {
+        "fixed_mean": 0.0036554937723127655,
+        "scheduled_mean": 0.0036281329737241066,
+        "fixed_median": 0.0022717286698962953,
+        "scheduled_median": 0.0024269047074011374
+      },
+      "guard_fraction": {
+        "fixed_mean": 0.04426666666666666,
+        "scheduled_mean": 0.04555,
+        "fixed_median": 0.02,
+        "scheduled_median": 0.02
+      },
+      "paired_primary": {
+        "cases": 60,
+        "mean_difference_fixed_minus_scheduled_N": -0.010559129141166001,
+        "bootstrap_95pct_ci_N": [
+          -0.017578447829843337,
+          -0.003634710301597578
+        ],
+        "relative_reduction_in_mean_rmse_pct": -7.800432873623565,
+        "scheduled_wins": 22,
+        "fixed_wins": 38,
+        "ties": 0
+      }
+    },
+    "example_case": {
+      "case_id": "T000",
+      "seed": 29502705,
+      "k_initial_Npm": 161.04999350539043,
+      "k_final_Npm": 269.1126408281752,
+      "damping_Nspm": 1.6882406219364843,
+      "motor_tau_s": 0.02880844073495355,
+      "amplitude_m": 0.003815542336867059,
+      "frequency_Hz": 0.8520672862604853,
+      "force_noise_N": 0.03805049004316646,
+      "position_noise_m": 0.0001642567783770286,
+      "dropout_duration_s": 0.18367885482495433,
+      "dropout_count": 3
+    }
+  },
+  "sensitivity": {
+    "seed": 4317,
+    "summary": [
+      {
+        "factor": "constant_stiffness_Npm",
+        "factor_value": 45,
+        "fixed_mean_RMSE_N": 0.032166640444123845,
+        "scheduled_mean_RMSE_N": 0.021571749882440986,
+        "relative_reduction_pct": 32.937510462390605,
+        "scheduled_wins": 8,
+        "n_pairs": 8
+      },
+      {
+        "factor": "constant_stiffness_Npm",
+        "factor_value": 75,
+        "fixed_mean_RMSE_N": 0.04533673493525994,
+        "scheduled_mean_RMSE_N": 0.03434107951850241,
+        "relative_reduction_pct": 24.253302388138742,
+        "scheduled_wins": 8,
+        "n_pairs": 8
+      },
+      {
+        "factor": "constant_stiffness_Npm",
+        "factor_value": 120,
+        "fixed_mean_RMSE_N": 0.059727387827474526,
+        "scheduled_mean_RMSE_N": 0.055892911634794845,
+        "relative_reduction_pct": 6.419962988764472,
+        "scheduled_wins": 8,
+        "n_pairs": 8
+      },
+      {
+        "factor": "constant_stiffness_Npm",
+        "factor_value": 180,
+        "fixed_mean_RMSE_N": 0.07628408454584054,
+        "scheduled_mean_RMSE_N": 0.0860070838003657,
+        "relative_reduction_pct": -12.745776936842478,
+        "scheduled_wins": 0,
+        "n_pairs": 8
+      },
+      {
+        "factor": "constant_stiffness_Npm",
+        "factor_value": 250,
+        "fixed_mean_RMSE_N": 0.09038641731113556,
+        "scheduled_mean_RMSE_N": 0.12205524275046921,
+        "relative_reduction_pct": -35.03715091430233,
+        "scheduled_wins": 0,
+        "n_pairs": 8
+      },
+      {
+        "factor": "constant_stiffness_Npm",
+        "factor_value": 340,
+        "fixed_mean_RMSE_N": 0.09647164445435209,
+        "scheduled_mean_RMSE_N": 0.1509896092783341,
+        "relative_reduction_pct": -56.511905785723926,
+        "scheduled_wins": 0,
+        "n_pairs": 8
+      },
+      {
+        "factor": "dropout_duration_s",
+        "factor_value": 0,
+        "fixed_mean_RMSE_N": 0.05902239597430477,
+        "scheduled_mean_RMSE_N": 0.06729858090503116,
+        "relative_reduction_pct": -14.022109394422763,
+        "scheduled_wins": 4,
+        "n_pairs": 8
+      },
+      {
+        "factor": "dropout_duration_s",
+        "factor_value": 0.05,
+        "fixed_mean_RMSE_N": 0.060922861502330214,
+        "scheduled_mean_RMSE_N": 0.06902950539818854,
+        "relative_reduction_pct": -13.30640698081501,
+        "scheduled_wins": 4,
+        "n_pairs": 8
+      },
+      {
+        "factor": "dropout_duration_s",
+        "factor_value": 0.12,
+        "fixed_mean_RMSE_N": 0.06607372626876948,
+        "scheduled_mean_RMSE_N": 0.07376210752477352,
+        "relative_reduction_pct": -11.636064272703278,
+        "scheduled_wins": 4,
+        "n_pairs": 8
+      },
+      {
+        "factor": "dropout_duration_s",
+        "factor_value": 0.2,
+        "fixed_mean_RMSE_N": 0.08283597914582852,
+        "scheduled_mean_RMSE_N": 0.08763202564985066,
+        "relative_reduction_pct": -5.789810844849128,
+        "scheduled_wins": 4,
+        "n_pairs": 8
+      },
+      {
+        "factor": "dropout_duration_s",
+        "factor_value": 0.35,
+        "fixed_mean_RMSE_N": 0.13862502140784336,
+        "scheduled_mean_RMSE_N": 0.1399274074983861,
+        "relative_reduction_pct": -0.9395028958812971,
+        "scheduled_wins": 4,
+        "n_pairs": 8
+      },
+      {
+        "factor": "force_noise_N",
+        "factor_value": 0.005,
+        "fixed_mean_RMSE_N": 0.06449849108528116,
+        "scheduled_mean_RMSE_N": 0.07196002396340642,
+        "relative_reduction_pct": -11.568538662802942,
+        "scheduled_wins": 4,
+        "n_pairs": 8
+      },
+      {
+        "factor": "force_noise_N",
+        "factor_value": 0.015,
+        "fixed_mean_RMSE_N": 0.06496087784964603,
+        "scheduled_mean_RMSE_N": 0.0721970380621216,
+        "relative_reduction_pct": -11.139258661534544,
+        "scheduled_wins": 4,
+        "n_pairs": 8
+      },
+      {
+        "factor": "force_noise_N",
+        "factor_value": 0.03,
+        "fixed_mean_RMSE_N": 0.06624405359746738,
+        "scheduled_mean_RMSE_N": 0.07299683914905004,
+        "relative_reduction_pct": -10.193798816443255,
+        "scheduled_wins": 4,
+        "n_pairs": 8
+      },
+      {
+        "factor": "force_noise_N",
+        "factor_value": 0.055,
+        "fixed_mean_RMSE_N": 0.06972669489410042,
+        "scheduled_mean_RMSE_N": 0.07506621856661747,
+        "relative_reduction_pct": -7.657789718308903,
+        "scheduled_wins": 4,
+        "n_pairs": 8
+      },
+      {
+        "factor": "force_noise_N",
+        "factor_value": 0.08,
+        "fixed_mean_RMSE_N": 0.07437554792478848,
+        "scheduled_mean_RMSE_N": 0.07807081082359259,
+        "relative_reduction_pct": -4.968384101910621,
+        "scheduled_wins": 5,
+        "n_pairs": 8
+      }
+    ]
+  },
+  "qa": {
+    "assertions": "PASS",
+    "checks": [
+      "contact law",
+      "actuator limits",
+      "finite/nonnegative output",
+      "confidence bounds",
+      "disjoint development/test seeds",
+      "paired identical disturbance streams",
+      "exact primary metric replay",
+      "correct row counts",
+      "deterministic traces"
+    ]
+  },
+  "limitations": [
+    "Scalar linear viscoelastic contact with synthetic stiffness transition; no catheter geometry, nonlinear material calibration, anatomy, fluid forces, RF energy, or hardware.",
+    "Hypothetical position and force sensors; noise/dropout and engineering setpoints are synthetic, not patient-specific or clinical criteria.",
+    "Gain scheduling uses approximate stiffness estimation and heuristic confidence, not certified safety or true physical parameter identification.",
+    "Held-out simulations and bootstrap within this synthetic distribution do not establish clinical or experimental generalisation."
+  ]
+}

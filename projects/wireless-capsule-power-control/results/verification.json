@@ -1,0 +1,15 @@
+{
+  "tests_run": 9,
+  "passed": true,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "modules": [
+    "tests_experiment"
+  ],
+  "elapsed_s": 0.8251531820005766,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scope": "Targeted experiment/invariant verification using nominal deterministic cases only, with v0.3 byte-identity checks; not a new hardware validation",
+  "details": "test_admissible_cost_does_not_guarantee_boot_and_packet (tests_experiment.ExperimentChecks.test_admissible_cost_does_not_guarantee_boot_and_packet) ... ok\ntest_faster_boot_waits_awake_and_long_boot_reduces_cadence (tests_experiment.ExperimentChecks.test_faster_boot_waits_awake_and_long_boot_reduces_cadence) ... ok\ntest_finite_40_second_wake_prediction_counts_terminal_packet (tests_experiment.ExperimentChecks.test_finite_40_second_wake_prediction_counts_terminal_packet) ... ok\ntest_healthy_short_episodes_match_independent_analytical_accounting (tests_experiment.ExperimentChecks.test_healthy_short_episodes_match_independent_analytical_accounting) ... ok\ntest_job_plan_is_complete_paired_and_deduplicates_baseline (tests_experiment.ExperimentChecks.test_job_plan_is_complete_paired_and_deduplicates_baseline) ... ok\ntest_nominal_wake_cost_ledger_and_world_identity (tests_experiment.ExperimentChecks.test_nominal_wake_cost_ledger_and_world_identity) ... ok\ntest_one_factor_overrides_preserve_nominal_scheduler_knowledge (tests_experiment.ExperimentChecks.test_one_factor_overrides_preserve_nominal_scheduler_knowledge) ... ok\ntest_preserved_core_and_default_configuration_are_byte_identical (tests_experiment.ExperimentChecks.test_preserved_core_and_default_configuration_are_byte_identical) ... ok\ntest_wake_domain_has_a_strict_restart_reserve_boundary (tests_experiment.ExperimentChecks.test_wake_domain_has_a_strict_restart_reserve_boundary) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.825s\n\nOK\n"
+}

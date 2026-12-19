@@ -1,0 +1,13 @@
+{
+  "disjoint_seeds": true,
+  "matched_event_hashes": true,
+  "strict_causal_arrival_order": true,
+  "all_events_consumed": true,
+  "finite_and_psd_checkpoints": true,
+  "min_cov_eigenvalue": 0.00865237319698483,
+  "test_rows": 36,
+  "sensitivity_rows": 36,
+  "evaluation_points": 256,
+  "warmup_end_s": 20.0,
+  "model_note": "Analytic truth uses no estimator RBF coefficients; all data synthetic."
+}

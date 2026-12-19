@@ -1,0 +1,11 @@
+condition,restart_reserve_mJ,required_wake_to_send_mJ_at_zero_harvest,remaining_margin_mJ,complete_wake_to_send_payable_at_exact_restart_zero_harvest,scope
+wake_0p5,11.00000000000001,2.95,8.050000000000008,True,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode
+baseline,11.00000000000001,3.4499999999999997,7.55000000000001,True,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode
+wake_2,11.00000000000001,4.45,6.55000000000001,True,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode
+wake_4,11.00000000000001,6.45,4.55000000000001,True,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode
+wake_8,11.00000000000001,10.450000000000001,0.5500000000000088,True,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode
+wake_10,11.00000000000001,12.45,-1.4499999999999895,False,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode
+startup_25,11.00000000000001,3.4499999999999997,7.55000000000001,True,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode
+startup_100,11.00000000000001,4.7,6.30000000000001,True,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode
+startup_200,11.00000000000001,7.200000000000001,3.800000000000009,True,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode
+startup_400,11.00000000000001,12.200000000000003,-1.1999999999999926,False,Starts exactly at restart voltage; zero harvest until planned candidate send; this is not the initial state of the reference episode

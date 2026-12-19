@@ -1,0 +1,85 @@
+{
+  "model": "illustrative 1D axial resistance surrogate",
+  "seed": 41,
+  "target_speed_mm_s": 0.65,
+  "target_tolerance_mm_s": 0.075,
+  "trip_distance_mm": 10.0,
+  "held_out_cases": 27,
+  "fixed_nominal_commands": {
+    "rotation": 0.5377163553551463,
+    "gradient": 0.8321131473247118
+  },
+  "metrics": {
+    "rotation/fixed_nominal": {
+      "n_cases": 27,
+      "target_met": 6,
+      "target_success_pct": 22.22222222222222,
+      "mae_mm_s": 0.35021980718155504,
+      "command_at_bound_n": 0,
+      "torque_limited_n": 2,
+      "no_upstream_progress_n": 3,
+      "max_re_tip": 0.04702646213715044,
+      "max_re_body": 0.04842111739063024,
+      "max_re_length": 0.26411518576707405
+    },
+    "rotation/probe_calibrated": {
+      "n_cases": 27,
+      "target_met": 19,
+      "target_success_pct": 70.37037037037037,
+      "mae_mm_s": 0.12573684819814746,
+      "command_at_bound_n": 3,
+      "torque_limited_n": 7,
+      "no_upstream_progress_n": 1,
+      "max_re_tip": 0.08745588946441997,
+      "max_re_body": 0.07044596478674768,
+      "max_re_length": 0.38425071701862373
+    },
+    "gradient/fixed_nominal": {
+      "n_cases": 27,
+      "target_met": 3,
+      "target_success_pct": 11.11111111111111,
+      "mae_mm_s": 0.3829032486842902,
+      "command_at_bound_n": 0,
+      "torque_limited_n": 0,
+      "no_upstream_progress_n": 5,
+      "max_re_tip": 0.00615068073786067,
+      "max_re_body": 0.06765748811646737,
+      "max_re_length": 0.3690408442716402
+    },
+    "gradient/probe_calibrated": {
+      "n_cases": 27,
+      "target_met": 11,
+      "target_success_pct": 40.74074074074074,
+      "mae_mm_s": 0.24522010923648072,
+      "command_at_bound_n": 17,
+      "torque_limited_n": 0,
+      "no_upstream_progress_n": 2,
+      "max_re_tip": 0.006468387411237618,
+      "max_re_body": 0.07115226152361379,
+      "max_re_length": 0.388103244674257
+    }
+  },
+  "paired_success_physics": {
+    "n_pairs": 11,
+    "rotation_median_hydrodynamic_work_uj": 0.1739923836738481,
+    "rotation_median_clearance_stress_proxy_pa": 0.23592724681451258,
+    "rotation_median_exposure_proxy_pa_s": 3.5225758412088797,
+    "gradient_median_hydrodynamic_work_uj": 0.0019282009613812892,
+    "gradient_median_clearance_stress_proxy_pa": 0.03962387944883278,
+    "gradient_median_exposure_proxy_pa_s": 0.6611665836112145
+  },
+  "qa": {
+    "status": "PASS",
+    "response_grid_evaluations": 1680,
+    "assertions": [
+      "positive definite drag matrix",
+      "force and torque caps",
+      "nonnegative dissipative power and power balance",
+      "monotone command response",
+      "zero actuation drift",
+      "fixed nominal command constant across held-out cases",
+      "unique complete paired case-policy rows",
+      "finite speed and no-progress duration handling"
+    ]
+  }
+}

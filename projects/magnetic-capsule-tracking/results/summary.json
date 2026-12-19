@@ -1,0 +1,127 @@
+{
+  "title": "Magnetic capsule tracking under variable coupling and contact",
+  "model": "illustrative one-dimensional surrogate; not a calibrated capsule or tissue-force model",
+  "seed_development": [
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107
+  ],
+  "seed_heldout": [
+    2200,
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207,
+    2208,
+    2209,
+    2210,
+    2211
+  ],
+  "seed_sensitivity": [
+    3300,
+    3301,
+    3302,
+    3303
+  ],
+  "chosen_gains": {
+    "PID": [
+      16.0,
+      1.2,
+      7.0
+    ],
+    "Gain scheduled PID": [
+      16.0,
+      1.2,
+      3.0
+    ],
+    "Disturbance compensated": [
+      16.0,
+      0.3,
+      3.0
+    ]
+  },
+  "n_paired_heldout": 48,
+  "n_sensitivity_paired": 36,
+  "aggregate": {
+    "PID": {
+      "case": "all",
+      "method": "PID",
+      "n": 48,
+      "mean_rmse_mm": 1.9079372192525372,
+      "median_rmse_mm": 1.1583803958771233,
+      "mean_p95_abs_error_mm": 4.495554985150043,
+      "median_p95_abs_error_mm": 2.6738845399741535,
+      "mean_hold_mae_mm": 0.3812878432294613,
+      "median_hold_mae_mm": 0.3257496917100924,
+      "mean_command_rms": 0.4834966323583633,
+      "median_command_rms": 0.4864836803209659,
+      "mean_load_proxy_p95": 1.0151836597196666,
+      "median_load_proxy_p95": 1.0072328431104294,
+      "mean_full_saturation_pct": 9.678868709799472,
+      "median_full_saturation_pct": 6.3564131668558455,
+      "mean_cap_active_pct": 0.0,
+      "median_cap_active_pct": 0.0
+    },
+    "Gain scheduled PID": {
+      "case": "all",
+      "method": "Gain scheduled PID",
+      "n": 48,
+      "mean_rmse_mm": 1.4259895162150826,
+      "median_rmse_mm": 0.7286936793100744,
+      "mean_p95_abs_error_mm": 3.5328471089121973,
+      "median_p95_abs_error_mm": 1.6199631028330046,
+      "mean_hold_mae_mm": 0.25484134090048827,
+      "median_hold_mae_mm": 0.21601386852803495,
+      "mean_command_rms": 0.49185032524425315,
+      "median_command_rms": 0.4966536279243817,
+      "mean_load_proxy_p95": 1.0160601857044422,
+      "median_load_proxy_p95": 1.0042455031235662,
+      "mean_full_saturation_pct": 12.140559969731365,
+      "median_full_saturation_pct": 9.81838819523269,
+      "mean_cap_active_pct": 0.0,
+      "median_cap_active_pct": 0.0
+    },
+    "Disturbance compensated": {
+      "case": "all",
+      "method": "Disturbance compensated",
+      "n": 48,
+      "mean_rmse_mm": 1.2357503864597674,
+      "median_rmse_mm": 0.41210734379379044,
+      "mean_p95_abs_error_mm": 3.173660993951387,
+      "median_p95_abs_error_mm": 0.8582278331161639,
+      "mean_hold_mae_mm": 0.1812702300701785,
+      "median_hold_mae_mm": 0.16415469421382545,
+      "mean_command_rms": 0.5004761768660136,
+      "median_command_rms": 0.49791618085148615,
+      "mean_load_proxy_p95": 1.0251631457325485,
+      "median_load_proxy_p95": 1.012801701041455,
+      "mean_full_saturation_pct": 11.859156261823685,
+      "median_full_saturation_pct": 10.669693530079455,
+      "mean_cap_active_pct": 3.424139235716988,
+      "median_cap_active_pct": 3.40522133938706
+    }
+  },
+  "paired_disturbance_vs_pid": {
+    "n_lower_rmse": 48,
+    "mean_delta_mm": -0.6721868327927697
+  },
+  "paired_disturbance_vs_gain_scheduled": {
+    "n_lower_rmse": 37,
+    "mean_delta_mm": -0.1902391297553153
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "dt_s": 0.025
+  },
+  "qa": "complete paired groups; disjoint seed sets; deterministic exact replay; finite and bounded commands; reference fixed"
+}

@@ -1,0 +1,6 @@
+startup_ms,equal_demand_wake_mJ,ten_percent_saving_wake_mJ,engine_wake_limit_mJ_strict,scope
+25.0,11.6375,10.2675,11.00000000000001,Joint analytical boundary at timing-aware fixed2Hz; not an empirical dynamic threshold
+50.0,11.025,9.655000000000001,11.00000000000001,Joint analytical boundary at timing-aware fixed2Hz; not an empirical dynamic threshold
+100.0,9.8,8.43,11.00000000000001,Joint analytical boundary at timing-aware fixed2Hz; not an empirical dynamic threshold
+200.0,7.35,5.98,11.00000000000001,Joint analytical boundary at timing-aware fixed2Hz; not an empirical dynamic threshold
+400.0,2.4499999999999993,1.0799999999999994,11.00000000000001,Joint analytical boundary at timing-aware fixed2Hz; not an empirical dynamic threshold

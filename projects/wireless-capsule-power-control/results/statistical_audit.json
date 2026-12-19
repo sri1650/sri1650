@@ -1,0 +1,268 @@
+{
+  "status": "passed",
+  "scope": "Independent recomputation from saved raw records; no runner-summary imports or new simulations. This is an AI-assisted statistical and accounting audit, not physical validation.",
+  "comparison_count": 150419,
+  "discrepancies": [],
+  "absolute_tolerance": 1e-10,
+  "relative_tolerance": 1e-11,
+  "stages": {
+    "reference": {
+      "runs": 21,
+      "groups": 21,
+      "paired_effects": 10,
+      "baseline_effects": 18,
+      "worlds": 1
+    },
+    "sensitivity": {
+      "runs": 1680,
+      "groups": 84,
+      "paired_effects": 39,
+      "baseline_effects": 66,
+      "worlds": 60
+    }
+  },
+  "source_hash_checks": 22,
+  "frozen_sources_unchanged": true,
+  "reference_arithmetic_comparisons": [
+    {
+      "condition": "wake_0p5",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "wake_0p5",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 0.25519999999999976,
+      "observed_energy_J": 0.25519999999999415,
+      "energy_difference_J": -5.6066262743570405e-15,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "baseline",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 0.2951999999999998,
+      "observed_energy_J": 0.29519999999999363,
+      "energy_difference_J": -6.161737786669619e-15,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "baseline",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "wake_2",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "wake_2",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 0.37519999999999976,
+      "observed_energy_J": 0.3751999999999943,
+      "energy_difference_J": -5.440092820663267e-15,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "wake_4",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "wake_4",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 0.5351999999999998,
+      "observed_energy_J": 0.5351999999999939,
+      "energy_difference_J": -5.88418203051333e-15,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "wake_8",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "wake_8",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 0.8551999999999997,
+      "observed_energy_J": 0.8551999999999942,
+      "energy_difference_J": -5.551115123125783e-15,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "wake_10",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "wake_10",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 1.0151999999999999,
+      "observed_energy_J": 1.0151999999999943,
+      "energy_difference_J": -5.551115123125783e-15,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "startup_25",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "startup_25",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 0.2951999999999981,
+      "observed_energy_J": 0.2951999999999993,
+      "energy_difference_J": 1.2212453270876722e-15,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "startup_100",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "startup_100",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 0.3559999999999999,
+      "observed_energy_J": 0.35599999999998433,
+      "energy_difference_J": -1.559863349598345e-14,
+      "predicted_packets": 73,
+      "observed_packets": 73,
+      "predicted_completed_gap_s": 0.55,
+      "observed_completed_gap_max_s": 0.5500000000000043
+    },
+    {
+      "condition": "startup_200",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "startup_200",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 0.45430000000000037,
+      "observed_energy_J": 0.45429999999997084,
+      "energy_difference_J": -2.9531932455029164e-14,
+      "predicted_packets": 62,
+      "observed_packets": 62,
+      "predicted_completed_gap_s": 0.65,
+      "observed_completed_gap_max_s": 0.6500000000000057
+    },
+    {
+      "condition": "startup_400",
+      "policy": "periodic2",
+      "predicted_energy_J": 1.0972,
+      "observed_energy_J": 1.0971999999998983,
+      "energy_difference_J": -1.0169642905566434e-13,
+      "predicted_packets": 81,
+      "observed_packets": 81,
+      "predicted_completed_gap_s": 0.5,
+      "observed_completed_gap_max_s": 0.5
+    },
+    {
+      "condition": "startup_400",
+      "policy": "periodic_sleep",
+      "predicted_energy_J": 0.5852000000000008,
+      "observed_energy_J": 0.5851999999999549,
+      "energy_difference_J": -4.596323321948148e-14,
+      "predicted_packets": 48,
+      "observed_packets": 48,
+      "predicted_completed_gap_s": 0.8500000000000001,
+      "observed_completed_gap_max_s": 0.8500000000000014
+    },
+    {
+      "condition": "baseline",
+      "policy": "fixed20",
+      "predicted_energy_J": 1.9611999999999998,
+      "observed_energy_J": 1.9611999999998873,
+      "energy_difference_J": -1.1257661469699087e-13,
+      "predicted_packets": 801,
+      "observed_packets": 801,
+      "predicted_completed_gap_s": 0.05,
+      "observed_completed_gap_max_s": 0.05000000000000426
+    }
+  ],
+  "max_reference_energy_difference_J": 1.1257661469699087e-13,
+  "max_energy_balance_residual_J": 3.0392632854869817e-12,
+  "solver_calls": 314140,
+  "solver_failures": 0,
+  "solver_inaccurate": 0,
+  "solver_fallbacks": 0,
+  "solver_deadline_misses": 2,
+  "force_limit_violations": 0,
+  "force_slew_violations": 0
+}

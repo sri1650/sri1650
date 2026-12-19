@@ -1,0 +1,396 @@
+{
+  "status": "Frozen before this evaluation",
+  "design_date": "2026-12-09",
+  "execution_host_utc": "2026-12-09T20:10:00Z",
+  "stage": "sensitivity",
+  "planned_cases": 1680,
+  "draws_per_family": 20,
+  "source_sha256": {
+    "CORE_PROVENANCE.json": "85923786a08f174d894a028d96f1eac76917fe107c246257f26748864acaf0fe",
+    "config.json": "431c3e27d35beaf353852ffeb350c520757758a3a55071c702f9d8bbc8bf80fd",
+    "control.py": "38328a22cc37d2ee40ed42e382c7169616c9d5f5d6d64a13f44be57b524ce1a8",
+    "legacy_core_v02.py": "603d74e88d4bc80106088ff6944cb42b15988d358d3a26f5e3da504b36fff095",
+    "power_schedule.py": "19072556ca41ef93ea928b4cbf4d5d836b8830243acd9db3ef660abb55330589",
+    "predictions.py": "2caf0b67e81047fd258fd8d360b843755a094e82bcb80975de9e8abae90b9a52",
+    "protocol.json": "4de8dadcf52d2e8bc862feedb0efa87bc2a05c968f62ece72739d5df2417d096",
+    "requirements.txt": "b9973491f8bc8c02dccb9890fd9dd131f3bfd055f042a22f38d40a2be95508b1",
+    "run_experiments.py": "724d5233d429713a1f03d242528591b2b247c0be628cdeb4c51148d59ac73769",
+    "scheduling_core.py": "48051a37399df06c1e535826d38300fbcdbe995dd1bf68a891c8c21394b3bae1",
+    "worlds.py": "fbc83bca0ff004c9de881ddeb3d02530f6aefd176e14f7dd52a4fec20c16ec73"
+  },
+  "configuration": {
+    "version": "0.3",
+    "duration_s": 40.0,
+    "dt_s": 0.002,
+    "control_period_s": 0.05,
+    "mass_kg": 0.005,
+    "drag_N_s_m": 0.8,
+    "initial_position_m": 0.0,
+    "initial_velocity_m_s": 0.0,
+    "force_limit_N": 0.025,
+    "force_slew_N_s": 0.25,
+    "disturbance_bias_N": 0.0015,
+    "disturbance_sine_N": 0.0005,
+    "disturbance_period_s": 5.0,
+    "kp_N_m": 1.6,
+    "ki_N_m_s": 0.6,
+    "kd_N_s_m": 0.02,
+    "antiwindup_time_s": 0.2,
+    "derivative_filter_time_s": 0.12,
+    "observer_mass_kg": 0.005,
+    "observer_drag_N_s_m": 0.8,
+    "observer_position_std_m": 0.0002,
+    "observer_process_x_std": 3e-05,
+    "observer_process_v_std": 0.02,
+    "observer_process_d_std": 0.0005,
+    "observer_lag_s": 1.5,
+    "observer_voltage_std_V": 0.01,
+    "observer_power_std_W": 0.001,
+    "confidence_enter_sigma_m": 0.004,
+    "confidence_exit_sigma_m": 0.003,
+    "confidence_max_age_s": 1.5,
+    "confidence_recovery_age_s": 0.5,
+    "confidence_decay_s": 0.15,
+    "sensor_period_s": 0.05,
+    "latency_s": 0.05,
+    "sensor_noise_std_m": 0.00015,
+    "telemetry_voltage_std_V": 0.01,
+    "telemetry_power_std_W": 0.001,
+    "local_voltage_std_V": 0.005,
+    "local_power_std_W": 0.0005,
+    "power_aligned_W": 0.09,
+    "power_max_W": 0.18,
+    "power_idle_W": 0.025,
+    "power_sleep_W": 0.0005,
+    "packet_energy_J": 0.0012,
+    "capacitance_F": 0.022,
+    "voltage_max_V": 3.3,
+    "voltage_brownout_V": 2.4,
+    "voltage_restart_V": 2.6,
+    "boot_energy_J": 0.001,
+    "boot_duration_s": 0.05,
+    "scheduler_target_voltage_V": 2.85,
+    "scheduler_budget_horizon_s": 2.0,
+    "scheduler_margin": 0.9,
+    "scheduler_power_filter_s": 0.3,
+    "scheduler_rates_Hz": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      2.5,
+      4.0,
+      5.0,
+      10.0,
+      20.0
+    ],
+    "scheduler_power_in_idle_W": 0.0004,
+    "transmitter_radius_m": 0.08,
+    "reference_gap_m": 0.05,
+    "gap_offset_m": 0.0,
+    "angle_offset_deg": 0.0,
+    "wpt_gain": 1.0,
+    "packet_loss_probability": 0.0,
+    "target_first_m": 0.03,
+    "target_second_m": 0.01,
+    "target_first_time_s": 1.0,
+    "target_second_time_s": 11.0,
+    "target_band_m": 0.002,
+    "evaluation_start_s": 1.0,
+    "final_window_start_s": 36.0,
+    "mpc_horizon": 25,
+    "mpc_position_weight": 1000000.0,
+    "mpc_velocity_weight": 1000.0,
+    "mpc_force_weight": 20.0,
+    "mpc_slew_weight": 1000.0,
+    "mpc_terminal_multiplier": 4.0,
+    "mpc_position_slack_weight": 10000000.0,
+    "mpc_velocity_slack_weight": 100000.0,
+    "mpc_position_lower_m": -0.05,
+    "mpc_position_upper_m": 0.08,
+    "mpc_velocity_envelope_m_s": 0.035,
+    "mpc_eps_abs": 1e-06,
+    "mpc_eps_rel": 1e-05,
+    "mpc_max_iterations": 3000,
+    "assumption_status": "Illustrative, uncalibrated software study; not Sheffield hardware or clinical evidence.",
+    "architecture": "External force; single-axis WPT powers onboard sensing/telemetry. Local scheduler explicitly assumed.",
+    "scheduler_cost_note": "0.4 mW scheduler/electrical-monitor overhead is INCLUDED within the 25 mW awake idle load, not added again. All methods have the same idle hardware budget.",
+    "energy_belief_note": "Unchanged v0.2 telemetry-only awake-load forecast is diagnostic, misses voluntary sleep and uncertain loads, and is not a calibrated interval or control input.",
+    "deadline_note": "A 0.5 s local PAID-SEND deadline is not an accepted-feedback guarantee; unpowered attempts and lost receiver feedback remain failures.",
+    "held_pid_note": "New matched v0.2 reference: same control clock, force/slew limits and observer confidence supervisor; its force law uses held delivered position, not predicted position.",
+    "idle_power_scale": 1.0,
+    "sleep_power_scale": 1.0,
+    "packet_energy_scale": 1.0,
+    "wake_energy_scale": 1.0,
+    "wake_duration_scale": 1.0,
+    "local_deadline_s": 0.5,
+    "periodic_rate_Hz": 2.0,
+    "minimum_scheduled_sleep_s": 0.05,
+    "sleep_retry_period_s": 0.5,
+    "timer_monitor_in_sleep_W": 0.0005,
+    "sampling_scope": "Local electrical information, retained timer and paid-send history only; no ACK, receiver covariance, position, target or future world.",
+    "sleep_cost_note": "The nominal 0.5 mW sleep load INCLUDES retained timer/state and low-power PMIC threshold capability, for every policy. No continuous fresh V/P reading while sleep/boot/brownout.",
+    "hardware_uncertainty_note": "Actual load/packet/wake/duration scales and time-varying idle load are hidden from the nominal scheduler and external EnergyBelief.",
+    "wake_note": "Scheduled wake requires restart reserve and pays a separate wake debit plus actual idle demand during startup. Nominal startup duration alone determines timer planning.",
+    "mode_codes": {
+      "AWAKE": 0,
+      "BOOT": 1,
+      "SCHEDULED_SLEEP": 2,
+      "BROWNOUT": 3
+    }
+  },
+  "protocol": {
+    "experiment_version": "0.4",
+    "engine_version": "0.3 unchanged",
+    "design_date": "2026-12-09",
+    "status": "Declared before this experiment's simulation outcomes",
+    "question": "How do actual wake energy and actual startup time separately change the benefit of periodic sleep, while nominal planning and the v0.3 controller remain fixed?",
+    "study_classification": "Exploratory sensitivity of previously seen scenario generators, using new random draws. Not validation of a newly tuned controller or unseen scenario classes.",
+    "families": [
+      "nominal",
+      "marginal_long",
+      "power_radio"
+    ],
+    "primary_controller": "pid",
+    "replication_controller": "mpc",
+    "policies": [
+      "periodic2",
+      "periodic_sleep"
+    ],
+    "reference_policy": "fixed20",
+    "conditions": [
+      {
+        "id": "wake_0p5",
+        "arm": "wake",
+        "wake_mJ": 0.5,
+        "startup_ms": 50.0
+      },
+      {
+        "id": "baseline",
+        "arm": "shared_baseline",
+        "wake_mJ": 1.0,
+        "startup_ms": 50.0
+      },
+      {
+        "id": "wake_2",
+        "arm": "wake",
+        "wake_mJ": 2.0,
+        "startup_ms": 50.0
+      },
+      {
+        "id": "wake_4",
+        "arm": "wake",
+        "wake_mJ": 4.0,
+        "startup_ms": 50.0
+      },
+      {
+        "id": "wake_8",
+        "arm": "wake",
+        "wake_mJ": 8.0,
+        "startup_ms": 50.0
+      },
+      {
+        "id": "wake_10",
+        "arm": "wake",
+        "wake_mJ": 10.0,
+        "startup_ms": 50.0
+      },
+      {
+        "id": "startup_25",
+        "arm": "startup",
+        "wake_mJ": 1.0,
+        "startup_ms": 25.0
+      },
+      {
+        "id": "startup_100",
+        "arm": "startup",
+        "wake_mJ": 1.0,
+        "startup_ms": 100.0
+      },
+      {
+        "id": "startup_200",
+        "arm": "startup",
+        "wake_mJ": 1.0,
+        "startup_ms": 200.0
+      },
+      {
+        "id": "startup_400",
+        "arm": "startup",
+        "wake_mJ": 1.0,
+        "startup_ms": 400.0
+      }
+    ],
+    "mpc_replication_conditions": [
+      "baseline",
+      "wake_10",
+      "startup_400"
+    ],
+    "trace_conditions": [
+      "baseline",
+      "wake_2",
+      "wake_10",
+      "startup_200",
+      "startup_400"
+    ],
+    "trace_selection": "Sensitivity draw zero, PID only, both policies for the five named conditions; selected before outcomes. Reference fixed20 has no required trace.",
+    "draws_per_family": 20,
+    "quick_draws_per_family": 3,
+    "world_seed": 4042026120900,
+    "nuisance_parameter_seed": 4042026120942,
+    "reference_seed": 4042000101,
+    "duration_s": 40.0,
+    "final_window_start_s": 36.0,
+    "integration_dt_s": 0.002,
+    "target_band_m": 0.002,
+    "nominal_scheduler_wake_mJ": 1.0,
+    "nominal_scheduler_startup_ms": 50.0,
+    "nominal_periodic_rate_Hz": 2.0,
+    "actual_factor_application": "Only wake_energy_scale and wake_duration_scale are overridden to achieve each exact actual condition; nominal boot_energy_J and boot_duration_s remain unchanged. Neither swept factor is additionally randomised.",
+    "uncertain_parameters": {
+      "mass_kg": {
+        "relative_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "drag_N_s_m": {
+        "relative_range": [
+          0.7,
+          1.3
+        ]
+      },
+      "wpt_gain": {
+        "absolute_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "gap_offset_m": {
+        "absolute_range": [
+          -0.005,
+          0.005
+        ]
+      },
+      "angle_offset_deg": {
+        "absolute_range": [
+          -4.0,
+          4.0
+        ]
+      },
+      "latency_s": {
+        "absolute_range": [
+          0.025,
+          0.1
+        ]
+      },
+      "sensor_noise_std_m": {
+        "absolute_range": [
+          5e-05,
+          0.0003
+        ]
+      },
+      "idle_power_scale": {
+        "absolute_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "sleep_power_scale": {
+        "absolute_range": [
+          0.7,
+          1.3
+        ]
+      },
+      "packet_energy_scale": {
+        "absolute_range": [
+          0.8,
+          1.2
+        ]
+      }
+    },
+    "reference_stage": {
+      "family": "nominal",
+      "nuisance_parameters": "All nominal, no uncertainty draw",
+      "controller": "pid",
+      "conditions": "All ten unique conditions, both periodic policies, plus fixed20 at baseline only",
+      "runs": 21,
+      "purpose": "Check finite-horizon healthy energy/cadence predictions against the unchanged engine, not estimate generalisation"
+    },
+    "planned_full_counts": {
+      "reference": 21,
+      "primary_pid": 1200,
+      "selected_mpc_replication": 360,
+      "fixed20_baseline_reference": 120,
+      "sensitivity": 1680,
+      "total": 1701,
+      "unique_sensitivity_worlds": 60
+    },
+    "planned_quick_counts": {
+      "reference": 21,
+      "sensitivity": 252,
+      "total": 273
+    },
+    "analysis": {
+      "primary_contrast": "periodic_sleep minus periodic2 at the same actual hardware condition and world draw",
+      "secondary_contrast": "Within each policy, each condition minus that policy's shared 1mJ/50ms baseline in the same draw",
+      "fixed20_reference": "Context at baseline actual hardware only; no claim of a full fixed20 sensitivity sweep",
+      "energy_saving": "Per-draw 1 minus sleep energy divided by awake-periodic energy, then median; retain absolute energy too",
+      "scoring": "RMSE from1 through40s against the original target; electronics energy over full0-40s including terminal events; final hold every integration sample from36-40s within +/-2mm",
+      "descriptive_energy_screen": {
+        "median_paired_energy_saving_min": 0.1,
+        "median_paired_rmse_penalty_mm_max": 0.5,
+        "final_hold_rate_drop_max": 0.05
+      },
+      "bootstrap_repeats": 2000,
+      "bootstrap_seed": 404901,
+      "interval_scope": "Descriptive percentile bootstrap of these synthetic draws; no multiple-comparison adjustment, formal non-inferiority guarantee or hardware population claim",
+      "decision_rule": "Report every condition and all failures. Identify tested-condition screen passes and failures; do not interpolate an empirical universal threshold or assume monotonicity.",
+      "cadence_metrics": [
+        "packets_sent",
+        "delivered_rate_Hz",
+        "local_sent_gap_p95_s",
+        "local_sent_gap_max_s",
+        "local_deadline_exceedance_s",
+        "max_sensor_age_s"
+      ],
+      "diagnostic_metrics": [
+        "wake_attempts",
+        "boot_count",
+        "wake_failures_energy",
+        "boot_aborts",
+        "brownout_time_s",
+        "awake_time_s",
+        "boot_time_s",
+        "scheduled_sleep_time_s",
+        "electronics_energy_J",
+        "max_energy_balance_residual_J"
+      ]
+    },
+    "predictions_before_runs": [
+      "In the healthy nominal reference, raising wake energy from1 to2mJ adds2mW to the ideal2Hz cycle and0.08J across80 scheduled wakes in40s.",
+      "At nominal costs and50ms startup, the ideal2Hz10percent saving boundary is9.655mJ; the finite40s81packet/80wake boundary is9.6535mJ. The10mJ condition should lose that energy margin in the healthy nominal reference.",
+      "The ideal equal-power threshold11.025mJ lies outside the unchanged engine's strict actual wake energy <11mJ domain.12mJ is analytical only and must not be simulated by removing the guard.",
+      "With ample power and the frozen50ms wake lead/clock,25ms startup should wait awake and match50ms total idle cost and send cadence.",
+      "Actual startup100/200/400ms should stretch healthy send gaps to0.55/0.65/0.85s. Energy outcomes must therefore be interpreted alongside reduced realised feedback cadence.",
+      "Admissible wake energy does not ensure a complete boot-and-packet cycle. At restart voltage and zero harvest, boot and packet costs consume additional reserve.",
+      "Uncertain loads and communication conditions can move or interrupt the observed benefit; no all-family performance success is predicted."
+    ],
+    "prediction_authorship": "AI-assisted hypotheses written before this experiment. User has reported v0.3 completion; these predictions are not attributed to the user.",
+    "freeze_policy": "Hash numerical engine, runner, configuration, protocol and analytical prediction source before outcomes. Refuse changed-input resume. Source corrections require a separately recorded cohort.",
+    "scope": [
+      "Unchanged illustrative v0.3 one-axis model with prescribed coupling, external force and local sleep state",
+      "No new controller, hardware calibration, clinical validation or admission guarantee",
+      "User's Mac reproduction is self-reported; its raw outputs have not been inspected here",
+      "CV and external outreach remain outside this stage"
+    ]
+  },
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "osqp": "1.0.5",
+    "matplotlib": "3.9.4",
+    "reportlab": "4.4.9"
+  }
+}

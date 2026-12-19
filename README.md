@@ -1,11 +1,24 @@
 # Sri Charan Kumba
 
 **Robotics & Mechatronics Software Engineer**  
-Birmingham, United Kingdom · MSc in Mechatronics & Intelligent Machines
+United Kingdom · MSc in Mechatronics & Intelligent Machines
 
 I develop and validate software for autonomous robots and industrial automation. My engineering projects span **robot navigation, vision-guided manipulation, visual–inertial state estimation, and multi-robot factory orchestration**. I focus on clear software interfaces, predictable failure handling, and evidence from automated tests and reproducible simulation.
 
-## Featured projects
+## Research and controls portfolio
+
+| Project | Engineering focus and evidence |
+|---|---|
+| [Magnetic Helical Locomotion](projects/magnetic-helical-locomotion) | Two-point calibration improved target-speed success from 6/27 to 19/27 rotational-actuation conditions. |
+| [Magnetic Capsule Tracking](projects/magnetic-capsule-tracking) | Disturbance compensation lowered tracking RMSE from 1.908 to 1.236 mm across 48 paired conditions. |
+| [Robust Multisensor Field Fusion](projects/robust-multisensor-field-fusion) | Age and innovation-aware fusion reduced severe-fault vector RMSE by 30.7%. |
+| [Compliant Contact Force Control](projects/compliant-contact-force-control) | Sixty paired trials identified the low-stiffness operating region where scheduled force control performs best. |
+| [Distributed Trust and Verification](projects/distributed-trust-verification) | Context-aware verification reduced classification error from 21.91% to 6.10% across 86,400 held-out decisions. |
+| [Wireless Capsule Power and Feedback Control](projects/wireless-capsule-power-control) | 1,701 model-based experiments on startup losses, sensing schedules, energy and tracking. |
+
+Each research project contains implementation, reproducible experiments, result tables and carefully stated model assumptions. The studies use numerical test environments; laboratory and physical-device claims are not implied.
+
+## Robotics software and automation
 
 ### [Autonomous Microfactory OS](https://github.com/sri1650/autonomous-microfactory-os)
 *Multi-robot orchestration · Python · Rust · gRPC · OR-Tools*
@@ -31,12 +44,12 @@ Waypoint mission management, navigation interfaces, a LiDAR/IMU-ready robot mode
 
 3D target projection, manipulation task orchestration, guarded motion planning, and a **plan-only default**. Core software checks are automated; complete simulated pick-and-place execution and physical arm validation remain future integration work.
 
-### [Industrial Servo Motion Control](https://github.com/sri1650/sri1650/tree/industrial-servo-motion-control)
+### [Industrial Servo Motion Control](projects/industrial-servo-motion-control)
 *Modern C++20 · C firmware core · Python · model-based control · industrial-software verification*
 
 A manufacturer-informed **virtual STM32/24 V encoder-gearmotor bench**, with a portable control core, rotary motion sequence, simulated PLC register contracts, synthetic parameter identification and deterministic fault handling. Includes an offline simulation dashboard and a freestanding Cortex-M4 **compile-only** firmware artifact.
 
-**Verified software scope:** 100 Python tests, four native C++ test suites, 16/16 local reproducibility stages, and successful GitHub Actions CI. The virtual study exercised 12 defined fault scenarios and 200 synthetic variation cases. **No physical motor, MCU, fieldbus or safety-rated stopping function has been validated.** [Source, simulated results and engineering limits](https://github.com/sri1650/sri1650/tree/industrial-servo-motion-control).
+**Verified software scope:** 100 Python tests, four native C++ test suites, 16/16 local reproducibility stages, and successful GitHub Actions CI. The virtual study exercised 12 defined fault scenarios and 200 synthetic variation cases. **No physical motor, MCU, fieldbus or safety-rated stopping function has been validated.** [Source, simulated results and engineering limits](projects/industrial-servo-motion-control).
 
 ## Technical focus
 

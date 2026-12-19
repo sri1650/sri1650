@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "checks": [
+    "completed run.py with exit 0",
+    "row counts match protocol: 36 development grid rows, 144 heldout runs, 108 sensitivity runs, 2643 example samples",
+    "all heldout and sensitivity trial keys unique",
+    "heldout/sensitivity seed disjointness",
+    "aggregate RMSE recomputed from paired rows",
+    "example commands within declared bounds",
+    "finite heldout and sensitivity RMSE",
+    "PNG exists and valid signature",
+    "plot visually inspected by agent"
+  ],
+  "sha256": {
+    "development.csv": "2fda639fd99c1f250baf9d125eb000dd5de6769ec1cb912bd01f36129be61b7e",
+    "heldout_trials.csv": "b44dd5efbed70dfc5442da6560f82d7b04886ad64a1d317986f49bc6ecbc1b22",
+    "heldout_summary.csv": "f45227f1ccab75a8c13f474033b01ab9a0ed259fc5319412c3896875d6e3decb",
+    "paired_comparison.csv": "adb47bd70e216502c20a3d966e3e540444fcbfa866ddfc7bd3773e31ade2718a",
+    "sensitivity_trials.csv": "b2c258814846716ac2719f1a38cd3c429421f6c7c2eb20b7543b51a12b0fcd7f",
+    "example_trace.csv": "27811b346570399a8f9a1fd334d5ff5379283d5e8829d7a5e5cb80174fcfc7ed",
+    "summary.json": "7cb0cc0fbb3fbfd300a6e3467c46b64e079ae344b5cbf810a07f6ffa2326c272",
+    "results.png": "c34e1a5e73387763f324a969931408473cf3dd49e73f99533ab180213e90a073"
+  }
+}

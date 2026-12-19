@@ -1,0 +1,40 @@
+{
+  "experiment_release": "0.4",
+  "engine_release": "0.3",
+  "source_archive_sha256": "14df3986a5b246a6b8002aa421a3a08669db783086f37d08440ec6440d6693e5",
+  "files": [
+    {
+      "file": "control.py",
+      "sha256": "38328a22cc37d2ee40ed42e382c7169616c9d5f5d6d64a13f44be57b524ce1a8"
+    },
+    {
+      "file": "legacy_core_v02.py",
+      "sha256": "603d74e88d4bc80106088ff6944cb42b15988d358d3a26f5e3da504b36fff095"
+    },
+    {
+      "file": "power_schedule.py",
+      "sha256": "19072556ca41ef93ea928b4cbf4d5d836b8830243acd9db3ef660abb55330589"
+    },
+    {
+      "file": "scheduling_core.py",
+      "sha256": "48051a37399df06c1e535826d38300fbcdbe995dd1bf68a891c8c21394b3bae1"
+    },
+    {
+      "file": "worlds.py",
+      "sha256": "fbc83bca0ff004c9de881ddeb3d02530f6aefd176e14f7dd52a4fec20c16ec73"
+    },
+    {
+      "file": "feasibility.py",
+      "sha256": "9abd2207e0ea9a7a005839bb65988b39a3a9079be4af0b14e4c78c86212ca084"
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "b9973491f8bc8c02dccb9890fd9dd131f3bfd055f042a22f38d40a2be95508b1"
+    },
+    {
+      "file": "config.json",
+      "sha256": "431c3e27d35beaf353852ffeb350c520757758a3a55071c702f9d8bbc8bf80fd"
+    }
+  ],
+  "note": "Numerical engine and default configuration copied byte for byte. Experimental factor overrides are applied by the new runner; no v0.3 files are modified."
+}
